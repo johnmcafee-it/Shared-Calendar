@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68207
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Laboratory | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=10&year=2026#calendar_event_68207
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261027T110800Z
 UID:event-calendar-event-72514
 DTSTART:20261030T100000Z
@@ -873,32 +861,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68394
-DTSTART:20261029T090000Z
-DTEND:20261029T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=10&year=2026#calendar_event_68394
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67542
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:ECO003E | Midterm exam | Marché des Capitaux: Techniques et Organi
- sation [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=10&year=2026#calendar_event_67542
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68584
 DTSTART:20261102T093000Z
 DTEND:20261102T123000Z
@@ -1487,19 +1449,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68394
-DTSTART:20261029T090000Z
-DTEND:20261029T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=10&year=2026#calendar_event_68394
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2138,32 +2087,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68394
-DTSTART:20261029T090000Z
-DTEND:20261029T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=10&year=2026#calendar_event_68394
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68162
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:INT012E | Laboratory | Emerging Global Security Governance [INT012E
- LM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=10&year=2026#calendar_event_68162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3452,31 +3375,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10749&month=12&year=2026#assignment_33826
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261026T152300Z
-UID:event-calendar-event-73505
-DTSTART:20261029T134500Z
-DTEND:20261029T144500Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:1ʳᵉ séance d’accompagnement (R) [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=10&year=2026#calendar_event_73505
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67381
-DTSTART:20261029T150000Z
-DTEND:20261029T180000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-H1-01
-SEQUENCE:0
-SUMMARY:DAT107 | Lecture | Introduction to Statistics For Social Sciences [
- DAT107]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10739&month=10&year=2026#calendar_event_67381
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261101T142100Z
 UID:event-calendar-event-68336
 DTSTART:20261102T090000Z
@@ -4739,18 +4637,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68207
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Laboratory | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=10&year=2026#calendar_event_68207
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67696
 DTSTART:20261102T133000Z
 DTEND:20261102T153000Z
@@ -5319,31 +5205,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-72516
-DTSTART:20261029T120000Z
-DTEND:20261029T133000Z
-CLASS:PUBLIC
-LOCATION:A-H0-02
-SEQUENCE:0
-SUMMARY:Mid-term Exam [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=10&year=2026#calendar_event_72516
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68162
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:INT012E | Laboratory | Emerging Global Security Governance [INT012E
- LM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=10&year=2026#calendar_event_68162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -6301,32 +6162,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68394
-DTSTART:20261029T090000Z
-DTEND:20261029T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=10&year=2026#calendar_event_68394
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67542
-DTSTART:20261029T150000Z
-DTEND:20261029T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:ECO003E | Midterm exam | Marché des Capitaux: Techniques et Organi
- sation [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=10&year=2026#calendar_event_67542
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68584
 DTSTART:20261102T093000Z
 DTEND:20261102T123000Z
@@ -6832,31 +6667,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67365
-DTSTART:20261029T090000Z
-DTEND:20261029T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Lecture | Statistiques Descriptives et Probabilités [DAT1
- 04]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=10&year=2026#calendar_event_67365
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261026T152300Z
-UID:event-calendar-event-73505
-DTSTART:20261029T134500Z
-DTEND:20261029T144500Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:1ʳᵉ séance d’accompagnement (R) [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=10&year=2026#calendar_event_73505
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261101T142100Z
