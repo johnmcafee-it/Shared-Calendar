@@ -4276,10 +4276,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10744&month=11&year=2026#calendar_event_73938
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T173900Z
+DTSTAMP:20261130T203200Z
 UID:event-calendar-event-71612
-DTSTART:20261201T110000Z
-DTEND:20261201T114500Z
+DTSTART:20261201T091500Z
+DTEND:20261201T100000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -4287,6 +4287,19 @@ SEQUENCE:0
 SUMMARY:RES101 | Q&A | Méthodes d'Apprentissage Appliquées [RES101]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10744&month=12&year=2026#calendar_event_71612
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T190500Z
+UID:event-calendar-event-73978
+DTSTART:20261201T121500Z
+DTEND:20261201T130000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
+ 01) in case of a lack of available seats.
+SEQUENCE:0
+SUMMARY:ECO101 | Q&A | Introduction à l'Analyse Economique [ECO101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10740&month=12&year=2026#calendar_event_73978
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T154800Z
@@ -7446,10 +7459,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10744&month=11&year=2026#calendar_event_73938
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T173900Z
+DTSTAMP:20261130T203200Z
 UID:event-calendar-event-71612
-DTSTART:20261201T110000Z
-DTEND:20261201T114500Z
+DTSTART:20261201T091500Z
+DTEND:20261201T100000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -7457,6 +7470,19 @@ SEQUENCE:0
 SUMMARY:RES101 | Q&A | Méthodes d'Apprentissage Appliquées [RES101]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10744&month=12&year=2026#calendar_event_71612
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261130T190500Z
+UID:event-calendar-event-73978
+DTSTART:20261201T121500Z
+DTEND:20261201T130000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
+ 01) in case of a lack of available seats.
+SEQUENCE:0
+SUMMARY:ECO101 | Q&A | Introduction à l'Analyse Economique [ECO101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10740&month=12&year=2026#calendar_event_73978
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T154800Z
