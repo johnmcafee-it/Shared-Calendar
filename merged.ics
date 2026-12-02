@@ -848,6 +848,108 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
  pi-returntype="File">PE Devoir 2.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74062
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-A1-02)
+SEQUENCE:0
+SUMMARY:ECO214 | Final Exam | Théorie des Jeux: Approche Stratégique (Gro
+ upe 1\, Groupe 2) [ECO214]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10705&month=12&year=2026#calendar_event_74062
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T095200Z
+UID:event-calendar-event-73987
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+CLASS:PUBLIC
+LOCATION:A-A1-02
+SEQUENCE:0
+SUMMARY:Examen final [LAN014C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11223&month=12&year=2026#calendar_event_73987
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114400Z
+UID:event-calendar-event-74089
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-C1-01) / Groupe 2 (B-C1-02)
+SEQUENCE:0
+SUMMARY:POL203 | Final Exam | Politique et Economie (Groupe 1\, Groupe 2) [
+ POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#calendar_event_74089
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T121200Z
+UID:event-calendar-event-74099
+DTSTART:20261217T090000Z
+DTEND:20261217T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-03) / Groupe 2 (A-G1-02) / Groupe 3 (A-G1-01)
+SEQUENCE:0
+SUMMARY:INT202 | Final Exam | Theories of International Relations (Groupe 1
+ \, Groupe 2\, Groupe 3) [INT202]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10711&month=12&year=2026#calendar_event_74099
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125400Z
+UID:event-calendar-event-74118
+DTSTART:20261218T090000Z
+DTEND:20261218T113000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-A1-02)
+SEQUENCE:0
+SUMMARY:INT201 | Final Exam | Foreign Policy Analysis (Groupe 1\, Groupe 2)
+  [INT201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10710&month=12&year=2026#calendar_event_74118
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111100Z
+UID:event-calendar-event-74017
+DTSTART:20261219T133000Z
+DTEND:20261219T163000Z
+CLASS:PUBLIC
+LOCATION:A-G1-01
+SEQUENCE:0
+SUMMARY:Examen final [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11220&month=12&year=2026#calendar_event_74017
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68584
 DTSTART:20261102T093000Z
@@ -1372,6 +1474,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_68386
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T151300Z
+UID:event-calendar-event-67548
+DTSTART:20261202T180000Z
+DTEND:20261202T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: 	B-F0-02
+SEQUENCE:0
+SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
+ n [ECO003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10720&month=12&year=2026#calendar_event_67548
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68398
 DTSTART:20261203T100000Z
@@ -1382,19 +1497,6 @@ SEQUENCE:0
 SUMMARY:LAW208 | Q&A | Legal Practice Laboratory I (Public law) [LAW208]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10762&month=12&year=2026#calendar_event_68398
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T155600Z
-UID:event-calendar-event-67548
-DTSTART:20261203T150000Z
-DTEND:20261203T180000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=12&year=2026#calendar_event_67548
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -1437,6 +1539,94 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112800Z
+UID:event-calendar-event-74052
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-02
+SEQUENCE:0
+SUMMARY:LAW208 | Final Exam | Legal Practice Laboratory I (Public law) [LAW
+ 208]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10762&month=12&year=2026#calendar_event_74052
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74120
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-C1-01
+SEQUENCE:0
+SUMMARY:LAW305 | Final Exam | Droit Administratif [LAW305]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10765&month=12&year=2026#calendar_event_74120
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125700Z
+UID:event-calendar-event-74130
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-01
+SEQUENCE:0
+SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10715&month=12&year=2026#calendar_event_74130
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111100Z
+UID:event-calendar-event-74017
+DTSTART:20261219T133000Z
+DTEND:20261219T163000Z
+CLASS:PUBLIC
+LOCATION:A-G1-01
+SEQUENCE:0
+SUMMARY:Examen final [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11220&month=12&year=2026#calendar_event_74017
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T130100Z
+UID:event-calendar-event-74137
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:ECO003ELM | Final Exam | Marché des Capitaux: Techniques et Organi
+ sation [ECO003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10720&month=12&year=2026#calendar_event_74137
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -1999,12 +2189,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_68383
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261117T093800Z
+DTSTAMP:20261201T094800Z
 UID:event-calendar-event-69827
 DTSTART:20261201T180000Z
 DTEND:20261201T193000Z
 CLASS:PUBLIC
-LOCATION:A-A0-02
+LOCATION:A-G1-03
 SEQUENCE:0
 SUMMARY:Self-Study / Check with your professor [LAN008C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -2075,6 +2265,94 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111600Z
+UID:event-calendar-event-74035
+DTSTART:20261214T133000Z
+DTEND:20261214T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:INT001ELM | Final Exam | Area Studies\, Geopolitics\, and Global Af
+ fairs [INT001ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10723&month=12&year=2026#calendar_event_74035
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112800Z
+UID:event-calendar-event-74052
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-02
+SEQUENCE:0
+SUMMARY:LAW208 | Final Exam | Legal Practice Laboratory I (Public law) [LAW
+ 208]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10762&month=12&year=2026#calendar_event_74052
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74120
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-C1-01
+SEQUENCE:0
+SUMMARY:LAW305 | Final Exam | Droit Administratif [LAW305]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10765&month=12&year=2026#calendar_event_74120
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125700Z
+UID:event-calendar-event-74130
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-01
+SEQUENCE:0
+SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10715&month=12&year=2026#calendar_event_74130
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T110300Z
+UID:event-calendar-event-74009
+DTSTART:20261218T170000Z
+DTEND:20261218T183000Z
+CLASS:PUBLIC
+LOCATION:A-G1-02
+SEQUENCE:0
+SUMMARY:Final Exam [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11215&month=12&year=2026#calendar_event_74009
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2720,6 +2998,106 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112800Z
+UID:event-calendar-event-74052
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-02
+SEQUENCE:0
+SUMMARY:LAW208 | Final Exam | Legal Practice Laboratory I (Public law) [LAW
+ 208]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10762&month=12&year=2026#calendar_event_74052
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74065
+DTSTART:20261215T133000Z
+DTEND:20261215T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:INT012ELM | Final Exam | Emerging Global Security Governance [INT01
+ 2ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10729&month=12&year=2026#calendar_event_74065
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74120
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-C1-01
+SEQUENCE:0
+SUMMARY:LAW305 | Final Exam | Droit Administratif [LAW305]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10765&month=12&year=2026#calendar_event_74120
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125700Z
+UID:event-calendar-event-74130
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-01
+SEQUENCE:0
+SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10715&month=12&year=2026#calendar_event_74130
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T110800Z
+UID:event-calendar-event-74011
+DTSTART:20261218T170000Z
+DTEND:20261218T183000Z
+CLASS:PUBLIC
+LOCATION:A-E1-03
+SEQUENCE:0
+SUMMARY:Final Exam ( Group 1) [LAN108P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11216&month=12&year=2026#calendar_event_74011
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T110800Z
+UID:event-calendar-event-74012
+DTSTART:20261218T170000Z
+DTEND:20261218T183000Z
+CLASS:PUBLIC
+LOCATION:A-E1-01
+SEQUENCE:0
+SUMMARY:Final Exam (Group 2) [LAN108P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11216&month=12&year=2026#calendar_event_74012
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67427
 DTSTART:20261102T090000Z
@@ -3361,6 +3739,84 @@ SEQUENCE:0
 SUMMARY:Devoir N°2- Requires Respondus LockDown Browser [ECO218]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10749&month=12&year=2026#assignment_33826
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T110800Z
+UID:event-calendar-event-74016
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-G1-03) / Groupe 3 (A-C1-12)
+SEQUENCE:0
+SUMMARY:ECO203 | Final Exam | Econometrics 1 (Groupe 1\, Groupe 2\, Groupe 
+ 3) [ECO203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10748&month=12&year=2026#calendar_event_74016
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111600Z
+UID:event-calendar-event-74036
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:INT005ELM | Final Exam | Multilateral Organization and Global Chall
+ enges: Threat and Opportunity [INT005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10726&month=12&year=2026#calendar_event_74036
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112300Z
+UID:event-calendar-event-74046
+DTSTART:20261215T090000Z
+DTEND:20261215T113000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-I0-01) / Groupe 3 (B-H0-02)
+SEQUENCE:0
+SUMMARY:ECO218 | Final Exam | Comptabilité Nationale et Agrégats Macroéc
+ onomiques (Groupe 1\, Groupe 2\, Groupe 3) [ECO218]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10749&month=12&year=2026#calendar_event_74046
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113800Z
+UID:event-calendar-event-74067
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-F0-01) / Groupe 2 (B-F0-02) / Groupe 3 (B-C1-02)
+SEQUENCE:0
+SUMMARY:ECO202 | Final Exam | Macroéconomie 1 (Groupe 1\, Groupe 2\, Group
+ e 3) [ECO202]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10747&month=12&year=2026#calendar_event_74067
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114400Z
+UID:event-calendar-event-74083
+DTSTART:20261216T133000Z
+DTEND:20261216T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-G1-03) / Groupe 3 (A-E1-02)
+SEQUENCE:0
+SUMMARY:ECO201 | Final Exam | Microéconomie 1 (Groupe 1\, Groupe 2\, Group
+ e 3) [ECO201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10746&month=12&year=2026#calendar_event_74083
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125400Z
+UID:event-calendar-event-74114
+DTSTART:20261218T090000Z
+DTEND:20261218T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H0-01) / Groupe 3 (B-H1-01)
+SEQUENCE:0
+SUMMARY:DAT203 | Final Exam | Mathématiques et Optimisation (Groupe 1\, Gr
+ oupe 2\, Groupe 3) [DAT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10745&month=12&year=2026#calendar_event_74114
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261101T142100Z
@@ -4330,16 +4786,32 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=12&year=2026#calendar_event_73976
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
+DTSTAMP:20261201T152400Z
 UID:event-calendar-event-68573
 DTSTART:20261202T090000Z
-DTEND:20261202T121500Z
+DTEND:20261202T103000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
+LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
+ oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
 SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science [POL101]
+SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 1\, 
+ Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [POL101]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10743&month=12&year=2026#calendar_event_68573
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T152500Z
+UID:event-calendar-event-74140
+DTSTART:20261202T104500Z
+DTEND:20261202T121500Z
+CLASS:PUBLIC
+LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
+ oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
+SEQUENCE:0
+SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 6\, 
+ Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [POL101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10743&month=12&year=2026#calendar_event_74140
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4639,6 +5111,111 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  le="true" data-api-endpoint="https://um6p.instructure.com/api/v1/courses/1
  1196/files/982074" data-api-returntype="File">نظرة على المستق
  بل الوحدة كاملة 2026 2027-1.pdf</a></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74026
+DTSTART:20261214T090000Z
+DTEND:20261214T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:LAW101 | Final Exam | Introduction à l'Etude du Droit (Groupe 1\, 
+ Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Groupe 8
+ ) [LAW101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10742&month=12&year=2026#calendar_event_74026
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111600Z
+UID:event-calendar-event-74040
+DTSTART:20261214T133000Z
+DTEND:20261214T163000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:RES101 | Final Exam | Méthodes d'Apprentissage Appliquées (Groupe
+  1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Gro
+ upe 8) [RES101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10744&month=12&year=2026#calendar_event_74040
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74061
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-C0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:ECO101 | Final Exam | Introduction à l'Analyse Economique (Groupe 
+ 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Grou
+ pe 8) [ECO101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10740&month=12&year=2026#calendar_event_74061
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T094600Z
+UID:event-calendar-event-73984
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+CLASS:PUBLIC
+LOCATION:A-H0-03
+SEQUENCE:0
+SUMMARY:Examen final [LAN002]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11196&month=12&year=2026#calendar_event_73984
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114400Z
+UID:event-calendar-event-74080
+DTSTART:20261216T133000Z
+DTEND:20261216T143000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:POL101 | Final Exam | Introduction to Political Science (Groupe 1\,
+  Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Groupe 
+ 8) [POL101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10743&month=12&year=2026#calendar_event_74080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T120800Z
+UID:event-calendar-event-74094
+DTSTART:20261217T090000Z
+DTEND:20261217T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:DAT107 | Final Exam | Introduction to Statistics For Social Science
+ s [DAT107]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10739&month=12&year=2026#calendar_event_74094
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74126
+DTSTART:20261218T133000Z
+DTEND:20261218T160000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
+ ne (Groupe 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Grou
+ pe 7\, Groupe 8) [HIS103]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -5210,6 +5787,84 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74032
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-E1-03) / Groupe 2 (A-G1-03)
+SEQUENCE:0
+SUMMARY:ECO222 | Final Exam | Introduction à l'Économie du Développement
+  (Groupe 1\, Groupe 2) [ECO222]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10707&month=12&year=2026#calendar_event_74032
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74062
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-A1-02)
+SEQUENCE:0
+SUMMARY:ECO214 | Final Exam | Théorie des Jeux: Approche Stratégique (Gro
+ upe 1\, Groupe 2) [ECO214]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10705&month=12&year=2026#calendar_event_74062
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T121200Z
+UID:event-calendar-event-74099
+DTSTART:20261217T090000Z
+DTEND:20261217T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-03) / Groupe 2 (A-G1-02) / Groupe 3 (A-G1-01)
+SEQUENCE:0
+SUMMARY:INT202 | Final Exam | Theories of International Relations (Groupe 1
+ \, Groupe 2\, Groupe 3) [INT202]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10711&month=12&year=2026#calendar_event_74099
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125400Z
+UID:event-calendar-event-74118
+DTSTART:20261218T090000Z
+DTEND:20261218T113000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-A1-02)
+SEQUENCE:0
+SUMMARY:INT201 | Final Exam | Foreign Policy Analysis (Groupe 1\, Groupe 2)
+  [INT201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10710&month=12&year=2026#calendar_event_74118
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T130100Z
+UID:event-calendar-event-74133
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-G1-02) / Groupe 2 (A-G1-01)
+SEQUENCE:0
+SUMMARY:ECO204P | Final Exam | Development Microeconomics (Groupe 1\, Group
+ e 2) [ECO204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10704&month=12&year=2026#calendar_event_74133
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -6140,6 +6795,95 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  لة 2026 2027.pdf</a></span></p>
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112800Z
+UID:event-calendar-event-74054
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL212 | Final Exam | Systèmes Politiques Comparés et Philosophie
+  Politique [POL212]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10770&month=12&year=2026#calendar_event_74054
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74065
+DTSTART:20261215T133000Z
+DTEND:20261215T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:INT012ELM | Final Exam | Emerging Global Security Governance [INT01
+ 2ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10729&month=12&year=2026#calendar_event_74065
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T094800Z
+UID:event-calendar-event-73985
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+CLASS:PUBLIC
+LOCATION:A-H0-02
+SEQUENCE:0
+SUMMARY:Examen final [LAN002C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11218&month=12&year=2026#calendar_event_73985
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114400Z
+UID:event-calendar-event-74089
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-C1-01) / Groupe 2 (B-C1-02)
+SEQUENCE:0
+SUMMARY:POL203 | Final Exam | Politique et Economie (Groupe 1\, Groupe 2) [
+ POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#calendar_event_74089
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125700Z
+UID:event-calendar-event-74130
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-01
+SEQUENCE:0
+SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10715&month=12&year=2026#calendar_event_74130
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68584
 DTSTART:20261102T093000Z
@@ -6581,6 +7325,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_68386
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T151300Z
+UID:event-calendar-event-67548
+DTSTART:20261202T180000Z
+DTEND:20261202T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: 	B-F0-02
+SEQUENCE:0
+SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
+ n [ECO003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10720&month=12&year=2026#calendar_event_67548
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68398
 DTSTART:20261203T100000Z
@@ -6591,19 +7348,6 @@ SEQUENCE:0
 SUMMARY:LAW208 | Q&A | Legal Practice Laboratory I (Public law) [LAW208]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10762&month=12&year=2026#calendar_event_68398
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T155600Z
-UID:event-calendar-event-67548
-DTSTART:20261203T150000Z
-DTEND:20261203T180000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=12&year=2026#calendar_event_67548
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -6646,6 +7390,82 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74028
+DTSTART:20261214T090000Z
+DTEND:20261214T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (A-A1-02) / Groupe 2 (A-F0-02)
+SEQUENCE:0
+SUMMARY:POL201 | Final Exam | Institutions Politiques Marocaines (Groupe 1\
+ , Groupe 2) [POL201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10769&month=12&year=2026#calendar_event_74028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T112800Z
+UID:event-calendar-event-74052
+DTSTART:20261215T090000Z
+DTEND:20261215T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-02
+SEQUENCE:0
+SUMMARY:LAW208 | Final Exam | Legal Practice Laboratory I (Public law) [LAW
+ 208]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10762&month=12&year=2026#calendar_event_74052
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114200Z
+UID:event-calendar-event-74073
+DTSTART:20261216T090000Z
+DTEND:20261216T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H0-02) / Groupe 2 (B-H1-01) / Groupe 3 (B-H0-01)
+SEQUENCE:0
+SUMMARY:LAW201 | Final Exam | Public International Law (Groupe 1\, Groupe 2
+ \, Groupe 3) [LAW201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10713&month=12&year=2026#calendar_event_74073
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74120
+DTSTART:20261218T090000Z
+DTEND:20261218T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-C1-01
+SEQUENCE:0
+SUMMARY:LAW305 | Final Exam | Droit Administratif [LAW305]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10765&month=12&year=2026#calendar_event_74120
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125700Z
+UID:event-calendar-event-74130
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-E1-01
+SEQUENCE:0
+SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10715&month=12&year=2026#calendar_event_74130
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T130100Z
+UID:event-calendar-event-74137
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:ECO003ELM | Final Exam | Marché des Capitaux: Techniques et Organi
+ sation [ECO003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10720&month=12&year=2026#calendar_event_74137
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261101T142100Z
@@ -7513,29 +8333,60 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=12&year=2026#calendar_event_73976
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
+DTSTAMP:20261201T152400Z
 UID:event-calendar-event-68573
 DTSTART:20261202T090000Z
-DTEND:20261202T121500Z
+DTEND:20261202T103000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
+LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
+ oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
 SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science [POL101]
+SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 1\, 
+ Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [POL101]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10743&month=12&year=2026#calendar_event_68573
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T161500Z
+DTSTAMP:20261201T152500Z
+UID:event-calendar-event-74140
+DTSTART:20261202T104500Z
+DTEND:20261202T121500Z
+CLASS:PUBLIC
+LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
+ oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
+SEQUENCE:0
+SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 6\, 
+ Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [POL101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10743&month=12&year=2026#calendar_event_74140
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T201400Z
 UID:event-calendar-event-73913
 DTSTART:20261202T143000Z
-DTEND:20261202T174500Z
+DTEND:20261202T160000Z
 CLASS:PUBLIC
-LOCATION:
+LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
+ oom: B-H0-01 / Groupe 4 - Room: B-H0-02
 SEQUENCE:0
-SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités [D
- AT104]
+SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités (G
+ roupe 1\, Groupe 2\, Groupe 3\, Groupe 4) [DAT104]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10738&month=12&year=2026#calendar_event_73913
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T201500Z
+UID:event-calendar-event-74139
+DTSTART:20261202T161500Z
+DTEND:20261202T174500Z
+CLASS:PUBLIC
+LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
+ oom: B-H0-01 / Groupe 8 - Room: B-H0-02 
+SEQUENCE:0
+SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
+ oupe 5\, Groupe 6\, Groupe 7\, Groupe 8) [DAT104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10738&month=12&year=2026#calendar_event_74139
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -7616,5 +8467,101 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111500Z
+UID:event-calendar-event-74026
+DTSTART:20261214T090000Z
+DTEND:20261214T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:LAW101 | Final Exam | Introduction à l'Etude du Droit (Groupe 1\, 
+ Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Groupe 8
+ ) [LAW101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10742&month=12&year=2026#calendar_event_74026
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T111600Z
+UID:event-calendar-event-74040
+DTSTART:20261214T133000Z
+DTEND:20261214T163000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:RES101 | Final Exam | Méthodes d'Apprentissage Appliquées (Groupe
+  1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Gro
+ upe 8) [RES101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10744&month=12&year=2026#calendar_event_74040
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T113100Z
+UID:event-calendar-event-74061
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-C0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:ECO101 | Final Exam | Introduction à l'Analyse Economique (Groupe 
+ 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Grou
+ pe 8) [ECO101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10740&month=12&year=2026#calendar_event_74061
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T114400Z
+UID:event-calendar-event-74080
+DTSTART:20261216T133000Z
+DTEND:20261216T143000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:POL101 | Final Exam | Introduction to Political Science (Groupe 1\,
+  Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7\, Groupe 
+ 8) [POL101]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10743&month=12&year=2026#calendar_event_74080
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T120800Z
+UID:event-calendar-event-74093
+DTSTART:20261217T090000Z
+DTEND:20261217T110000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-I0
+ -01)
+SEQUENCE:0
+SUMMARY:DAT104 | Final Exam | Statistiques Descriptives et Probabilités (G
+ roupe 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Groupe 7)
+  [DAT104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10738&month=12&year=2026#calendar_event_74093
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T125500Z
+UID:event-calendar-event-74126
+DTSTART:20261218T133000Z
+DTEND:20261218T160000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
+ upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
+ -02) / Groupe 8 (B-I0-01)
+SEQUENCE:0
+SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
+ ne (Groupe 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6\, Grou
+ pe 7\, Groupe 8) [HIS103]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 END:VCALENDAR
