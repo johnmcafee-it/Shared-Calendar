@@ -3,42 +3,6 @@ VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68223
-DTSTART:20261102T164500Z
-DTEND:20261102T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: 	B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68223
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69536
-DTSTART:20261102T170000Z
-DTEND:20261102T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Self Study /  Vérifiez auprès de votre professeur [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69536
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68351
 DTSTART:20261103T133000Z
 DTEND:20261103T163000Z
@@ -614,12 +578,434 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10713&month=12&year=2026#calendar_event_68356
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T160200Z
+DTSTAMP:20261202T130600Z
+UID:event-assignment-34031
+DTSTART:20261203T073000Z
+DTEND:20261203T073000Z
+CLASS:PUBLIC
+DESCRIPTION:PDF of presentation sample:\n\n [HA2017 Impact of Trump's Twit
+ ter on AFP towards Pakistan and NK-1.pdf] (https://um6p.instructure.com/co
+ urses/10710/files/841844?wrap=1)\n\n \n\nCase Study Presentation (group a
+ ssignment)\n\nThis assignment will count 15% towards your final mark.\n\nO
+ bjectives:\n\nThis assignment aims to gauge students' proficiency in the a
+ nalysis of real-world foreign policy case studies\, applying the analytica
+ l tools and knowledge acquired throughout the course. It provides a platfo
+ rm for students to refine their capabilities in constructing and reinforci
+ ng arguments in a substantiated and coherent manner.\n\nIt fosters collabo
+ ration among team members\, strengthening their capacity to work effective
+ ly in a group setting and hones students' skills in oral presentation\, fo
+ stering ability to convey complex ideas with clarity and impact.\n\nDescri
+ ption:\n\nThis is a group assignment that entails an oral presentation and
+  the submission of presentation slides (in PDF format) via Canvas.\n\nTeam
+ s must enroll via Canvas (Case Study Presentation assignment) and ensure t
+ hat the group name and composition remains the same as in Group Assignment
+  1.\n\nAfter receiving approval for the research proposal (the first group
+  assignment)\, your team will delve deeper into your chosen case study\, a
+ iming to deliver an engaging oral presentation in class.\n\nThe primary go
+ al of this case study project is to provide a critical and well-substantia
+ ted analysis of a specific foreign policy case study\, drawing on the inst
+ ruments\, debates\, and theoretical insights explored during the course.\n
+ \n \n\nAssignment Overview:\n\nPhase 1: Research of Case Study and Prepar
+ ation of Presentation \n\n*\n\nResearch of Case Study: In this part\, stu
+ dents are required to conduct in-depth research on their chosen foreign po
+ licy case study. The aim is to understand the context\, key actors and var
+ iables influencing FP decisions and outcomes of the chosen case study. AI 
+ tools may be used to assist in this phase\, but their usage should be inte
+ ractive and guided (i.e. prompts to assist in structuring the presentation
+  and researching different components).\n\n*\n\nPreparation of Presentatio
+ n: Once the research is complete\, students should start working on  the 
+ presentation slides. AI tools can assist in this phase by providing genera
+ l guidance\, suggestions\, and feedback on different parts of the presenta
+ tion. However\, AI should not unilaterally shape or drive the presentation
+  or its content. Instead\, the group should engage in a dialogue with the 
+ AI chatbot to assist in organizing their thoughts and organise the present
+ ation. Prompts provided to the AI should showcase  research and analytica
+ l skills\, demonstrating the group's ability to refine the project directi
+ on. Proper attribution must be given to any AI-generated content\, which s
+ hould be highlighted in text and duly referenced in the sources slide at t
+ he end of the presentation.\n\n It's essential to acknowledge that AI cha
+ tbots may introduce biases and inaccuracies\, so all AI-generated content 
+ must be meticulously verified. Students will be held responsible for any f
+ actual inaccuracies or biases that may appear in their final presentation.
+ \n\nAdditionally\, students must document all interactions with the AI cha
+ tbot in a separate file\, which must be submitted along with the presentat
+ ion slides.\n\n \n\nPhase 2: Case Study Presentation and Submission of Pr
+ esentation Slides \n\nThis phase involves the oral presentation in class 
+ and submission of the presentation slides via canvas.\n\n1. Case Study Pre
+ sentation: The group is required to deliver an engaging and informative pr
+ esentation that should not exceed 15 minutes\, including time for discussi
+ on. Effective engagement with the audience during the presentation is cruc
+ ial\, and feedback from peers and instructors will help refine the analysi
+ s and presentation skills. \n\n    Presentation Guidelines:\n\n*\n\n* P
+ resentations will take place in the sessions scheduled in the last two tea
+ ching weeks. An extra session may be necessary in addition to the normal s
+ echeduled sessions to ensure all groups present their work. Six groups wil
+ l be presenting in each session (2hrs)\n\n* The presentation should not ex
+ ceed 15 minutes (plan for max 8 slides)\, including time for discussion.\n
+ \n* Effective preparation is essential to engage your peers in meaningful 
+ debates\, and this engagement will be factored into your group's assessmen
+ t (refer to assessment criteria below).\n\n* Avoid reading from a script\,
+  this will reflect negatively on the presentation grade.\n\n* At the end o
+ f your presentation include two extra slides (no need to present in class)
+ \n\n* one slide with a list of all references used (APA style) and AI tool
+ s utilised\n\n* one slide providing a summary of how you used AI in assist
+ ing you preparing the presentation + what were the limitations and the str
+ ong points of using it.  Failure to do so will reflect negatively on your
+  grade.\n\n \n\n3. Submission \n\n*\n\n* After the presentation\, submit
+  your PowerPoint slides converted into PDF format via the Canvas platform.
+  This submission must be made in the 48hs following the presentation in cl
+ ass\n\n* Feedback and grades will not be provided until the slides are sub
+ mitted. Any modifications made to the original slides to address relevant 
+ feedback received during the presentation should be highlighted. Such alte
+ rations may positively impact your grade for this assignment.\n\n* Ensure 
+ that all AI-generated content/ideas is properly attributed (highlighted in
+ -text and cited in the reference list at the end) in your presentation. No
+  need to highlight parts that use was confined to language editing.\n\n* I
+ f you used AI\, please submit a file documenting your interactions with th
+ e AI chatabot covering all stages of preparation of the oral presentation 
+ (no need to include use regarding language editing). \n\n \n\nGroups' dy
+ namics: Please note that all group members receive the same mark. The gro
+ up is responsible for its own dynamics to ensure an even contribution by a
+ ll. However\, if you feel the workload distribution was unfair despite all
+  efforts by the team\, please get in touch with the TAs. Low-performing te
+ am members will be downgraded accordingly.\n\n Academic dishonesty (i.e.
+  plagiarism) will result in severe academic consequences. Ensure that all 
+ sources\, including those generated with the assistance of AI chatbots\, a
+ re properly referenced\, and AI content is clearly attributed (i.e. highli
+ ghted) in all documents submitted.\n\n \n\n Assessment criteria for Grou
+ p Case Study (25% of final grade)\n\nExcellent to Outstanding\n\n(18 to 20
+ )\n\nGood to Very Good\n\n(14-17)\n\nBorderline to satisfactory\n\n(10-13)
+ \n\nFailed\n\n(1-9)\n\nPresentation\n\n20%\n\nThe presentation was outstan
+ ding in most areas. It was clearly structured\, verbally engaging\, ideas 
+ were extremely well-articulated\, slides were visually appealing and very 
+ well-organised. Perfect time management\n\n* The presentation was above ad
+ equate in most areas. It was sensibly structured and verbally well-articul
+ ated and the slides were well-organised and visually interesting. Good tim
+ e management.\n\nThe presentation was adequate in most areas. Although ove
+ rall logic\, some limitations in verbal articulation and organization of s
+ lides were apparent.  Reasonable time management.\n\nThe presentation was
+  lacking in most areas. Serious limitations in verbal articulation and the
+  slides were poorly organised making it difficult for the audience to foll
+ ow the presenter's train of thought.\n\nResearch inquiry and analysis\n\n6
+ 0%\n\nThe research question is pertinent and clear\,  and the choice of c
+ ase is well-substantiated. The team was able to demonstrate how it fits in
+ to the broader FPA context/literature. Research aims are clear and the inq
+ uiry line is thorough.\n\nThe analysis of case study revealed a sophistica
+ ted level of reflection building upon relevant concepts and theories/appro
+ aches\, but also offering independent insights. Findings and conclusions a
+ re a clear outcome of the research inquiry and provide an objective answer
+  to the research question\n\nThe research question is pertinent and clear.
+  The case study is  well-justified.  Research aims are reasonably clear 
+ and inquiry line is overall logic. \n\nResearch aims are reasonably clear
+  and inquiry line is logic.\n\nThe analysis of the case study demonstrates
+  a good understanding of the topic and familiarity with related concepts\,
+  debates and approaches\, and some ability to think analytically and criti
+ cally supported by a fair amount of research. Findings and conclusions lar
+ gely derive from the research inquiry and provide an objective answer to t
+ he research question.\n\nThe research question is sensible but needs refin
+ ement. The case study could have been more pertinent / better justified. R
+ esearch aims and or inquiry line is not clear at points. \n\nThe Analysis
+  of case study is largely descriptive/anecdotal.  The analysis is not ent
+ irely persuasive and demonstrates limited knowledge of relevant concepts/t
+ heories/ debates and a minimal effort to explore the chosen topic in a tho
+ ughtful manner supported by patchy research. Findings and conclusions are 
+ at least in part a derivative of the research conducted and partly respond
+  to the research question.\n\nThe research question is unfocused or unclea
+ r. The case study is irrelevant or poorly justified. Aims and enquiry lin
+ e were problematic or unclear resulting in an unorganized research inquiry
+ .\n\nThe analysis is lacking or purely anecdotal with no connection to rel
+ evant literature. The analysis is vague or somewhat biased\, demonstrates 
+ largely incorrect application or no use of theoretical and practical persp
+ ectives\, and is insufficiently supported by relevant research. Findings a
+ nd conclusions are unrelated to the research inquiry and do not address th
+ e research question.\n\nDiscussion\n\n10%\n\nThe discussion was well-plann
+ ed and guided by the team eliciting an exceptional response from colleague
+ s. The team answered questions about the case study easily and directly.\n
+ \nThe discussion was reasonably well planned and guided by the team elicit
+ ing interest from colleagues. The team was able to answer most questions e
+ ffectively.\n\nThe discussion revealed limited planning and guidance from 
+ the team eliciting little interest from colleagues. The team partly addres
+ sed queries from the audience.\n\nThe discussion was unplanned and guidanc
+ e was lacking eliciting little or no interest from colleagues. The team wa
+ s unable to answer queries about the case study.\n\nReferencing and use of
+  AI tools 10%\n\nThe use of AI strictly complies with the instructions pro
+ vided\, and the prompts used demonstrate an extremely effective and balanc
+ ed interaction\, having most content (>85%) been generated independently. 
+ Sources referencing strictly follows APA style and AI generated content is
+  duly highlighted.\n\nThe use of AI goes beyond the ideal stipulation\, bu
+ t overall  complies with the instructions provided\, and the prompts used
+  demonstrate a reasonably effective and balanced interaction\, having at l
+ east 70% of the content been generated independently. Sources referencing 
+ follows in general the APA style rules and AI generated content is highlig
+ hted.\n\nThe use of AI encompasses all phases of the assignment\, does not
+  entirely  comply with the instructions provided\, and the prompts used d
+ emonstrate a simplistic interaction and reliance on the AI chatbot to driv
+ e ideas and content (little critical review and refining efforts by the gr
+ oup)\, with less than 60% of the content generated independently. Sources 
+ referencing do not all comply with APA style rules (lack of consistency) a
+ nd there are reasons to suspect that not all AI-generated content is duly 
+ highlighted.\n\nThe use of AI is extensive and fails to comply with the in
+ structions provided. Prompts use is inneffective (or the file documented t
+ hese is not submitted) demonstrating an incipient and high-reliance  on t
+ he AI chatbot to generate ideas and content\, with no evidence of critical
+  review nor refining efforts by the group. Less than 50% of the content is
+  generated independently. Sources referencing do not comply with APA style
+  rules (i.e. internet links) and there are reasons to suspect that most AI
+ -generated content is not duly highlighted.\n\n 
+SEQUENCE:0
+SUMMARY:Case study presentation  (15%) [INT201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10710&month=12&year=2026#assignment_34031
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>PDF of presentation sample:</strong
+ ></p>\n<p><strong>&nbsp\;<a class="instructure_file_link instructure_scrib
+ d_file inline_disabled" title="HA2017 Impact of Trump's Twitter on AFP tow
+ ards Pakistan and NK-1.pdf" href="https://um6p.instructure.com/courses/107
+ 10/files/841844?wrap=1" target="_blank" data-canvas-previewable="false" da
+ ta-api-endpoint="https://um6p.instructure.com/api/v1/courses/10710/files/8
+ 41844" data-api-returntype="File">HA2017 Impact of Trump's Twitter on AFP 
+ towards Pakistan and NK-1.pdf</a> </strong></p>\n<p>&nbsp\;</p>\n<p><span 
+ style="font-size: 18pt\;"><strong><span style="text-decoration: underline\
+ ;">Cas<span style="color: var(--ic-brand-font-color-dark)\; font-family: i
+ nherit\; text-decoration: underline\;">e Study Presentation (group assignm
+ ent)</span></span></strong></span></p>\n<p>T<strong>his assignment will co
+ unt <span style="color: #e62429\;">15% towards your final mark.</span></st
+ rong></p>\n<p><span style="color: #e03e2d\;"><strong>Objectives:</strong><
+ /span></p>\n<p><span>This assignment aims to gauge students' proficiency i
+ n the analysis of real-world foreign policy case studies\, applying the an
+ alytical tools and knowledge acquired throughout the course. It provides a
+  platform for students to refine their capabilities in constructing and re
+ inforcing arguments in a substantiated and coherent manner. </span></p>\n<
+ p><span>It fosters collaboration among team members\, strengthening their 
+ capacity to work effectively in a group setting and hones students' skills
+  in oral presentation\, fostering ability to convey complex ideas with cla
+ rity and impact.</span></p>\n<p><span style="color: #e03e2d\;"><strong>Des
+ cription:</strong></span></p>\n<p>This is a group assignment that <strong>
+ entails an oral presentation and the submission of presentation slides</st
+ rong> (in PDF format) via Canvas.</p>\n<p>Teams must enroll via Canvas (Ca
+ se Study Presentation assignment) and ensure that the group name and compo
+ sition remains the same as in Group Assignment 1.</p>\n<p>After receiving 
+ approval for the research proposal (the first group assignment)\, your tea
+ m will delve deeper into your chosen case study\, aiming to deliver an eng
+ aging oral presentation in class.</p>\n<p>The primary goal of this case st
+ udy project is to provide a critical and well-substantiated analysis of a 
+ specific foreign policy case study\, drawing on the instruments\, debates\
+ , and theoretical insights explored during the course.</p>\n<p>&nbsp\;</p>
+ \n<p><span style="color: #e03e2d\;"><strong>Assignment Overview:</strong><
+ /span></p>\n<p><span style="text-decoration: underline\;"><strong>Phase 1:
+  Research of Case Study and Preparation of Presentation&nbsp\;</strong></s
+ pan></p>\n<ol>\n<li>\n<p><strong>Research of Case Study:</strong> In this 
+ part\, students are required to conduct in-depth research on their chosen 
+ foreign policy case study. The aim is to understand the context\, key acto
+ rs and variables influencing FP decisions and outcomes of the chosen case 
+ study. AI tools may be used to assist in this phase\, but their usage shou
+ ld be interactive and guided (i.e. prompts to assist in structuring the pr
+ esentation and researching different components).</p>\n</li>\n<li>\n<p><st
+ rong>Preparation of Presentation:</strong> Once the research is complete\,
+  students should start working on&nbsp\; the presentation slides. AI tools
+  can assist in this phase by providing general guidance\, suggestions\, an
+ d feedback on different parts of the presentation. However\, AI should not
+  unilaterally shape or drive the presentation or its content. Instead\, th
+ e group should engage in a dialogue with the AI chatbot to assist in organ
+ izing their thoughts and organise the presentation. Prompts provided to th
+ e AI should showcase&nbsp\; research and analytical skills\, demonstrating
+  the group's ability to refine the project direction. Proper attribution m
+ ust be given to any AI-generated content\, which should be highlighted in 
+ text and duly referenced in the sources slide at the end of the presentati
+ on.</p>\n</li>\n</ol>\n<p>&nbsp\;It's essential to acknowledge that AI cha
+ tbots may introduce biases and inaccuracies\, so all AI-generated content 
+ must be meticulously verified. Students will be held responsible for any f
+ actual inaccuracies or biases that may appear in their final presentation.
+ </p>\n<p>Additionally\, students must document all interactions with the A
+ I chatbot in a separate file\, which must be submitted along with the pres
+ entation slides.</p>\n<p>&nbsp\;</p>\n<p><strong><span style="text-decorat
+ ion: underline\;">Phase 2: Case Study Presentation and Submission of Prese
+ ntation Slides</span>&nbsp\;</strong></p>\n<p>This phase involves the oral
+  presentation in class and submission of the presentation slides via canva
+ s.</p>\n<p><strong>1. Case Study Presentation:</strong> The group is requi
+ red to deliver an engaging and informative presentation that should not ex
+ ceed 15 minutes\, including time for discussion. Effective engagement with
+  the audience during the presentation is crucial\, and feedback from peers
+  and instructors will help refine the analysis and presentation skills.&nb
+ sp\;</p>\n<p><strong style="color: var(--ic-brand-font-color-dark)\; font-
+ family: inherit\; font-size: 1rem\;">&nbsp\; &nbsp\; Presentation Guidelin
+ es:</strong></p>\n<ul>\n<li style="list-style-type: none\;">\n<ul>\n<li><s
+ trong><span style="text-decoration: underline\;">Presentations will take p
+ lace in the sessions scheduled in the last two teaching weeks</span>. An <
+ span style="text-decoration: underline\;">extra session may be necessary i
+ n addition to the normal secheduled sessions to ensure all groups present 
+ their work</span>. Six groups will be presenting in each session (2hrs)</s
+ trong></li>\n<li>The presentation <strong>should not exceed 15 minutes (pl
+ an for max 8 slides)</strong>\,<span style="text-decoration: underline\;">
+  including time for discussion</span>.</li>\n<li>Effective preparation is 
+ essential to engage your peers in meaningful debates\, and this engagement
+  will be factored into your group's assessment (refer to assessment criter
+ ia below).</li>\n<li><strong>Avoid reading from a script\,</strong> t<span
+  style="text-decoration: underline\;">his will reflect negatively on the p
+ resentation grade</span>.</li>\n<li>At the end of your presentation <stron
+ g>include two extra slides </strong>(no need to present in class)\n<ul>\n<
+ li><strong>one slide with a list of all references used</strong> (APA styl
+ e) a<span style="text-decoration: underline\;">nd AI tools utilised</span>
+ </li>\n<li>one<strong> slide </strong>providing a <strong>summary of how y
+ ou used AI </strong>in assisting you preparing the presentation<strong> + 
+ what were the limitations and the strong points </strong>of using it.&nbsp
+ \; <span style="text-decoration: underline\;">Failure to do so will reflec
+ t negatively on your grade</span>.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>
+ \n<p>&nbsp\;</p>\n<p><strong>3. Submission&nbsp\;</strong></p>\n<ul>\n<li 
+ style="list-style-type: none\;">\n<ul>\n<li>After the presentation\, <stro
+ ng>submit your PowerPoint slides</strong> converted into PDF format via th
+ e Canvas platform. This submission <span style="text-decoration: underline
+ \;">must be made in the 48hs following the presentation </span>in class</l
+ i>\n<li>Feedback and grades will not be provided until the slides are subm
+ itted. Any modifications made to the original slides to address relevant f
+ eedback received during the presentation should be highlighted. <span styl
+ e="color: var(--ic-brand-font-color-dark)\; font-family: inherit\; font-si
+ ze: 1rem\;">Such alterations may positively impact your grade for this ass
+ ignment.</span></li>\n<li><strong>Ensure that all AI-generated content/ide
+ as is properly attributed </strong>(highlighted in-text and cited in the r
+ eference list at the end) in your presentation. No need to highlight parts
+  that use was confined to language editing.</li>\n<li>If you used AI\, ple
+ ase <strong>submit a file documenting your interactions with the AI </stro
+ ng>chatabot covering all stages of preparation of the oral presentation (n
+ o need to include use regarding language editing).&nbsp\;</li>\n</ul>\n</l
+ i>\n</ul>\n<p style="background: white\; margin: 9.0pt 0cm 9.0pt 0cm\;">&n
+ bsp\;</p>\n<p style="background: white\; margin: 9.0pt 0cm 9.0pt 0cm\;"><s
+ trong><span style="font-family: 'Lato'\,sans-serif\; color: #169179\;">Gro
+ ups' dynamics:&nbsp\;</span></strong><span style="font-family: 'Lato'\,san
+ s-serif\; color: #2d3b45\;">Please note that all group members receive the
+  same mark. The group is responsible for its own dynamics to ensure an eve
+ n contribution by all. However\, if you feel the workload distribution was
+  unfair despite all efforts by the team\, please get in touch with the TAs
+ . Low-performing team members will be downgraded accordingly.</span></p>\n
+ <p style="background: white\; text-align: start\; margin: 9.0pt 0cm 9.0pt 
+ 0cm\;"><strong><span style="font-family: 'Lato'\,sans-serif\; color: #2d3b
+ 45\;">&nbsp\;</span></strong><strong><span style="font-family: 'Lato'\,san
+ s-serif\; color: #169179\;">Academic dishonesty&nbsp\;</span></strong><spa
+ n style="font-family: 'Lato'\,sans-serif\; color: #2d3b45\;">(i.e. plagiar
+ ism) will result in severe academic consequences. Ensure that all sources\
+ , including those generated with the assistance of AI chatbots\, are prope
+ rly referenced\, and AI content is clearly attributed (i.e. highlighted) i
+ n all documents submitted.</span></p>\n<p style="background: white\; text-
+ align: start\; margin: 9.0pt 0cm 9.0pt 0cm\;">&nbsp\;</p>\n<p><strong><spa
+ n style="color: #e03e2d\;">&nbsp\;Assessment criteria for Group Case Study
+ </span> </strong>(25% of final grade)</p>\n<table style="width: 1402px\;" 
+ width="638">\n<tbody>\n<tr>\n<td style="width: 193.8px\;" width="91"></td>
+ \n<td style="width: 299.8px\;" width="134">\n<p>Excellent to Outstanding</
+ p>\n<p>(18 to 20)</p>\n</td>\n<td style="width: 277.8px\;" width="141">\n<
+ p>Good to Very Good</p>\n<p>(14-17)</p>\n</td>\n<td style="width: 299.8px\
+ ;" width="146">\n<p>Borderline to satisfactory</p>\n<p>(10-13)</p>\n</td>\
+ n<td style="width: 300.8px\;" width="127">\n<p>Failed</p>\n<p>(1-9)</p>\n<
+ /td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="91">\n<p>Presentati
+ on</p>\n<p>20%</p>\n</td>\n<td style="width: 299.8px\;" width="134">\n<p>T
+ he presentation was outstanding in most areas. It was clearly structured\,
+  verbally engaging\, ideas were extremely well-articulated\, slides were v
+ isually appealing and very well-organised. Perfect time management</p>\n</
+ td>\n<td style="width: 277.8px\;" width="141">\n<ol>\n<li>The presentation
+  was above adequate in most areas. It was sensibly structured and verbally
+  well-articulated and the slides were well-organised and visually interest
+ ing. Good time management.</li>\n</ol>\n</td>\n<td style="width: 299.8px\;
+ " width="146">\n<p>The presentation was adequate in most areas. Although o
+ verall logic\, some limitations in verbal articulation and organization of
+  slides were apparent.&nbsp\; Reasonable time management.</p>\n</td>\n<td 
+ style="width: 300.8px\;" width="127">\n<p>The presentation was lacking in 
+ most areas. Serious limitations in verbal articulation and the slides were
+  poorly organised making it difficult for the audience to follow the prese
+ nter's train of thought.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8p
+ x\;" width="91"></td>\n<td style="width: 299.8px\;" width="134"></td>\n<td
+  style="width: 277.8px\;" width="141"></td>\n<td style="width: 299.8px\;" 
+ width="146"></td>\n<td style="width: 300.8px\;" width="127"></td>\n</tr>\n
+ <tr>\n<td style="width: 193.8px\;" width="91">\n<p>Research inquiry and an
+ alysis</p>\n<p>60%</p>\n</td>\n<td style="width: 299.8px\;" width="134">\n
+ <p>The research question is pertinent and clear\,&nbsp\; and the choice of
+  case is well-substantiated. The team was able to demonstrate how it fits 
+ into the broader FPA context/literature. Research aims are clear and the i
+ nquiry line is thorough.</p>\n<p>The analysis of case study revealed a sop
+ histicated level of reflection building upon relevant concepts and theorie
+ s/approaches\, but also offering independent insights. <span style="color:
+  var(--ic-brand-font-color-dark)\; font-family: inherit\; font-size: 1rem\
+ ;">Findings and conclusions are a clear outcome of the research inquiry an
+ d provide an objective answer to the research question</span></p>\n</td>\n
+ <td style="width: 277.8px\;" width="141">\n<p>The research question is per
+ tinent and clear. The case study is&nbsp\; well-justified.&nbsp\; Research
+  aims are reasonably clear and inquiry line is overall logic.&nbsp\;</p>\n
+ <p>Research aims are reasonably clear and inquiry line is logic.</p>\n<p>T
+ he analysis of the case study demonstrates a good understanding of the top
+ ic and familiarity with related concepts\, debates and approaches\, and so
+ me ability to think analytically and critically supported by a fair amount
+  of research. Findings and conclusions largely derive from the research in
+ quiry and provide an objective answer to the research question.</p>\n</td>
+ \n<td style="width: 299.8px\;" width="146">\n<p>The research question is s
+ ensible but needs refinement. The case study could have been more pertinen
+ t / better justified. Research aims and or inquiry line is not clear at po
+ ints.&nbsp\;</p>\n<p>The Analysis of case study is largely descriptive/ane
+ cdotal.&nbsp\; The analysis is not entirely persuasive and demonstrates li
+ mited knowledge of relevant concepts/theories/ debates and a minimal effor
+ t to explore the chosen topic in a thoughtful manner supported by patchy r
+ esearch. Findings and conclusions are at least in part a derivative of the
+  research conducted and partly respond to the research question.</p>\n</td
+ >\n<td style="width: 300.8px\;" width="127">\n<p>The research question is 
+ unfocused or unclear. The case study is irrelevant or poorly justified.&nb
+ sp\;<span style="color: var(--ic-brand-font-color-dark)\; font-family: inh
+ erit\; font-size: 1rem\;">Aims and enquiry line were problematic or unclea
+ r resulting in an unorganized research inquiry. </span></p>\n<p>The analys
+ is is lacking or purely anecdotal with no connection to relevant literatur
+ e. The analysis is vague or somewhat biased\, demonstrates largely incorre
+ ct application or no use of theoretical and practical perspectives\, and i
+ s insufficiently supported by relevant research. Findings and conclusions 
+ are unrelated to the research inquiry and do not address the research ques
+ tion.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="91">\n<
+ p>Discussion</p>\n<p>10%</p>\n</td>\n<td style="width: 299.8px\;" width="1
+ 34">\n<p>The discussion was well-planned and guided by the team eliciting 
+ an exceptional response from colleagues. The team answered questions about
+  the case study easily and directly.</p>\n</td>\n<td style="width: 277.8px
+ \;" width="141">\n<p>The discussion was reasonably well planned and guided
+  by the team eliciting interest from colleagues. The team was able to answ
+ er most questions effectively.</p>\n</td>\n<td style="width: 299.8px\;" wi
+ dth="146">\n<p>The discussion revealed limited planning and guidance from 
+ the team eliciting little interest from colleagues. The team partly addres
+ sed queries from the audience.</p>\n</td>\n<td style="width: 300.8px\;" wi
+ dth="127">\n<p>The discussion was unplanned and guidance was lacking elici
+ ting little or no interest from colleagues. The team was unable to answer 
+ queries about the case study.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 1
+ 93.8px\;" width="91">Referencing and use of AI tools 10%</td>\n<td style="
+ width: 299.8px\;" width="134">The use of AI strictly complies with the ins
+ tructions provided\, and the prompts used demonstrate an extremely effecti
+ ve and balanced interaction\, having most content (&gt\;85%) been generate
+ d independently. Sources referencing strictly follows APA style and AI gen
+ erated content is duly highlighted.</td>\n<td style="width: 277.8px\;" wid
+ th="141">\n<p>The use of AI goes beyond the ideal stipulation\, but overal
+ l&nbsp\; complies with the instructions provided\, and the prompts used de
+ monstrate a reasonably effective and balanced interaction\, having at leas
+ t 70% of the content been generated independently. Sources referencing fol
+ lows in general the APA style rules and AI generated content is highlighte
+ d.</p>\n</td>\n<td style="width: 299.8px\;" width="146">\n<p>The use of AI
+  encompasses all phases of the assignment\, does not entirely&nbsp\; compl
+ y with the instructions provided\, and the prompts used demonstrate a simp
+ listic interaction and reliance on the AI chatbot to drive ideas and conte
+ nt (little critical review and refining efforts by the group)\, with less 
+ than 60% of the content generated independently. Sources referencing do no
+ t all comply with APA style rules (lack of consistency) and there are reas
+ ons to suspect that not all AI-generated content is duly highlighted.</p>\
+ n</td>\n<td style="width: 300.8px\;" width="127">\n<p>The use of AI is ext
+ ensive and fails to comply with the instructions provided. Prompts use is 
+ inneffective (or the file documented these is not submitted) demonstrating
+  an incipient and high-reliance&nbsp\; on the AI chatbot to generate ideas
+  and content\, with no evidence of critical review nor refining efforts by
+  the group. Less than 50% of the content is generated independently. Sourc
+ es referencing do not comply with APA style rules (i.e. internet links) an
+ d there are reasons to suspect that most AI-generated content is not duly 
+ highlighted.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="
+ 91"></td>\n<td style="width: 299.8px\;" width="134"></td>\n<td style="widt
+ h: 277.8px\;" width="141"></td>\n<td style="width: 299.8px\;" width="146">
+ </td>\n<td style="width: 300.8px\;" width="127"></td>\n</tr>\n</tbody>\n</
+ table>\n<p>&nbsp\;</p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T184600Z
 UID:event-calendar-event-73940
 DTSTART:20261203T110000Z
-DTEND:20261203T120000Z
+DTEND:20261203T130000Z
 CLASS:PUBLIC
-LOCATION:
+LOCATION:Building A - Room: 	A-F0-01
 SEQUENCE:0
 SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -650,12 +1036,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=12&year=2026#calendar_event_68212
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
+DTSTAMP:20261202T133500Z
 UID:event-calendar-event-68228
 DTSTART:20261203T170000Z
 DTEND:20261203T174500Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
+LOCATION:Building B - Room: 	B-G0-01
 SEQUENCE:0
 SUMMARY:INT202 | Q&A | Theories of International Relations [INT202]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -948,30 +1334,6 @@ SEQUENCE:0
 SUMMARY:Examen final [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74017
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69536
-DTSTART:20261102T170000Z
-DTEND:20261102T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Self Study /  Vérifiez auprès de votre professeur [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69536
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -1630,31 +1992,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T130300Z
-UID:event-calendar-event-68073
-DTSTART:20261102T133000Z
-DTEND:20261102T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:INT001E | Lecture | Area Studies\, Geopolitics\, and Global Affairs
-  [INT001ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10723&month=11&year=2026#calendar_event_68073
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68437
 DTSTART:20261103T100000Z
 DTEND:20261103T120000Z
@@ -2280,10 +2617,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=12&year=2026#calendar_event_74028
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T111600Z
+DTSTAMP:20261202T201300Z
 UID:event-calendar-event-74035
 DTSTART:20261214T133000Z
-DTEND:20261214T163000Z
+DTEND:20261214T153000Z
 CLASS:PUBLIC
 LOCATION:Building A - Room: A-A1-02
 SEQUENCE:0
@@ -2353,18 +2690,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN008C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11215&month=12&year=2026#calendar_event_74009
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3099,30 +3424,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67427
-DTSTART:20261102T090000Z
-DTEND:20261102T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:DAT203 | Lecture | Mathématiques et Optimisation [DAT203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10745&month=11&year=2026#calendar_event_67427
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261029T155800Z
-UID:event-calendar-event-73496
-DTSTART:20261102T164500Z
-DTEND:20261102T194500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:ECO201 | Lecture | Microéconomie 1 [ECO201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10746&month=11&year=2026#calendar_event_73496
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67591
 DTSTART:20261104T090000Z
 DTEND:20261104T110000Z
@@ -3819,61 +4120,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10745&month=12&year=2026#calendar_event_74114
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261101T142100Z
-UID:event-calendar-event-68336
-DTSTART:20261102T090000Z
-DTEND:20261102T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:LAW101 | Lecture | Introduction à l'Etude du Droit [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68336
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68751
-DTSTART:20261102T133000Z
-DTEND:20261102T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68751
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261029T151400Z
-UID:event-calendar-event-69367
-DTSTART:20261102T144000Z
-DTEND:20261102T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées [RES101
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69367
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261029T151300Z
-UID:event-calendar-event-73538
-DTSTART:20261102T154500Z
-DTEND:20261102T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73538
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261102T165800Z
 UID:event-calendar-event-71529
 DTSTART:20261103T120000Z
@@ -3974,7 +4220,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261027T151400Z
+DTSTAMP:20261202T182400Z
 UID:event-assignment-36472
 DTSTART;VALUE=DATE;VALUE=DATE:20261108
 CLASS:PUBLIC
@@ -4024,7 +4270,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p data-path-to-node="4">&nbsp\;</p>\n<p data-
  لم متغير الوحدة كاملة 2026 2027-1.pdf</a></span></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T155500Z
+DTSTAMP:20261202T184300Z
 UID:event-assignment-36473
 DTSTART;VALUE=DATE;VALUE=DATE:20261108
 CLASS:PUBLIC
@@ -5029,12 +5275,12 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  لمستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T112600Z
+DTSTAMP:20261202T201000Z
 UID:event-assignment-37076
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
 DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint les e
- xercices de langue (pages 6\, 8\,  et 4) à réaliser et à rendre au plu
+ xercices de langue (pages 6\, 8\,  et 9) à réaliser et à rendre au plu
  s tard le 6 décembre 2026.\n\nVeuillez respecter impérativement les cons
  ignes suivantes :\n\n*\n\nFormat des devoirs : Les exercices doivent être
   rédigés à la main. Aucun devoir au format Word ou généré à l'aide 
@@ -5050,7 +5296,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
  span>Vous trouverez ci-joint les exercices de langue (pages 6\, 8\,&nbsp\;
-  et 4) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
+  et 9) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
  /p>\n<p dir="ltr" data-path-to-node="4"><span>Veuillez respecter impérati
  vement les consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-no
  de="5">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-
@@ -5216,31 +5462,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67696
-DTSTART:20261102T133000Z
-DTEND:20261102T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-A0-02
-SEQUENCE:0
-SUMMARY:ECO222 | Lecture | Introduction à l'Économie du Développement [E
- CO222]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10707&month=11&year=2026#calendar_event_67696
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68223
-DTSTART:20261102T164500Z
-DTEND:20261102T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: 	B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68223
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -5659,12 +5880,434 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_67626
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T160200Z
+DTSTAMP:20261202T130600Z
+UID:event-assignment-34031
+DTSTART:20261203T073000Z
+DTEND:20261203T073000Z
+CLASS:PUBLIC
+DESCRIPTION:PDF of presentation sample:\n\n [HA2017 Impact of Trump's Twit
+ ter on AFP towards Pakistan and NK-1.pdf] (https://um6p.instructure.com/co
+ urses/10710/files/841844?wrap=1)\n\n \n\nCase Study Presentation (group a
+ ssignment)\n\nThis assignment will count 15% towards your final mark.\n\nO
+ bjectives:\n\nThis assignment aims to gauge students' proficiency in the a
+ nalysis of real-world foreign policy case studies\, applying the analytica
+ l tools and knowledge acquired throughout the course. It provides a platfo
+ rm for students to refine their capabilities in constructing and reinforci
+ ng arguments in a substantiated and coherent manner.\n\nIt fosters collabo
+ ration among team members\, strengthening their capacity to work effective
+ ly in a group setting and hones students' skills in oral presentation\, fo
+ stering ability to convey complex ideas with clarity and impact.\n\nDescri
+ ption:\n\nThis is a group assignment that entails an oral presentation and
+  the submission of presentation slides (in PDF format) via Canvas.\n\nTeam
+ s must enroll via Canvas (Case Study Presentation assignment) and ensure t
+ hat the group name and composition remains the same as in Group Assignment
+  1.\n\nAfter receiving approval for the research proposal (the first group
+  assignment)\, your team will delve deeper into your chosen case study\, a
+ iming to deliver an engaging oral presentation in class.\n\nThe primary go
+ al of this case study project is to provide a critical and well-substantia
+ ted analysis of a specific foreign policy case study\, drawing on the inst
+ ruments\, debates\, and theoretical insights explored during the course.\n
+ \n \n\nAssignment Overview:\n\nPhase 1: Research of Case Study and Prepar
+ ation of Presentation \n\n*\n\nResearch of Case Study: In this part\, stu
+ dents are required to conduct in-depth research on their chosen foreign po
+ licy case study. The aim is to understand the context\, key actors and var
+ iables influencing FP decisions and outcomes of the chosen case study. AI 
+ tools may be used to assist in this phase\, but their usage should be inte
+ ractive and guided (i.e. prompts to assist in structuring the presentation
+  and researching different components).\n\n*\n\nPreparation of Presentatio
+ n: Once the research is complete\, students should start working on  the 
+ presentation slides. AI tools can assist in this phase by providing genera
+ l guidance\, suggestions\, and feedback on different parts of the presenta
+ tion. However\, AI should not unilaterally shape or drive the presentation
+  or its content. Instead\, the group should engage in a dialogue with the 
+ AI chatbot to assist in organizing their thoughts and organise the present
+ ation. Prompts provided to the AI should showcase  research and analytica
+ l skills\, demonstrating the group's ability to refine the project directi
+ on. Proper attribution must be given to any AI-generated content\, which s
+ hould be highlighted in text and duly referenced in the sources slide at t
+ he end of the presentation.\n\n It's essential to acknowledge that AI cha
+ tbots may introduce biases and inaccuracies\, so all AI-generated content 
+ must be meticulously verified. Students will be held responsible for any f
+ actual inaccuracies or biases that may appear in their final presentation.
+ \n\nAdditionally\, students must document all interactions with the AI cha
+ tbot in a separate file\, which must be submitted along with the presentat
+ ion slides.\n\n \n\nPhase 2: Case Study Presentation and Submission of Pr
+ esentation Slides \n\nThis phase involves the oral presentation in class 
+ and submission of the presentation slides via canvas.\n\n1. Case Study Pre
+ sentation: The group is required to deliver an engaging and informative pr
+ esentation that should not exceed 15 minutes\, including time for discussi
+ on. Effective engagement with the audience during the presentation is cruc
+ ial\, and feedback from peers and instructors will help refine the analysi
+ s and presentation skills. \n\n    Presentation Guidelines:\n\n*\n\n* P
+ resentations will take place in the sessions scheduled in the last two tea
+ ching weeks. An extra session may be necessary in addition to the normal s
+ echeduled sessions to ensure all groups present their work. Six groups wil
+ l be presenting in each session (2hrs)\n\n* The presentation should not ex
+ ceed 15 minutes (plan for max 8 slides)\, including time for discussion.\n
+ \n* Effective preparation is essential to engage your peers in meaningful 
+ debates\, and this engagement will be factored into your group's assessmen
+ t (refer to assessment criteria below).\n\n* Avoid reading from a script\,
+  this will reflect negatively on the presentation grade.\n\n* At the end o
+ f your presentation include two extra slides (no need to present in class)
+ \n\n* one slide with a list of all references used (APA style) and AI tool
+ s utilised\n\n* one slide providing a summary of how you used AI in assist
+ ing you preparing the presentation + what were the limitations and the str
+ ong points of using it.  Failure to do so will reflect negatively on your
+  grade.\n\n \n\n3. Submission \n\n*\n\n* After the presentation\, submit
+  your PowerPoint slides converted into PDF format via the Canvas platform.
+  This submission must be made in the 48hs following the presentation in cl
+ ass\n\n* Feedback and grades will not be provided until the slides are sub
+ mitted. Any modifications made to the original slides to address relevant 
+ feedback received during the presentation should be highlighted. Such alte
+ rations may positively impact your grade for this assignment.\n\n* Ensure 
+ that all AI-generated content/ideas is properly attributed (highlighted in
+ -text and cited in the reference list at the end) in your presentation. No
+  need to highlight parts that use was confined to language editing.\n\n* I
+ f you used AI\, please submit a file documenting your interactions with th
+ e AI chatabot covering all stages of preparation of the oral presentation 
+ (no need to include use regarding language editing). \n\n \n\nGroups' dy
+ namics: Please note that all group members receive the same mark. The gro
+ up is responsible for its own dynamics to ensure an even contribution by a
+ ll. However\, if you feel the workload distribution was unfair despite all
+  efforts by the team\, please get in touch with the TAs. Low-performing te
+ am members will be downgraded accordingly.\n\n Academic dishonesty (i.e.
+  plagiarism) will result in severe academic consequences. Ensure that all 
+ sources\, including those generated with the assistance of AI chatbots\, a
+ re properly referenced\, and AI content is clearly attributed (i.e. highli
+ ghted) in all documents submitted.\n\n \n\n Assessment criteria for Grou
+ p Case Study (25% of final grade)\n\nExcellent to Outstanding\n\n(18 to 20
+ )\n\nGood to Very Good\n\n(14-17)\n\nBorderline to satisfactory\n\n(10-13)
+ \n\nFailed\n\n(1-9)\n\nPresentation\n\n20%\n\nThe presentation was outstan
+ ding in most areas. It was clearly structured\, verbally engaging\, ideas 
+ were extremely well-articulated\, slides were visually appealing and very 
+ well-organised. Perfect time management\n\n* The presentation was above ad
+ equate in most areas. It was sensibly structured and verbally well-articul
+ ated and the slides were well-organised and visually interesting. Good tim
+ e management.\n\nThe presentation was adequate in most areas. Although ove
+ rall logic\, some limitations in verbal articulation and organization of s
+ lides were apparent.  Reasonable time management.\n\nThe presentation was
+  lacking in most areas. Serious limitations in verbal articulation and the
+  slides were poorly organised making it difficult for the audience to foll
+ ow the presenter's train of thought.\n\nResearch inquiry and analysis\n\n6
+ 0%\n\nThe research question is pertinent and clear\,  and the choice of c
+ ase is well-substantiated. The team was able to demonstrate how it fits in
+ to the broader FPA context/literature. Research aims are clear and the inq
+ uiry line is thorough.\n\nThe analysis of case study revealed a sophistica
+ ted level of reflection building upon relevant concepts and theories/appro
+ aches\, but also offering independent insights. Findings and conclusions a
+ re a clear outcome of the research inquiry and provide an objective answer
+  to the research question\n\nThe research question is pertinent and clear.
+  The case study is  well-justified.  Research aims are reasonably clear 
+ and inquiry line is overall logic. \n\nResearch aims are reasonably clear
+  and inquiry line is logic.\n\nThe analysis of the case study demonstrates
+  a good understanding of the topic and familiarity with related concepts\,
+  debates and approaches\, and some ability to think analytically and criti
+ cally supported by a fair amount of research. Findings and conclusions lar
+ gely derive from the research inquiry and provide an objective answer to t
+ he research question.\n\nThe research question is sensible but needs refin
+ ement. The case study could have been more pertinent / better justified. R
+ esearch aims and or inquiry line is not clear at points. \n\nThe Analysis
+  of case study is largely descriptive/anecdotal.  The analysis is not ent
+ irely persuasive and demonstrates limited knowledge of relevant concepts/t
+ heories/ debates and a minimal effort to explore the chosen topic in a tho
+ ughtful manner supported by patchy research. Findings and conclusions are 
+ at least in part a derivative of the research conducted and partly respond
+  to the research question.\n\nThe research question is unfocused or unclea
+ r. The case study is irrelevant or poorly justified. Aims and enquiry lin
+ e were problematic or unclear resulting in an unorganized research inquiry
+ .\n\nThe analysis is lacking or purely anecdotal with no connection to rel
+ evant literature. The analysis is vague or somewhat biased\, demonstrates 
+ largely incorrect application or no use of theoretical and practical persp
+ ectives\, and is insufficiently supported by relevant research. Findings a
+ nd conclusions are unrelated to the research inquiry and do not address th
+ e research question.\n\nDiscussion\n\n10%\n\nThe discussion was well-plann
+ ed and guided by the team eliciting an exceptional response from colleague
+ s. The team answered questions about the case study easily and directly.\n
+ \nThe discussion was reasonably well planned and guided by the team elicit
+ ing interest from colleagues. The team was able to answer most questions e
+ ffectively.\n\nThe discussion revealed limited planning and guidance from 
+ the team eliciting little interest from colleagues. The team partly addres
+ sed queries from the audience.\n\nThe discussion was unplanned and guidanc
+ e was lacking eliciting little or no interest from colleagues. The team wa
+ s unable to answer queries about the case study.\n\nReferencing and use of
+  AI tools 10%\n\nThe use of AI strictly complies with the instructions pro
+ vided\, and the prompts used demonstrate an extremely effective and balanc
+ ed interaction\, having most content (>85%) been generated independently. 
+ Sources referencing strictly follows APA style and AI generated content is
+  duly highlighted.\n\nThe use of AI goes beyond the ideal stipulation\, bu
+ t overall  complies with the instructions provided\, and the prompts used
+  demonstrate a reasonably effective and balanced interaction\, having at l
+ east 70% of the content been generated independently. Sources referencing 
+ follows in general the APA style rules and AI generated content is highlig
+ hted.\n\nThe use of AI encompasses all phases of the assignment\, does not
+  entirely  comply with the instructions provided\, and the prompts used d
+ emonstrate a simplistic interaction and reliance on the AI chatbot to driv
+ e ideas and content (little critical review and refining efforts by the gr
+ oup)\, with less than 60% of the content generated independently. Sources 
+ referencing do not all comply with APA style rules (lack of consistency) a
+ nd there are reasons to suspect that not all AI-generated content is duly 
+ highlighted.\n\nThe use of AI is extensive and fails to comply with the in
+ structions provided. Prompts use is inneffective (or the file documented t
+ hese is not submitted) demonstrating an incipient and high-reliance  on t
+ he AI chatbot to generate ideas and content\, with no evidence of critical
+  review nor refining efforts by the group. Less than 50% of the content is
+  generated independently. Sources referencing do not comply with APA style
+  rules (i.e. internet links) and there are reasons to suspect that most AI
+ -generated content is not duly highlighted.\n\n 
+SEQUENCE:0
+SUMMARY:Case study presentation  (15%) [INT201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10710&month=12&year=2026#assignment_34031
+X-ALT-DESC;FMTTYPE=text/html:<p><strong>PDF of presentation sample:</strong
+ ></p>\n<p><strong>&nbsp\;<a class="instructure_file_link instructure_scrib
+ d_file inline_disabled" title="HA2017 Impact of Trump's Twitter on AFP tow
+ ards Pakistan and NK-1.pdf" href="https://um6p.instructure.com/courses/107
+ 10/files/841844?wrap=1" target="_blank" data-canvas-previewable="false" da
+ ta-api-endpoint="https://um6p.instructure.com/api/v1/courses/10710/files/8
+ 41844" data-api-returntype="File">HA2017 Impact of Trump's Twitter on AFP 
+ towards Pakistan and NK-1.pdf</a> </strong></p>\n<p>&nbsp\;</p>\n<p><span 
+ style="font-size: 18pt\;"><strong><span style="text-decoration: underline\
+ ;">Cas<span style="color: var(--ic-brand-font-color-dark)\; font-family: i
+ nherit\; text-decoration: underline\;">e Study Presentation (group assignm
+ ent)</span></span></strong></span></p>\n<p>T<strong>his assignment will co
+ unt <span style="color: #e62429\;">15% towards your final mark.</span></st
+ rong></p>\n<p><span style="color: #e03e2d\;"><strong>Objectives:</strong><
+ /span></p>\n<p><span>This assignment aims to gauge students' proficiency i
+ n the analysis of real-world foreign policy case studies\, applying the an
+ alytical tools and knowledge acquired throughout the course. It provides a
+  platform for students to refine their capabilities in constructing and re
+ inforcing arguments in a substantiated and coherent manner. </span></p>\n<
+ p><span>It fosters collaboration among team members\, strengthening their 
+ capacity to work effectively in a group setting and hones students' skills
+  in oral presentation\, fostering ability to convey complex ideas with cla
+ rity and impact.</span></p>\n<p><span style="color: #e03e2d\;"><strong>Des
+ cription:</strong></span></p>\n<p>This is a group assignment that <strong>
+ entails an oral presentation and the submission of presentation slides</st
+ rong> (in PDF format) via Canvas.</p>\n<p>Teams must enroll via Canvas (Ca
+ se Study Presentation assignment) and ensure that the group name and compo
+ sition remains the same as in Group Assignment 1.</p>\n<p>After receiving 
+ approval for the research proposal (the first group assignment)\, your tea
+ m will delve deeper into your chosen case study\, aiming to deliver an eng
+ aging oral presentation in class.</p>\n<p>The primary goal of this case st
+ udy project is to provide a critical and well-substantiated analysis of a 
+ specific foreign policy case study\, drawing on the instruments\, debates\
+ , and theoretical insights explored during the course.</p>\n<p>&nbsp\;</p>
+ \n<p><span style="color: #e03e2d\;"><strong>Assignment Overview:</strong><
+ /span></p>\n<p><span style="text-decoration: underline\;"><strong>Phase 1:
+  Research of Case Study and Preparation of Presentation&nbsp\;</strong></s
+ pan></p>\n<ol>\n<li>\n<p><strong>Research of Case Study:</strong> In this 
+ part\, students are required to conduct in-depth research on their chosen 
+ foreign policy case study. The aim is to understand the context\, key acto
+ rs and variables influencing FP decisions and outcomes of the chosen case 
+ study. AI tools may be used to assist in this phase\, but their usage shou
+ ld be interactive and guided (i.e. prompts to assist in structuring the pr
+ esentation and researching different components).</p>\n</li>\n<li>\n<p><st
+ rong>Preparation of Presentation:</strong> Once the research is complete\,
+  students should start working on&nbsp\; the presentation slides. AI tools
+  can assist in this phase by providing general guidance\, suggestions\, an
+ d feedback on different parts of the presentation. However\, AI should not
+  unilaterally shape or drive the presentation or its content. Instead\, th
+ e group should engage in a dialogue with the AI chatbot to assist in organ
+ izing their thoughts and organise the presentation. Prompts provided to th
+ e AI should showcase&nbsp\; research and analytical skills\, demonstrating
+  the group's ability to refine the project direction. Proper attribution m
+ ust be given to any AI-generated content\, which should be highlighted in 
+ text and duly referenced in the sources slide at the end of the presentati
+ on.</p>\n</li>\n</ol>\n<p>&nbsp\;It's essential to acknowledge that AI cha
+ tbots may introduce biases and inaccuracies\, so all AI-generated content 
+ must be meticulously verified. Students will be held responsible for any f
+ actual inaccuracies or biases that may appear in their final presentation.
+ </p>\n<p>Additionally\, students must document all interactions with the A
+ I chatbot in a separate file\, which must be submitted along with the pres
+ entation slides.</p>\n<p>&nbsp\;</p>\n<p><strong><span style="text-decorat
+ ion: underline\;">Phase 2: Case Study Presentation and Submission of Prese
+ ntation Slides</span>&nbsp\;</strong></p>\n<p>This phase involves the oral
+  presentation in class and submission of the presentation slides via canva
+ s.</p>\n<p><strong>1. Case Study Presentation:</strong> The group is requi
+ red to deliver an engaging and informative presentation that should not ex
+ ceed 15 minutes\, including time for discussion. Effective engagement with
+  the audience during the presentation is crucial\, and feedback from peers
+  and instructors will help refine the analysis and presentation skills.&nb
+ sp\;</p>\n<p><strong style="color: var(--ic-brand-font-color-dark)\; font-
+ family: inherit\; font-size: 1rem\;">&nbsp\; &nbsp\; Presentation Guidelin
+ es:</strong></p>\n<ul>\n<li style="list-style-type: none\;">\n<ul>\n<li><s
+ trong><span style="text-decoration: underline\;">Presentations will take p
+ lace in the sessions scheduled in the last two teaching weeks</span>. An <
+ span style="text-decoration: underline\;">extra session may be necessary i
+ n addition to the normal secheduled sessions to ensure all groups present 
+ their work</span>. Six groups will be presenting in each session (2hrs)</s
+ trong></li>\n<li>The presentation <strong>should not exceed 15 minutes (pl
+ an for max 8 slides)</strong>\,<span style="text-decoration: underline\;">
+  including time for discussion</span>.</li>\n<li>Effective preparation is 
+ essential to engage your peers in meaningful debates\, and this engagement
+  will be factored into your group's assessment (refer to assessment criter
+ ia below).</li>\n<li><strong>Avoid reading from a script\,</strong> t<span
+  style="text-decoration: underline\;">his will reflect negatively on the p
+ resentation grade</span>.</li>\n<li>At the end of your presentation <stron
+ g>include two extra slides </strong>(no need to present in class)\n<ul>\n<
+ li><strong>one slide with a list of all references used</strong> (APA styl
+ e) a<span style="text-decoration: underline\;">nd AI tools utilised</span>
+ </li>\n<li>one<strong> slide </strong>providing a <strong>summary of how y
+ ou used AI </strong>in assisting you preparing the presentation<strong> + 
+ what were the limitations and the strong points </strong>of using it.&nbsp
+ \; <span style="text-decoration: underline\;">Failure to do so will reflec
+ t negatively on your grade</span>.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>
+ \n<p>&nbsp\;</p>\n<p><strong>3. Submission&nbsp\;</strong></p>\n<ul>\n<li 
+ style="list-style-type: none\;">\n<ul>\n<li>After the presentation\, <stro
+ ng>submit your PowerPoint slides</strong> converted into PDF format via th
+ e Canvas platform. This submission <span style="text-decoration: underline
+ \;">must be made in the 48hs following the presentation </span>in class</l
+ i>\n<li>Feedback and grades will not be provided until the slides are subm
+ itted. Any modifications made to the original slides to address relevant f
+ eedback received during the presentation should be highlighted. <span styl
+ e="color: var(--ic-brand-font-color-dark)\; font-family: inherit\; font-si
+ ze: 1rem\;">Such alterations may positively impact your grade for this ass
+ ignment.</span></li>\n<li><strong>Ensure that all AI-generated content/ide
+ as is properly attributed </strong>(highlighted in-text and cited in the r
+ eference list at the end) in your presentation. No need to highlight parts
+  that use was confined to language editing.</li>\n<li>If you used AI\, ple
+ ase <strong>submit a file documenting your interactions with the AI </stro
+ ng>chatabot covering all stages of preparation of the oral presentation (n
+ o need to include use regarding language editing).&nbsp\;</li>\n</ul>\n</l
+ i>\n</ul>\n<p style="background: white\; margin: 9.0pt 0cm 9.0pt 0cm\;">&n
+ bsp\;</p>\n<p style="background: white\; margin: 9.0pt 0cm 9.0pt 0cm\;"><s
+ trong><span style="font-family: 'Lato'\,sans-serif\; color: #169179\;">Gro
+ ups' dynamics:&nbsp\;</span></strong><span style="font-family: 'Lato'\,san
+ s-serif\; color: #2d3b45\;">Please note that all group members receive the
+  same mark. The group is responsible for its own dynamics to ensure an eve
+ n contribution by all. However\, if you feel the workload distribution was
+  unfair despite all efforts by the team\, please get in touch with the TAs
+ . Low-performing team members will be downgraded accordingly.</span></p>\n
+ <p style="background: white\; text-align: start\; margin: 9.0pt 0cm 9.0pt 
+ 0cm\;"><strong><span style="font-family: 'Lato'\,sans-serif\; color: #2d3b
+ 45\;">&nbsp\;</span></strong><strong><span style="font-family: 'Lato'\,san
+ s-serif\; color: #169179\;">Academic dishonesty&nbsp\;</span></strong><spa
+ n style="font-family: 'Lato'\,sans-serif\; color: #2d3b45\;">(i.e. plagiar
+ ism) will result in severe academic consequences. Ensure that all sources\
+ , including those generated with the assistance of AI chatbots\, are prope
+ rly referenced\, and AI content is clearly attributed (i.e. highlighted) i
+ n all documents submitted.</span></p>\n<p style="background: white\; text-
+ align: start\; margin: 9.0pt 0cm 9.0pt 0cm\;">&nbsp\;</p>\n<p><strong><spa
+ n style="color: #e03e2d\;">&nbsp\;Assessment criteria for Group Case Study
+ </span> </strong>(25% of final grade)</p>\n<table style="width: 1402px\;" 
+ width="638">\n<tbody>\n<tr>\n<td style="width: 193.8px\;" width="91"></td>
+ \n<td style="width: 299.8px\;" width="134">\n<p>Excellent to Outstanding</
+ p>\n<p>(18 to 20)</p>\n</td>\n<td style="width: 277.8px\;" width="141">\n<
+ p>Good to Very Good</p>\n<p>(14-17)</p>\n</td>\n<td style="width: 299.8px\
+ ;" width="146">\n<p>Borderline to satisfactory</p>\n<p>(10-13)</p>\n</td>\
+ n<td style="width: 300.8px\;" width="127">\n<p>Failed</p>\n<p>(1-9)</p>\n<
+ /td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="91">\n<p>Presentati
+ on</p>\n<p>20%</p>\n</td>\n<td style="width: 299.8px\;" width="134">\n<p>T
+ he presentation was outstanding in most areas. It was clearly structured\,
+  verbally engaging\, ideas were extremely well-articulated\, slides were v
+ isually appealing and very well-organised. Perfect time management</p>\n</
+ td>\n<td style="width: 277.8px\;" width="141">\n<ol>\n<li>The presentation
+  was above adequate in most areas. It was sensibly structured and verbally
+  well-articulated and the slides were well-organised and visually interest
+ ing. Good time management.</li>\n</ol>\n</td>\n<td style="width: 299.8px\;
+ " width="146">\n<p>The presentation was adequate in most areas. Although o
+ verall logic\, some limitations in verbal articulation and organization of
+  slides were apparent.&nbsp\; Reasonable time management.</p>\n</td>\n<td 
+ style="width: 300.8px\;" width="127">\n<p>The presentation was lacking in 
+ most areas. Serious limitations in verbal articulation and the slides were
+  poorly organised making it difficult for the audience to follow the prese
+ nter's train of thought.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8p
+ x\;" width="91"></td>\n<td style="width: 299.8px\;" width="134"></td>\n<td
+  style="width: 277.8px\;" width="141"></td>\n<td style="width: 299.8px\;" 
+ width="146"></td>\n<td style="width: 300.8px\;" width="127"></td>\n</tr>\n
+ <tr>\n<td style="width: 193.8px\;" width="91">\n<p>Research inquiry and an
+ alysis</p>\n<p>60%</p>\n</td>\n<td style="width: 299.8px\;" width="134">\n
+ <p>The research question is pertinent and clear\,&nbsp\; and the choice of
+  case is well-substantiated. The team was able to demonstrate how it fits 
+ into the broader FPA context/literature. Research aims are clear and the i
+ nquiry line is thorough.</p>\n<p>The analysis of case study revealed a sop
+ histicated level of reflection building upon relevant concepts and theorie
+ s/approaches\, but also offering independent insights. <span style="color:
+  var(--ic-brand-font-color-dark)\; font-family: inherit\; font-size: 1rem\
+ ;">Findings and conclusions are a clear outcome of the research inquiry an
+ d provide an objective answer to the research question</span></p>\n</td>\n
+ <td style="width: 277.8px\;" width="141">\n<p>The research question is per
+ tinent and clear. The case study is&nbsp\; well-justified.&nbsp\; Research
+  aims are reasonably clear and inquiry line is overall logic.&nbsp\;</p>\n
+ <p>Research aims are reasonably clear and inquiry line is logic.</p>\n<p>T
+ he analysis of the case study demonstrates a good understanding of the top
+ ic and familiarity with related concepts\, debates and approaches\, and so
+ me ability to think analytically and critically supported by a fair amount
+  of research. Findings and conclusions largely derive from the research in
+ quiry and provide an objective answer to the research question.</p>\n</td>
+ \n<td style="width: 299.8px\;" width="146">\n<p>The research question is s
+ ensible but needs refinement. The case study could have been more pertinen
+ t / better justified. Research aims and or inquiry line is not clear at po
+ ints.&nbsp\;</p>\n<p>The Analysis of case study is largely descriptive/ane
+ cdotal.&nbsp\; The analysis is not entirely persuasive and demonstrates li
+ mited knowledge of relevant concepts/theories/ debates and a minimal effor
+ t to explore the chosen topic in a thoughtful manner supported by patchy r
+ esearch. Findings and conclusions are at least in part a derivative of the
+  research conducted and partly respond to the research question.</p>\n</td
+ >\n<td style="width: 300.8px\;" width="127">\n<p>The research question is 
+ unfocused or unclear. The case study is irrelevant or poorly justified.&nb
+ sp\;<span style="color: var(--ic-brand-font-color-dark)\; font-family: inh
+ erit\; font-size: 1rem\;">Aims and enquiry line were problematic or unclea
+ r resulting in an unorganized research inquiry. </span></p>\n<p>The analys
+ is is lacking or purely anecdotal with no connection to relevant literatur
+ e. The analysis is vague or somewhat biased\, demonstrates largely incorre
+ ct application or no use of theoretical and practical perspectives\, and i
+ s insufficiently supported by relevant research. Findings and conclusions 
+ are unrelated to the research inquiry and do not address the research ques
+ tion.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="91">\n<
+ p>Discussion</p>\n<p>10%</p>\n</td>\n<td style="width: 299.8px\;" width="1
+ 34">\n<p>The discussion was well-planned and guided by the team eliciting 
+ an exceptional response from colleagues. The team answered questions about
+  the case study easily and directly.</p>\n</td>\n<td style="width: 277.8px
+ \;" width="141">\n<p>The discussion was reasonably well planned and guided
+  by the team eliciting interest from colleagues. The team was able to answ
+ er most questions effectively.</p>\n</td>\n<td style="width: 299.8px\;" wi
+ dth="146">\n<p>The discussion revealed limited planning and guidance from 
+ the team eliciting little interest from colleagues. The team partly addres
+ sed queries from the audience.</p>\n</td>\n<td style="width: 300.8px\;" wi
+ dth="127">\n<p>The discussion was unplanned and guidance was lacking elici
+ ting little or no interest from colleagues. The team was unable to answer 
+ queries about the case study.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 1
+ 93.8px\;" width="91">Referencing and use of AI tools 10%</td>\n<td style="
+ width: 299.8px\;" width="134">The use of AI strictly complies with the ins
+ tructions provided\, and the prompts used demonstrate an extremely effecti
+ ve and balanced interaction\, having most content (&gt\;85%) been generate
+ d independently. Sources referencing strictly follows APA style and AI gen
+ erated content is duly highlighted.</td>\n<td style="width: 277.8px\;" wid
+ th="141">\n<p>The use of AI goes beyond the ideal stipulation\, but overal
+ l&nbsp\; complies with the instructions provided\, and the prompts used de
+ monstrate a reasonably effective and balanced interaction\, having at leas
+ t 70% of the content been generated independently. Sources referencing fol
+ lows in general the APA style rules and AI generated content is highlighte
+ d.</p>\n</td>\n<td style="width: 299.8px\;" width="146">\n<p>The use of AI
+  encompasses all phases of the assignment\, does not entirely&nbsp\; compl
+ y with the instructions provided\, and the prompts used demonstrate a simp
+ listic interaction and reliance on the AI chatbot to drive ideas and conte
+ nt (little critical review and refining efforts by the group)\, with less 
+ than 60% of the content generated independently. Sources referencing do no
+ t all comply with APA style rules (lack of consistency) and there are reas
+ ons to suspect that not all AI-generated content is duly highlighted.</p>\
+ n</td>\n<td style="width: 300.8px\;" width="127">\n<p>The use of AI is ext
+ ensive and fails to comply with the instructions provided. Prompts use is 
+ inneffective (or the file documented these is not submitted) demonstrating
+  an incipient and high-reliance&nbsp\; on the AI chatbot to generate ideas
+  and content\, with no evidence of critical review nor refining efforts by
+  the group. Less than 50% of the content is generated independently. Sourc
+ es referencing do not comply with APA style rules (i.e. internet links) an
+ d there are reasons to suspect that most AI-generated content is not duly 
+ highlighted.</p>\n</td>\n</tr>\n<tr>\n<td style="width: 193.8px\;" width="
+ 91"></td>\n<td style="width: 299.8px\;" width="134"></td>\n<td style="widt
+ h: 277.8px\;" width="141"></td>\n<td style="width: 299.8px\;" width="146">
+ </td>\n<td style="width: 300.8px\;" width="127"></td>\n</tr>\n</tbody>\n</
+ table>\n<p>&nbsp\;</p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T184600Z
 UID:event-calendar-event-73940
 DTSTART:20261203T110000Z
-DTEND:20261203T120000Z
+DTEND:20261203T130000Z
 CLASS:PUBLIC
-LOCATION:
+LOCATION:Building A - Room: 	A-F0-01
 SEQUENCE:0
 SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -5683,12 +6326,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=12&year=2026#calendar_event_68212
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
+DTSTAMP:20261202T133500Z
 UID:event-calendar-event-68228
 DTSTART:20261203T170000Z
 DTEND:20261203T174500Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
+LOCATION:Building B - Room: 	B-G0-01
 SEQUENCE:0
 SUMMARY:INT202 | Q&A | Theories of International Relations [INT202]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -5865,18 +6508,6 @@ SUMMARY:ECO204P | Final Exam | Development Microeconomics (Groupe 1\, Group
  e 2) [ECO204P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_74133
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -6708,12 +7339,12 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
  pi-returntype="File">PE Devoir 2.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T112500Z
+DTSTAMP:20261202T195900Z
 UID:event-assignment-37080
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
 DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint les e
- xercices de langue (pages 6\, 8\,  et 4) à réaliser et à rendre au plu
+ xercices de langue (pages 6\, 8\,  et 9) à réaliser et à rendre au plu
  s tard le 6 décembre 2026.\n\nVeuillez respecter impérativement les cons
  ignes suivantes :\n\n*\n\nFormat des devoirs : Les exercices doivent être
   rédigés à la main. Aucun devoir au format Word ou généré à l'aide 
@@ -6729,7 +7360,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
  span>Vous trouverez ci-joint les exercices de langue (pages 6\, 8\,&nbsp\;
-  et 4) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
+  et 9) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
  /p>\n<p dir="ltr" data-path-to-node="4"><span>Veuillez respecter impérati
  vement les consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-no
  de="5">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-
@@ -6882,18 +7513,6 @@ SEQUENCE:0
 SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68584
-DTSTART:20261102T093000Z
-DTEND:20261102T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68584
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -7466,61 +8085,6 @@ SUMMARY:ECO003ELM | Final Exam | Marché des Capitaux: Techniques et Organi
  sation [ECO003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=12&year=2026#calendar_event_74137
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261101T142100Z
-UID:event-calendar-event-68336
-DTSTART:20261102T090000Z
-DTEND:20261102T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:LAW101 | Lecture | Introduction à l'Etude du Droit [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68336
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68751
-DTSTART:20261102T133000Z
-DTEND:20261102T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68751
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261029T151400Z
-UID:event-calendar-event-69367
-DTSTART:20261102T144000Z
-DTEND:20261102T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées [RES101
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69367
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261029T151300Z
-UID:event-calendar-event-73538
-DTSTART:20261102T154500Z
-DTEND:20261102T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73538
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261102T165800Z
@@ -8361,12 +8925,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10743&month=12&year=2026#calendar_event_74140
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T201400Z
+DTSTAMP:20261202T143100Z
 UID:event-calendar-event-73913
 DTSTART:20261202T143000Z
 DTEND:20261202T160000Z
 CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
+LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-K0-02 / Groupe 3 - R
  oom: B-H0-01 / Groupe 4 - Room: B-H0-02
 SEQUENCE:0
 SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités (G
@@ -8375,12 +8939,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10738&month=12&year=2026#calendar_event_73913
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T201500Z
+DTSTAMP:20261202T143100Z
 UID:event-calendar-event-74139
 DTSTART:20261202T161500Z
 DTEND:20261202T174500Z
 CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
+LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-K0-02 / Groupe 7 - R
  oom: B-H0-01 / Groupe 8 - Room: B-H0-02 
 SEQUENCE:0
 SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
@@ -8389,17 +8953,32 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10738&month=12&year=2026#calendar_event_74139
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
+DTSTAMP:20261202T171500Z
 UID:event-calendar-event-67371
 DTSTART:20261203T090000Z
-DTEND:20261203T121500Z
+DTEND:20261203T103000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
+LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
+ oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
 SEQUENCE:0
-SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités [D
- AT104]
+SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
+ oupe 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [DAT104]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10738&month=12&year=2026#calendar_event_67371
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T171400Z
+UID:event-calendar-event-74150
+DTSTART:20261203T104500Z
+DTEND:20261203T121500Z
+CLASS:PUBLIC
+LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
+ oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
+SEQUENCE:0
+SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
+ oupe 6\, Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [DAT104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10738&month=12&year=2026#calendar_event_74150
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T101500Z
