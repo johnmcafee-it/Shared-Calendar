@@ -147,7 +147,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=11&year=2026#calendar_event_68209
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T180000Z
+DTSTAMP:20261204T103300Z
 UID:event-assignment-34847
 DTSTART:20261112T180000Z
 DTEND:20261112T180000Z
@@ -195,19 +195,6 @@ SEQUENCE:0
 SUMMARY:POL203 | Lecture | Politique et Economie [POL203]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=11&year=2026#calendar_event_68600
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
-CLASS:PUBLIC
-LOCATION:A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -342,7 +329,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=11&year=2026#calendar_event_69543
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261128T083900Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37257
 DTSTART;VALUE=DATE;VALUE=DATE:20261123
 CLASS:PUBLIC
@@ -464,7 +451,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=11&year=2026#calendar_event_68602
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261203T165200Z
+DTSTAMP:20261204T103300Z
 UID:event-assignment-34846
 DTSTART:20261130T083000Z
 DTEND:20261130T083000Z
@@ -1460,19 +1447,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=11&year=2026#calendar_event_67544
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
-CLASS:PUBLIC
-LOCATION:A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20260916T142400Z
 UID:event-assignment-34494
 DTSTART:20261115T225900Z
@@ -1582,7 +1556,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=11&year=2026#calendar_event_69543
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261128T083900Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37257
 DTSTART;VALUE=DATE;VALUE=DATE:20261123
 CLASS:PUBLIC
@@ -2065,7 +2039,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10762&month=11&year=2026#calendar_event_68396
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T094500Z
+DTSTAMP:20261204T102600Z
 UID:event-assignment-36092
 DTSTART:20261112T225900Z
 DTEND:20261112T225900Z
@@ -2106,17 +2080,16 @@ X-ALT-DESC;FMTTYPE=text/html:<p>This is your third Self-Study Activity.&nbs
  h: 2–3 minutes</strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
 CLASS:PUBLIC
-LOCATION:A-B0-12
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
+ _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -2191,6 +2164,19 @@ SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
  ]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10762&month=11&year=2026#calendar_event_68397
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
@@ -2340,7 +2326,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10723&month=11&year=2026#calendar_event_68078
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T103700Z
+DTSTAMP:20261204T102600Z
 UID:event-assignment-36494
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
 CLASS:PUBLIC
@@ -2490,6 +2476,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=12&year=2026#calendar_event_68583
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261127T130900Z
 UID:event-assignment-37237
 DTSTART:20261206T090000Z
@@ -2606,6 +2605,45 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN008C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11215&month=12&year=2026#calendar_event_74009
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2766,7 +2804,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10729&month=11&year=2026#calendar_event_68164
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T105800Z
+DTSTAMP:20261204T103700Z
 UID:event-assignment-36093
 DTSTART:20261113T225900Z
 DTEND:20261113T225900Z
@@ -2807,17 +2845,16 @@ X-ALT-DESC;FMTTYPE=text/html:<p>This is your third Self-Study Activity.&nbs
  h: 2–3 minutes</strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
 CLASS:PUBLIC
-LOCATION:A-B0-12
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
+ _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260916T142400Z
@@ -2890,6 +2927,19 @@ SEQUENCE:0
 SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10729&month=11&year=2026#calendar_event_68165
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
@@ -3013,7 +3063,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T103800Z
+DTSTAMP:20261204T103700Z
 UID:event-assignment-36495
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
 CLASS:PUBLIC
@@ -3185,6 +3235,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=12&year=2026#calendar_event_68583
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261127T130900Z
 UID:event-assignment-37237
 DTSTART:20261206T090000Z
@@ -3315,16 +3378,43 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11216&month=12&year=2026#calendar_event_74012
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67591
-DTSTART:20261104T090000Z
-DTEND:20261104T110000Z
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:ECO202 | Lecture | Macroéconomie 1 [ECO202]
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10747&month=11&year=2026#calendar_event_67591
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261103T201400Z
@@ -3540,17 +3630,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10749&month=11&year=2026#calendar_event_67668
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
 CLASS:PUBLIC
-LOCATION:A-B0-12
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
+ _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261109T094900Z
@@ -3651,6 +3740,19 @@ SUMMARY:INT005E | Laboratory | Multilateral Organization and Global Challen
  ges: Threat and Opportunity [INT005ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10726&month=11&year=2026#calendar_event_68121
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261125T155300Z
@@ -3872,16 +3974,41 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69114
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261203T141000Z
+DTSTAMP:20261204T142300Z
 UID:event-calendar-event-69113
 DTSTART:20261204T164500Z
 DTEND:20261204T194500Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
+LOCATION:Building B - Room: B-G0-01
 SEQUENCE:0
 SUMMARY:ECO201 | Lecture | Microéconomie 1 [ECO201]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69113
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T152000Z
+UID:event-assignment-override-6807
+DTSTART:20261204T195500Z
+DTEND:20261204T195500Z
+CLASS:PUBLIC
+SEQUENCE:0
+SUMMARY:QUIZ 2- Requires Respondus LockDown Browser (ECO201-Microéconomie 
+ 1) [ECO201]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10746&month=12&year=2026#assignment_37544
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T130900Z
@@ -4024,17 +4151,43 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10745&month=12&year=2026#calendar_event_74114
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261103T142300Z
-UID:event-calendar-event-68569
-DTSTART:20261104T090000Z
-DTEND:20261104T120000Z
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:POL101 | Lecture | Introduction to Political Science [POL101]
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68569
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4098,7 +4251,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T182400Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-36472
 DTSTART;VALUE=DATE;VALUE=DATE:20261108
 CLASS:PUBLIC
@@ -4148,7 +4301,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p data-path-to-node="4">&nbsp\;</p>\n<p data-
  لم متغير الوحدة كاملة 2026 2027-1.pdf</a></span></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T184300Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-36473
 DTSTART;VALUE=DATE;VALUE=DATE:20261108
 CLASS:PUBLIC
@@ -4643,7 +4796,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=11&year=2026#calendar_event_67562
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T201100Z
+DTSTAMP:20261204T103300Z
 UID:event-assignment-36537
 DTSTART:20261124T164000Z
 DTEND:20261124T164000Z
@@ -4950,7 +5103,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11196&month=12&year=2026#calendar_event_69731
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T173200Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37182
 DTSTART;VALUE=DATE;VALUE=DATE:20261202
 CLASS:PUBLIC
@@ -5111,7 +5264,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T112100Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37075
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -5153,7 +5306,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  لمستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T201000Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37076
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -5195,7 +5348,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  لى المستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T111700Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37072
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -5342,18 +5495,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67621
-DTSTART:20261104T090000Z
-DTEND:20261104T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO204P | Lecture | Development Microeconomics [ECO204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10704&month=11&year=2026#calendar_event_67621
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261104T151900Z
 UID:event-calendar-event-68208
 DTSTART:20261105T150000Z
@@ -5476,17 +5617,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=11&year=2026#calendar_event_67623
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
 CLASS:PUBLIC
-LOCATION:A-B0-12
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
+ _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260916T142400Z
@@ -5547,6 +5687,19 @@ SEQUENCE:0
 SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=11&year=2026#calendar_event_68210
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T150600Z
@@ -6216,6 +6369,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=12&year=2026#calendar_event_68213
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261112T070000Z
 UID:event-assignment-36831
 DTSTART:20261205T233000Z
@@ -6376,6 +6542,45 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_74133
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68381
 DTSTART:20261104T143000Z
@@ -6412,7 +6617,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11218&month=11&year=2026#calendar_event_69941
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T155200Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-36625
 DTSTART;VALUE=DATE;VALUE=DATE:20261105
 CLASS:PUBLIC
@@ -6570,20 +6775,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=11&year=2026#calendar_event_68600
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
-CLASS:PUBLIC
-LOCATION:A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T155700Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-36626
 DTSTART;VALUE=DATE;VALUE=DATE:20261115
 CLASS:PUBLIC
@@ -6971,7 +7163,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11218&month=12&year=2026#calendar_event_70316
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T173100Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37183
 DTSTART;VALUE=DATE;VALUE=DATE:20261203
 CLASS:PUBLIC
@@ -7106,7 +7298,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T112000Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37079
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -7168,7 +7360,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
  pi-returntype="File">PE Devoir 2.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T195900Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37080
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -7211,7 +7403,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  </p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T111500Z
+DTSTAMP:20261204T101600Z
 UID:event-assignment-37078
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -7480,17 +7672,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=11&year=2026#calendar_event_67544
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261109T173500Z
-UID:event-calendar-event-73690
-DTSTART:20261114T100000Z
-DTEND:20261114T140000Z
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
 CLASS:PUBLIC
-LOCATION:A-B0-12
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:Bootcamp: Négociation des partenariats internationaux | Prof. Ali 
- El Mhamdi [BOOT004]
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _8858&month=11&year=2026#calendar_event_73690
+ _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -7553,6 +7744,19 @@ SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
  n [ECO003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=11&year=2026#calendar_event_67545
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
@@ -7786,6 +7990,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=12&year=2026#calendar_event_68583
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261127T130900Z
 UID:event-assignment-37237
 DTSTART:20261206T090000Z
@@ -7892,17 +8109,43 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=12&year=2026#calendar_event_74137
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261103T142300Z
-UID:event-calendar-event-68569
-DTSTART:20261104T090000Z
-DTEND:20261104T120000Z
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
+LOCATION:Policy Lab - A-B0-12
 SEQUENCE:0
-SUMMARY:POL101 | Lecture | Introduction to Political Science [POL101]
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68569
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -8174,6 +8417,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10743&month=11&year=2026#calendar_event_68571
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114800Z
+UID:event-calendar-event-74163
+DTSTART;VALUE=DATE;VALUE=DATE:20261114
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
+ EL MHAMDI [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74163
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20260916T153700Z
 UID:event-assignment-34499
 DTSTART:20261115T225900Z
@@ -8382,6 +8637,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=11&year=2026#calendar_event_67561
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114700Z
+UID:event-calendar-event-74162
+DTSTART:20261121T100000Z
+DTEND:20261121T130000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
+ | IGF | Mme. LAMNIAI Sophia [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=11&year=2026#calendar_event_74162
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261120T151600Z
 UID:event-calendar-event-68754
 DTSTART:20261123T133000Z
@@ -8421,7 +8689,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=11&year=2026#calendar_event_67562
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T201100Z
+DTSTAMP:20261204T103300Z
 UID:event-assignment-36537
 DTSTART:20261124T164000Z
 DTEND:20261124T164000Z
@@ -8797,6 +9065,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=12&year=2026#calendar_event_67564
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261204T114000Z
+UID:event-calendar-event-74161
+DTSTART:20261205T100000Z
+DTEND:20261205T150000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Transverse : Approches Multidisciplinaires Des Questions
+  Complexes | Pr. Reda Benkirane [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=12&year=2026#calendar_event_74161
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261127T130900Z
 UID:event-assignment-37237
 DTSTART:20261206T090000Z
@@ -8921,5 +9202,44 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74166
+DTSTART:20270106T140000Z
+DTEND:20270106T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T115900Z
+UID:event-calendar-event-74167
+DTSTART:20270107T140000Z
+DTEND:20270107T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74167
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T120000Z
+UID:event-calendar-event-74168
+DTSTART:20270108T140000Z
+DTEND:20270108T180000Z
+CLASS:PUBLIC
+LOCATION:Policy Lab - A-B0-12
+SEQUENCE:0
+SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
+ lEnergies X FGSES [BOOT006]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 END:VCALENDAR
