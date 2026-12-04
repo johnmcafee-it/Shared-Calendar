@@ -1287,30 +1287,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=12&year=2026#calendar_event_74118
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T111100Z
-UID:event-calendar-event-74017
-DTSTART:20261219T133000Z
-DTEND:20261219T163000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Examen final [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=12&year=2026#calendar_event_74017
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68381
-DTSTART:20261104T143000Z
-DTEND:20261104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68381
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68395
 DTSTART:20261105T090000Z
@@ -1892,22 +1868,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T111100Z
-UID:event-calendar-event-74017
+DTSTAMP:20261204T173400Z
+UID:event-calendar-event-74137
 DTSTART:20261219T133000Z
 DTEND:20261219T163000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Examen final [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=12&year=2026#calendar_event_74017
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261201T130100Z
-UID:event-calendar-event-74137
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
 CLASS:PUBLIC
 LOCATION:Building A - Room: A-G1-02
 SEQUENCE:0
@@ -1915,18 +1879,6 @@ SUMMARY:ECO003ELM | Final Exam | Marché des Capitaux: Techniques et Organi
  sation [ECO003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=12&year=2026#calendar_event_74137
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68381
-DTSTART:20261104T143000Z
-DTEND:20261104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68381
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2644,30 +2596,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68381
-DTSTART:20261104T143000Z
-DTEND:20261104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68381
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69894
-DTSTART:20261104T180000Z
-DTEND:20261104T193000Z
-CLASS:PUBLIC
-LOCATION:A-A0-02
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN108P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11216&month=11&year=2026#calendar_event_69894
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3417,18 +3345,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261103T201400Z
-UID:event-calendar-event-73557
-DTSTART:20261104T180000Z
-DTEND:20261104T200000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Laboratory | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#calendar_event_73557
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67606
 DTSTART:20261105T090000Z
@@ -3986,7 +3902,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69113
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T152000Z
+DTSTAMP:20261204T184500Z
 UID:event-assignment-override-6807
 DTSTART:20261204T195500Z
 DTEND:20261204T195500Z
@@ -4188,18 +4104,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69723
-DTSTART:20261104T193000Z
-DTEND:20261104T210000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face session  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=11&year=2026#calendar_event_69723
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T024000Z
@@ -6582,18 +6486,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68381
-DTSTART:20261104T143000Z
-DTEND:20261104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68381
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68163
 DTSTART:20261105T150000Z
 DTEND:20261105T180000Z
@@ -7537,18 +7429,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68381
-DTSTART:20261104T143000Z
-DTEND:20261104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68381
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68395
 DTSTART:20261105T090000Z
 DTEND:20261105T120000Z
@@ -8096,10 +7976,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T130100Z
+DTSTAMP:20261204T173400Z
 UID:event-calendar-event-74137
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
+DTSTART:20261219T133000Z
+DTEND:20261219T163000Z
 CLASS:PUBLIC
 LOCATION:Building A - Room: A-G1-02
 SEQUENCE:0
