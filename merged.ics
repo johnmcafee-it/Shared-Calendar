@@ -1177,9 +1177,9 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261124T153600Z
+DTSTAMP:20261205T122200Z
 UID:event-assignment-37132
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
+DTSTART;VALUE=DATE;VALUE=DATE:20261213
 CLASS:PUBLIC
 DESCRIPTION:Merci de prévoir une page de garde avec les noms des contribut
  eurs.\n\n \n\n \n\n[PE Devoir 2.pdf] (https://um6p.instructure.com/cours
@@ -1287,17 +1287,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10710&month=12&year=2026#calendar_event_74118
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68395
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
+DTSTAMP:20261205T075900Z
+UID:event-calendar-event-74174
+DTSTART:20261219T170000Z
+DTEND:20261219T183000Z
 CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
+LOCATION:A-G1-01
 SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
+SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68395
+ _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -1881,17 +1880,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10720&month=12&year=2026#calendar_event_74137
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68395
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
+DTSTAMP:20261205T075900Z
+UID:event-calendar-event-74174
+DTSTART:20261219T170000Z
+DTEND:20261219T183000Z
 CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
+LOCATION:A-G1-01
 SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
+SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68395
+ _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
@@ -2596,19 +2594,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68395
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68395
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3345,43 +3330,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67606
-DTSTART:20261105T090000Z
-DTEND:20261105T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Lecture | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#calendar_event_67606
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261106T105400Z
-UID:event-assignment-36642
-DTSTART:20261105T090000Z
-DTEND:20261105T090000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:I am here - Nov 5th [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#assignment_36642
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261119T122400Z
-UID:event-assignment-36574
-DTSTART:20261105T094500Z
-DTEND:20261105T094500Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Evaluation November 5th — Econometrics I - Requires Respondus Loc
- kDown Browser [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#assignment_36574
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261104T174400Z
 UID:event-calendar-event-67666
 DTSTART:20261105T180000Z
@@ -3902,7 +3850,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69113
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T184500Z
+DTSTAMP:20261205T060600Z
 UID:event-assignment-override-6807
 DTSTART:20261204T195500Z
 DTEND:20261204T195500Z
@@ -4104,19 +4052,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T024000Z
-UID:event-calendar-event-67382
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:DAT107 | Lecture | Introduction to Statistics For Social Sciences [
- DAT107]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10739&month=11&year=2026#calendar_event_67382
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261026T152400Z
@@ -7232,26 +7167,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  المستقبل الوحدة كاملة 2026 2027-1.pdf</a></span></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261124T153600Z
-UID:event-assignment-37132
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Merci de prévoir une page de garde avec les noms des contribut
- eurs.\n\n \n\n \n\n[PE Devoir 2.pdf] (https://um6p.instructure.com/cours
- es/10757/files/984451?wrap=1)
-SEQUENCE:0
-SUMMARY:Devoir2 [POL203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10757&month=12&year=2026#assignment_37132
-X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
- s noms des contributeurs.</p>\n<p>&nbsp\;</p>\n<p>&nbsp\;</p>\n<p><a class
- ="instructure_file_link instructure_scribd_file inline_disabled" title="PE
-  Devoir 2.pdf" href="https://um6p.instructure.com/courses/10757/files/9844
- 51?wrap=1" target="_blank" data-canvas-previewable="false" data-api-endpoi
- nt="https://um6p.instructure.com/api/v1/courses/10757/files/984451" data-a
- pi-returntype="File">PE Devoir 2.pdf</a></p>
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T101600Z
 UID:event-assignment-37080
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
@@ -7337,6 +7252,26 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  point="https://um6p.instructure.com/api/v1/users/13158/files/982065" data-
  api-returntype="File">نظرة على المستقبل الوحدة كام
  لة 2026 2027.pdf</a></span></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T122200Z
+UID:event-assignment-37132
+DTSTART;VALUE=DATE;VALUE=DATE:20261213
+CLASS:PUBLIC
+DESCRIPTION:Merci de prévoir une page de garde avec les noms des contribut
+ eurs.\n\n \n\n \n\n[PE Devoir 2.pdf] (https://um6p.instructure.com/cours
+ es/10757/files/984451?wrap=1)
+SEQUENCE:0
+SUMMARY:Devoir2 [POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#assignment_37132
+X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
+ s noms des contributeurs.</p>\n<p>&nbsp\;</p>\n<p>&nbsp\;</p>\n<p><a class
+ ="instructure_file_link instructure_scribd_file inline_disabled" title="PE
+  Devoir 2.pdf" href="https://um6p.instructure.com/courses/10757/files/9844
+ 51?wrap=1" target="_blank" data-canvas-previewable="false" data-api-endpoi
+ nt="https://um6p.instructure.com/api/v1/courses/10757/files/984451" data-a
+ pi-returntype="File">PE Devoir 2.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261201T111500Z
@@ -7426,19 +7361,6 @@ SEQUENCE:0
 SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68395
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68395
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -8026,19 +7948,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67366
-DTSTART:20261105T090000Z
-DTEND:20261105T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Lecture | Statistiques Descriptives et Probabilités [DAT1
- 04]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=11&year=2026#calendar_event_67366
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261026T152400Z
