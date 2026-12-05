@@ -2,42 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261104T160800Z
-UID:event-calendar-event-73539
-DTSTART:20261105T140000Z
-DTEND:20261105T150000Z
-CLASS:PUBLIC
-LOCATION:A-A0-02
-SEQUENCE:0
-SUMMARY:IELTS Workshop - Speaking [IELTS2627]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11916&month=11&year=2026#calendar_event_73539
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261104T151900Z
-UID:event-calendar-event-68208
-DTSTART:20261105T150000Z
-DTEND:20261105T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=11&year=2026#calendar_event_68208
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-70352
-DTSTART:20261105T181500Z
-DTEND:20261105T194500Z
-CLASS:PUBLIC
-LOCATION:A-A0-01
-SEQUENCE:0
-SUMMARY:Self-Study/ Vérifiez auprès de votre professeur. [LAN014C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11223&month=11&year=2026#calendar_event_70352
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
@@ -1297,19 +1261,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67543
-DTSTART:20261105T150000Z
-DTEND:20261105T170000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67543
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
@@ -2596,18 +2547,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68163
-DTSTART:20261105T150000Z
-DTEND:20261105T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68163
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
@@ -3330,19 +3269,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261104T174400Z
-UID:event-calendar-event-67666
-DTSTART:20261105T180000Z
-DTEND:20261105T200000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-H0-01
-SEQUENCE:0
-SUMMARY:ECO218 | Lecture | Comptabilité Nationale et Agrégats Macroécono
- miques [ECO218]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10749&month=11&year=2026#calendar_event_67666
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
@@ -4052,18 +3978,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261026T152400Z
-UID:event-calendar-event-73506
-DTSTART:20261105T134500Z
-DTEND:20261105T144500Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:2ᵉ séance d’accompagnement (R) [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#calendar_event_73506
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
@@ -5334,18 +5248,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261104T151900Z
-UID:event-calendar-event-68208
-DTSTART:20261105T150000Z
-DTEND:20261105T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=11&year=2026#calendar_event_68208
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
@@ -6420,30 +6322,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68163
-DTSTART:20261105T150000Z
-DTEND:20261105T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68163
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69941
-DTSTART:20261105T181500Z
-DTEND:20261105T194500Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face session [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=11&year=2026#calendar_event_69941
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T101600Z
 UID:event-assignment-36625
 DTSTART;VALUE=DATE;VALUE=DATE:20261105
@@ -7363,19 +7241,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67543
-DTSTART:20261105T150000Z
-DTEND:20261105T170000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67543
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
@@ -7948,18 +7813,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261026T152400Z
-UID:event-calendar-event-73506
-DTSTART:20261105T134500Z
-DTEND:20261105T144500Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:2ᵉ séance d’accompagnement (R) [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#calendar_event_73506
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
