@@ -3776,7 +3776,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69113
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261205T060600Z
+DTSTAMP:20261206T182500Z
 UID:event-assignment-override-6807
 DTSTART:20261204T195500Z
 DTEND:20261204T195500Z
