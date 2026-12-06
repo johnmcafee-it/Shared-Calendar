@@ -6322,55 +6322,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-36625
-DTSTART;VALUE=DATE;VALUE=DATE:20261105
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVeuillez trouver ci-joint l'e
- xercice de compréhension écrite (pages 3 à 5)  à rendre avant le 15 n
- ovembre 2026.\n\nMerci de prendre note des consignes suivantes :\n\n*\n\nT
- ravail sur le texte : Lire attentivement le texte et répondre à l'ensemb
- le des questions.\n\n*\n\nFormat des devoirs : Les exercices doivent être
-  rédigés à la main. Aucun devoir au format Word ou généré à l'aide 
- d'outils numériques ne sera accepté.\n\n*\n\nModalités d'envoi : Vos do
- cuments doivent être numérisés en un seul fichier au format PDF et dép
- osés exclusivement sur Canvas.\n\nBien cordialement\,\n\n[الشباب ف
- ي عالم متغير الوحدة كاملة 2026 2027.pdf] (https://um6
- p.instructure.com/courses/11218/files/903170?wrap=1)
-SEQUENCE:0
-SUMMARY:COMPREHENSION ECRITE الشباب والانتخابات  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=11&year=2026#assignment_36625
-X-ALT-DESC;FMTTYPE=text/html:<p data-path-to-node="5"><span>Bonjour à tout
- es et à tous\,</span></p>\n<p data-path-to-node="6"><span>Veuillez trouve
- r ci-joint l'exercice de compréhension écrite (pages 3 à 5)&nbsp\; à r
- endre </span><strong data-path-to-node="6" data-index-in-node="98">avant l
- e 15 novembre 2026</strong><span>.</span></p>\n<p data-path-to-node="7"><s
- pan>Merci de prendre note des consignes suivantes :</span></p>\n<ul data-p
- ath-to-node="8">\n<li>\n<p data-path-to-node="8\,0\,0"><strong data-path-t
- o-node="8\,0\,0" data-index-in-node="0">Travail sur le texte :</strong><sp
- an> Lire attentivement le texte et répondre à l'ensemble des questions.<
- /span></p>\n</li>\n<li>\n<p data-path-to-node="8\,1\,0"><strong data-path-
- to-node="8\,1\,0" data-index-in-node="0">Format des devoirs :</strong><spa
- n> Les exercices doivent être </span><strong data-path-to-node="8\,1\,0" 
- data-index-in-node="48">rédigés à la main</strong><span>.</span><span> 
- Aucun devoir au format Word ou généré à l'aide d'outils numériques ne
-  sera accepté.</span></p>\n</li>\n<li>\n<p data-path-to-node="8\,2\,0"><s
- trong data-path-to-node="8\,2\,0" data-index-in-node="0">Modalités d'envo
- i :</strong><span> Vos documents doivent être numérisés en un seul fich
- ier au format </span><strong data-path-to-node="8\,2\,0" data-index-in-nod
- e="86">PDF</strong><span> et déposés exclusivement sur </span><strong da
- ta-path-to-node="8\,2\,0" data-index-in-node="119">Canvas</strong><span>.<
- /span></p>\n</li>\n</ul>\n<p data-path-to-node="9"><span>Bien cordialement
- \,</span></p>\n<p data-path-to-node="9"><span><a id="903170" class="instru
- cture_file_link instructure_scribd_file inline_disabled" title="Link" href
- ="https://um6p.instructure.com/courses/11218/files/903170?wrap=1" target="
- _blank" data-canvas-previewable="true" data-api-endpoint="https://um6p.ins
- tructure.com/api/v1/courses/11218/files/903170" data-api-returntype="File"
- >الشباب في عالم متغير الوحدة كاملة 2026 2027.p
- df</a></span></p>
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261022T082600Z
 UID:event-assignment-36183
 DTSTART:20261108T170000Z
