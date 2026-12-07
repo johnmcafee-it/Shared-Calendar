@@ -3853,14 +3853,58 @@ X-ALT-DESC;FMTTYPE=text/html:<p>Merci de prévoir une page de garde avec le
  _enonce.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T105200Z
+DTSTAMP:20261207T003000Z
 UID:event-assignment-33826
 DTSTART;VALUE=DATE;VALUE=DATE:20261213
 CLASS:PUBLIC
+DESCRIPTION:Consigne: Complétez le tableau économique d’ensemble (TEE) 
+ ci-après en respectant les instructions suivantes :\n\n*\n\nCellules vide
+ s: Saisissez obligatoirement la lettre « V » dans chaque cellule devant
+  rester vide. Chaque saisie correcte vous rapporte des points \; toute omi
+ ssion entraîne la perte des points correspondants.\n\n*\n\nValeurs nulles
+  : Saisissez obligatoirement « 0 » dans chaque cellule dont la valeur e
+ st nulle.\n\n*\n\nSoldes manquants : Utilisez exclusivement les abréviati
+ ons suivantes :\n\nVAB: Valeur Ajoutée Brute\n\nEBE: Excédent Brut d'Exp
+ loitation\n\nSRPB: Solde des Revenus Primaires Bruts\n\nRDB: Revenu Dispon
+ ible Brut\n\nEB: Epargne Brute\n\nCF: Capacité de Financement.\n\n4. Form
+ at de saisie : Saisissez les valeurs numériques sans espace\, séparateur
+  de milliers\, unité monétaire ni autre symbole.\n\nNB: Pour convertir 
+ votre score en une note sur 5 points\, divisez le score obtenu par 48.
 SEQUENCE:0
 SUMMARY:Devoir N°2- Requires Respondus LockDown Browser [ECO218]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10749&month=12&year=2026#assignment_33826
+X-ALT-DESC;FMTTYPE=text/html:<p data-pm-slice="1 1 []"><span style="font-si
+ ze: 18pt\; color: #0e68b3\;"><strong>Consigne: Complétez le tableau écon
+ omique d’ensemble (TEE) ci-après en respectant les instructions suivant
+ es :</strong></span></p>\n<ol start="1" data-spread="false" data-pm-slice=
+ "3 3 []">\n<li>\n<p><span style="color: #b34000\;"><strong>Cellules vides:
+ &nbsp\;</strong>Saisissez obligatoirement la lettre « V » dans chaque ce
+ llule devant rester vide. <strong>Chaque saisie correcte vous rapporte des
+  points \; toute omission entraîne la perte des points correspondants.</s
+ trong></span></p>\n</li>\n<li>\n<p><strong></strong><strong style="color: 
+ #b34000\; font-size: 1rem\;">Valeurs nulles :</strong><span style="color: 
+ #b34000\; font-size: 1rem\;">&nbsp\;</span><span style="color: #b34000\;">
+ Saisissez obligatoirement « 0 » dans chaque cellule dont la valeur est n
+ ulle.</span></p>\n</li>\n<li>\n<p><span style="color: #b34000\;"><strong>S
+ oldes manquants :</strong> Utilisez exclusivement les abréviations suivan
+ tes :</span></p>\n</li>\n</ol>\n<p><span style="font-size: 10pt\;"><span s
+ tyle="color: #0000ff\;"><strong>VAB: </strong></span>Valeur Ajoutée Brute
+  </span></p>\n<p><span style="font-size: 10pt\;"><span style="color: #0000
+ ff\;"><strong>EBE: </strong></span>Excédent Brut d'Exploitation </span></
+ p>\n<p><span style="font-size: 10pt\;"><span style="color: #0000ff\;"><str
+ ong>SRPB: </strong></span>Solde des Revenus Primaires Bruts</span></p>\n<p
+ ><span style="font-size: 10pt\;"><span style="color: #0000ff\;"><strong>RD
+ B: </strong></span>Revenu Disponible Brut</span></p>\n<p><span style="font
+ -size: 10pt\;"><span style="color: #0000ff\;"><strong>EB: </strong></span>
+ Epargne Brute</span></p>\n<p><span style="font-size: 10pt\;"><span style="
+ color: #0000ff\;"><strong>CF: </strong></span>Capacité de Financement.</s
+ pan></p>\n<p><span style="color: #b34000\;"><strong>4. Format de saisie : 
+ </strong></span><span style="color: #b34000\;">Saisissez les valeurs numé
+ riques sans espace\, séparateur de milliers\, unité monétaire ni autre 
+ symbole.</span></p>\n<p data-pm-slice="1 1 []"><span style="color: #273540
+ \;"><strong>NB:</strong>&nbsp\;</span><strong>Pour convertir votre score e
+ n une note sur 5 points\, divisez le score obtenu par 48.</strong></p>
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261201T110800Z
