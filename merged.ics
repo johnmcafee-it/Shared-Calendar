@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
 UID:event-calendar-event-68585
 DTSTART:20261109T093000Z
@@ -1263,30 +1239,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
 UID:event-calendar-event-68585
 DTSTART:20261109T093000Z
@@ -1841,30 +1793,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
@@ -2545,30 +2473,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
@@ -3267,30 +3171,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261108T105400Z
@@ -4022,30 +3902,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261204T101600Z
@@ -5141,30 +4997,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261105T170200Z
 UID:event-calendar-event-67697
 DTSTART:20261109T133000Z
@@ -6215,30 +6047,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
 UID:event-calendar-event-68585
 DTSTART:20261109T093000Z
@@ -6842,30 +6650,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261105T170100Z
 UID:event-calendar-event-68585
 DTSTART:20261109T093000Z
@@ -7414,30 +7198,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261022T082600Z
-UID:event-assignment-36183
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (Midterm)  Copier- Requires Respondus LockDown Bro
- wser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36183
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261019T003100Z
-UID:event-assignment-36123
-DTSTART:20261108T170000Z
-DTEND:20261108T170000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZ OBLIGATOIRE (QUIZ TEST 19.10) - Requires Respondus LockDown Br
- owser [RLDB103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _7133&month=11&year=2026#assignment_36123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T114100Z
