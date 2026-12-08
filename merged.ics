@@ -2227,7 +2227,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10723&month=11&year=2026#calendar_event_68078
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T102600Z
+DTSTAMP:20261207T162000Z
 UID:event-assignment-36494
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
 CLASS:PUBLIC
@@ -2915,7 +2915,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T103700Z
+DTSTAMP:20261207T170900Z
 UID:event-assignment-36495
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
 CLASS:PUBLIC
@@ -4900,74 +4900,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11196&month=12&year=2026#calendar_event_69731
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37182
-DTSTART;VALUE=DATE;VALUE=DATE:20261202
-CLASS:PUBLIC
-DESCRIPTION: \n\nBonjour à toutes et à tous\,\n\nVous aurez\, mercredi p
- rochain 2 décembre\, une dernière microtâche portant sur :\n\n*\n\nLes 
- outils de la langue :\n\n*\n\nكتابة الهمزة\n\n*\n\nالنكرة
-  والمعرفة\n\n*\n\nأل الشمسية والقمرية\n\n*\n\nت
- صريف الفعل في المضارع والضمائر المتصلة\n\
- n*\n\nL'expression écrite (التعبير والإنشاء) :\n\n*\n\nك
- تابة خبر صحفي\n\n*\n\nكتابة صفحة من مذكرة شخ
- صية\n\nCette évaluation couvrira les deux dernières séquences\, à s
- avoir :\n\n*\n\n« الشباب في عالم متغير »\n\n*\n\n« ن
- ظرة على المستقبل »\n\nVous trouverez ci-joint les supports 
- de ces deux séquences.\n\nBien cordialement\,\n\n[نظرة على الم
- ستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.instruct
- ure.com/courses/11196/files/982074?wrap=1)[الشباب في عالم مت
- غير الوحدة كاملة 2026 2027-2.pdf] (https://um6p.instructure.
- com/courses/11196/files/966494?wrap=1)
-SEQUENCE:0
-SUMMARY:Dernière Micro-tâche (devoir sur table)  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=12&year=2026#assignment_37182
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2">&nbsp\;</p>
- \n<p dir="ltr" data-path-to-node="3"><span>Bonjour à toutes et à tous\,<
- /span></p>\n<p dir="ltr" data-path-to-node="4"><span>Vous aurez\,</span><s
- pan> mercredi prochain </span><strong data-path-to-node="4" data-index-in-
- node="30">2 décembre</strong><span>\,</span><span> une dernière microtâ
- che portant sur :</span></p>\n<ol dir="ltr" start="1" data-path-to-node="5
- ">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-to-no
- de="5\,0\,0" data-index-in-node="0">Les outils de la langue :</strong></p>
- \n<ul dir="rtl" data-path-to-node="5\,0\,1">\n<li>\n<p dir="rtl" data-path
- -to-node="5\,0\,1\,0\,0"><span>كتابة الهمزة</span></p>\n</li>\n
- <li>\n<p dir="rtl" data-path-to-node="5\,0\,1\,1\,0"><span>النكرة و
- المعرفة</span></p>\n</li>\n<li>\n<p dir="rtl" data-path-to-node="5\
- ,0\,1\,2\,0"><span>أل الشمسية والقمرية</span></p>\n</li>\
- n<li>\n<p dir="rtl" data-path-to-node="5\,0\,1\,3\,0"><span>تصريف ا
- لفعل في المضارع والضمائر المتصلة</span></p>\n<
- /li>\n</ul>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><strong
-  data-path-to-node="5\,1\,0" data-index-in-node="0">L'expression écrite (
- التعبير والإنشاء) :</strong></p>\n<ul dir="rtl" data-path-t
- o-node="5\,1\,1">\n<li>\n<p dir="rtl" data-path-to-node="5\,1\,1\,0\,0"><s
- pan>كتابة خبر صحفي</span></p>\n</li>\n<li>\n<p dir="rtl" data-
- path-to-node="5\,1\,1\,1\,0"><span>كتابة صفحة من مذكرة ش
- خصية</span></p>\n</li>\n</ul>\n</li>\n</ol>\n<p dir="ltr" data-path-to
- -node="6"><span>Cette évaluation couvrira les deux dernières séquences\
- ,</span><span> à savoir :</span></p>\n<ol dir="rtl" start="1" data-path-t
- o-node="7">\n<li>\n<p dir="rtl" data-path-to-node="7\,0\,0"><i data-path-t
- o-node="7\,0\,0" data-index-in-node="0">« الشباب في عالم مت
- غير »</i></p>\n</li>\n<li>\n<p dir="rtl" data-path-to-node="7\,1\,0"><
- i data-path-to-node="7\,1\,0" data-index-in-node="0">« نظرة على ا
- لمستقبل »</i></p>\n</li>\n</ol>\n<p dir="ltr" data-path-to-node="8
- "><span>Vous trouverez ci-joint les supports de ces deux séquences.</span
- ></p>\n<p dir="ltr" data-path-to-node="9"><span>Bien cordialement\,</span>
- </p>\n<p dir="ltr" data-path-to-node="9"><span><a id="982074" class="instr
- ucture_file_link instructure_scribd_file inline_disabled" title="Link" hre
- f="https://um6p.instructure.com/courses/11196/files/982074?wrap=1" target=
- "_blank" data-canvas-previewable="true" data-api-endpoint="https://um6p.in
- structure.com/api/v1/courses/11196/files/982074" data-api-returntype="File
- ">نظرة على المستقبل الوحدة كاملة 2026 2027-1.pdf
- </a><a id="966494" class="instructure_file_link instructure_scribd_file in
- line_disabled" title="Link" href="https://um6p.instructure.com/courses/111
- 96/files/966494?wrap=1" target="_blank" data-canvas-previewable="true" dat
- a-api-endpoint="https://um6p.instructure.com/api/v1/courses/11196/files/96
- 6494" data-api-returntype="File">الشباب في عالم متغير ا
- لوحدة كاملة 2026 2027-2.pdf</a></span></p>
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67386
 DTSTART:20261203T090000Z
@@ -5061,49 +4993,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T022300Z
-UID:event-assignment-37075
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint l'exe
- rcice de compréhension écrite (pages 3 et 4) à réaliser et à rendre a
- u plus tard le 6 décembre 2026.\n\nVeuillez respecter impérativement les
-  consignes suivantes :\n\n*\n\nFormat des devoirs : L'exercice doit être 
- rédigé à la main. Aucun devoir au format Word ou généré à l'aide d'
- outils numériques ne sera accepté.\n\n*\n\nModalités d'envoi : Les copi
- es doivent être numérisées en un seul fichier PDF et déposées exclusi
- vement sur Canvas.\n\nCordialement\,\n\nM. Zekri\n\n[نظرة على ال
- مستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.instru
- cture.com/courses/11196/files/982074?wrap=1)
-SEQUENCE:0
-SUMMARY:COMPREHENSION ECRITE التعليم والرقمنة  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=12&year=2026#assignment_37075
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
- ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
- span>Vous trouverez ci-joint l'exercice de compréhension écrite (pages 3
-  et 4) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
- /p>\n<p dir="ltr" data-path-to-node="4"><span>Veuillez respecter impérati
- vement les consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-no
- de="5">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-
- to-node="5\,0\,0" data-index-in-node="0">Format des devoirs :</strong><spa
- n> L'exercice doit être rédigé à la main.</span><span> Aucun devoir au
-  format Word ou généré à l'aide d'outils numériques ne sera accepté.
- </span></p>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><strong
-  data-path-to-node="5\,1\,0" data-index-in-node="0">Modalités d'envoi :</
- strong><span> Les copies doivent être numérisées en un seul fichier PDF
-  et déposées exclusivement sur Canvas.</span></p>\n</li>\n</ul>\n<p dir=
- "ltr" data-path-to-node="6"><span>Cordialement\,</span></p>\n<p dir="ltr" 
- data-path-to-node="7"><span>M.</span><span> Zekri</span></p>\n<p dir="ltr"
-  data-path-to-node="1\,4"><a id="982074" class="instructure_file_link inst
- ructure_scribd_file inline_disabled" title="Link" href="https://um6p.instr
- ucture.com/courses/11196/files/982074?wrap=1" target="_blank" data-canvas-
- previewable="true" data-api-endpoint="https://um6p.instructure.com/api/v1/
- courses/11196/files/982074" data-api-returntype="File">نظرة على ا
- لمستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261207T033900Z
+DTSTAMP:20261207T212100Z
 UID:event-assignment-37076
 DTSTART;VALUE=DATE;VALUE=DATE:20261206
 CLASS:PUBLIC
@@ -5118,7 +5008,8 @@ DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint les e
  لمستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.inst
  ructure.com/courses/11196/files/982074?wrap=1)
 SEQUENCE:0
-SUMMARY:Outils de langue التصريف والضمائر  [LAN002]
+SUMMARY:تمارين الوحدة الثالثة نظرة على المست
+ قبل  [LAN002]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11196&month=12&year=2026#assignment_37076
 X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
@@ -5143,48 +5034,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  canvas-previewable="true" data-api-endpoint="https://um6p.instructure.com/
  api/v1/courses/11196/files/982074" data-api-returntype="File">نظرة ع
  لى المستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37072
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint l'exe
- rcice de production écrite (page 10) à réaliser et à rendre au plus ta
- rd le 6 décembre 2026.\n\nVeuillez respecter impérativement les consigne
- s suivantes :\n\n*\n\nFormat des devoirs : L'exercice doit être rédigé 
- à la main. Aucun devoir au format Word ou généré à l'aide d'outils nu
- mériques ne sera accepté.\n\n*\n\nModalités d'envoi : Les copies doiven
- t être numérisées en un seul fichier PDF et déposées exclusivement su
- r Canvas.\n\nCordialement\,\n\nM. Zekri\n\n[نظرة على المستقب
- ل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.instructure.com/
- courses/11196/files/982074?wrap=1)
-SEQUENCE:0
-SUMMARY:PRODUCTION ECRITE صفحة من مذكرة شخصية  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=12&year=2026#assignment_37072
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
- ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
- span>Vous trouverez ci-joint l'exercice de production écrite (page 10) à
-  réaliser et à rendre au plus tard le 6 décembre 2026.</span></p>\n<p d
- ir="ltr" data-path-to-node="4"><span>Veuillez respecter impérativement le
- s consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-node="5">\n
- <li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-to-node="
- 5\,0\,0" data-index-in-node="0">Format des devoirs :</strong><span> L'exer
- cice doit être rédigé à la main.</span><span> Aucun devoir au format W
- ord ou généré à l'aide d'outils numériques ne sera accepté.</span></
- p>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><strong data-pat
- h-to-node="5\,1\,0" data-index-in-node="0">Modalités d'envoi :</strong><s
- pan> Les copies doivent être numérisées en un seul fichier PDF et dépo
- sées exclusivement sur Canvas.</span></p>\n</li>\n</ul>\n<p dir="ltr" dat
- a-path-to-node="6"><span>Cordialement\,</span></p>\n<p dir="ltr" data-path
- -to-node="7"><span>M.</span><span> Zekri</span></p>\n<p dir="ltr" data-pat
- h-to-node="1\,4"><a id="982074" class="instructure_file_link instructure_s
- cribd_file inline_disabled" title="Link" href="https://um6p.instructure.co
- m/courses/11196/files/982074?wrap=1" target="_blank" data-canvas-previewab
- le="true" data-api-endpoint="https://um6p.instructure.com/api/v1/courses/1
- 1196/files/982074" data-api-returntype="File">نظرة على المستق
- بل الوحدة كاملة 2026 2027-1.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261201T111500Z
@@ -6475,62 +6324,17 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=11&year=2026#calendar_event_68600
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
+DTSTAMP:20261207T222500Z
 UID:event-assignment-36626
 DTSTART;VALUE=DATE;VALUE=DATE:20261115
 CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVeuillez trouver ci-joint l'e
- xercice de production écrite (page 21) à faire et à rendre avant le 15 
- novembre 2026.\n\nAvant d'entamer ce travail\, vous êtes invités à lire
-  et à assimiler attentivement le cours de production écrite\, accessible
-  à partir de la page 19.\n\nMerci de prendre note des consignes suivantes
-  :\n\n*\n\nTravail préparatoire : Étudier le cours (pages 19 et suivante
- s) avant de rédiger.\n\n*\n\nFormat des devoirs : Les exercices doivent 
- être rédigés à la main. Aucun devoir au format Word ou généré à l'
- aide d'outils numériques ne sera accepté.\n\n*\n\nModalités d'envoi : V
- os documents doivent être numérisés en un seul fichier au format PDF et
-  déposés exclusivement sur Canvas.\n\nBien cordialement\,\n\nM. Zekri\n\
- n[الشباب في عالم متغير الوحدة كاملة 2026 2027.
- pdf] (https://um6p.instructure.com/courses/11218/files/903170?wrap=1)
+DESCRIPTION:
 SEQUENCE:0
-SUMMARY:EXPRESSION ECRITE خبر صحفي [LAN002C]
+SUMMARY:تمارين الوحدة الثالثة نظرة على المست
+ قبل  [LAN002C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11218&month=11&year=2026#assignment_36626
-X-ALT-DESC;FMTTYPE=text/html:<p data-path-to-node="1"><span>Bonjour à tout
- es et à tous\,</span></p>\n<p data-path-to-node="2"><span>Veuillez trouve
- r ci-joint l'exercice de production écrite (</span><strong data-path-to-n
- ode="2" data-index-in-node="59">page 21</strong><span>) à faire et à ren
- dre </span><strong data-path-to-node="2" data-index-in-node="91">avant le 
- 15 novembre 2026</strong><span>.</span></p>\n<p data-path-to-node="3"><spa
- n>Avant d'entamer ce travail\,</span><span> vous êtes invités à </span>
- <strong data-path-to-node="3" data-index-in-node="48">lire et à assimiler
-  attentivement le cours de production écrite</strong><span>\,</span><span
- > accessible à partir de la </span><strong data-path-to-node="3" data-ind
- ex-in-node="139">page 19</strong><span>.</span></p>\n<p data-path-to-node=
- "4"><span>Merci de prendre note des consignes suivantes :</span></p>\n<ul 
- data-path-to-node="5">\n<li>\n<p data-path-to-node="5\,0\,0"><strong data-
- path-to-node="5\,0\,0" data-index-in-node="0">Travail préparatoire :</str
- ong><span> Étudier le cours (pages 19 et suivantes) avant de rédiger.</s
- pan></p>\n</li>\n<li>\n<p data-path-to-node="5\,1\,0"><strong data-path-to
- -node="5\,1\,0" data-index-in-node="0">Format des devoirs :</strong><span>
-  Les exercices doivent être </span><strong data-path-to-node="5\,1\,0" da
- ta-index-in-node="48">rédigés à la main</strong><span>.</span><span> Au
- cun devoir au format Word ou généré à l'aide d'outils numériques ne s
- era accepté.</span></p>\n</li>\n<li>\n<p data-path-to-node="5\,2\,0"><str
- ong data-path-to-node="5\,2\,0" data-index-in-node="0">Modalités d'envoi 
- :</strong><span> Vos documents doivent être numérisés en un seul fichie
- r au format </span><strong data-path-to-node="5\,2\,0" data-index-in-node=
- "86">PDF</strong><span> et déposés exclusivement sur </span><strong data
- -path-to-node="5\,2\,0" data-index-in-node="119">Canvas</strong><span>.</s
- pan></p>\n</li>\n</ul>\n<p data-path-to-node="6"><span>Bien cordialement\,
- </span></p>\n<p data-path-to-node="7"><span>M.</span><span> Zekri</span></
- p>\n<p data-path-to-node="7"><span><a id="903170" class="instructure_file_
- link instructure_scribd_file inline_disabled" title="Link" href="https://u
- m6p.instructure.com/courses/11218/files/903170?wrap=1" target="_blank" dat
- a-canvas-previewable="true" data-api-endpoint="https://um6p.instructure.co
- m/api/v1/courses/11218/files/903170" data-api-returntype="File">الشبا
- ب في عالم متغير الوحدة كاملة 2026 2027.pdf</a></spa
- n></p>
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -6863,75 +6667,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11218&month=12&year=2026#calendar_event_70316
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37183
-DTSTART;VALUE=DATE;VALUE=DATE:20261203
-CLASS:PUBLIC
-DESCRIPTION: \n\nBonjour à toutes et à tous\,\n\nVous aurez\, jeudi proc
- hain 3 décembre\, une dernière microtâche portant sur :\n\n*\n\nLes out
- ils de la langue :\n\n*\n\nكتابة الهمزة\n\n*\n\nالنكرة و
- المعرفة\n\n*\n\nأل الشمسية والقمرية\n\n*\n\nتصر
- يف الفعل في المضارع\n\n*\n\nالضمائر المتصلة\
- n\n*\n\nL'expression écrite (التعبير والإنشاء) :\n\n*\n\n
- كتابة خبر صحفي\n\n*\n\nكتابة صفحة من مذكرة ش
- خصية\n\nCette évaluation couvrira les deux dernières séquences\, à
-  savoir :\n\n*\n\n« الشباب في عالم متغير »\n\n*\n\n« 
- نظرة على المستقبل »\n\nVous trouverez ci-joint les support
- s de ces deux séquences.\n\nBien cordialement\,\n\n[نظرة على ال
- مستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.instru
- cture.com/courses/11218/files/982063?wrap=1)[الشباب في عالم م
- تغير الوحدة كاملة 2026 2027.pdf] (https://um6p.instructure.
- com/courses/11218/files/903170?wrap=1)
-SEQUENCE:0
-SUMMARY:Dernière Micro-tâche (devoir sur table)  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=12&year=2026#assignment_37183
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2">&nbsp\;</p>
- \n<p dir="ltr" data-path-to-node="3"><span>Bonjour à toutes et à tous\,<
- /span></p>\n<p dir="ltr" data-path-to-node="4"><span>Vous aurez\,</span><s
- pan> jeudi prochain </span><strong data-path-to-node="4" data-index-in-nod
- e="30">3 décembre</strong><span>\,</span><span> une dernière microtâche
-  portant sur :</span></p>\n<ol dir="ltr" start="1" data-path-to-node="5">\
- n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-to-node=
- "5\,0\,0" data-index-in-node="0">Les outils de la langue :</strong></p>\n<
- ul dir="rtl" data-path-to-node="5\,0\,1">\n<li>\n<p dir="rtl" data-path-to
- -node="5\,0\,1\,0\,0"><span>كتابة الهمزة</span></p>\n</li>\n<li
- >\n<p dir="rtl" data-path-to-node="5\,0\,1\,1\,0"><span>النكرة وا
- لمعرفة</span></p>\n</li>\n<li>\n<p dir="rtl" data-path-to-node="5\,0
- \,1\,2\,0"><span>أل الشمسية والقمرية</span></p>\n</li>\n<
- li>\n<p dir="rtl" data-path-to-node="5\,0\,1\,3\,0"><span>تصريف ال
- فعل في المضارع </span></p>\n</li>\n<li>\n<p dir="rtl" data-pat
- h-to-node="5\,0\,1\,3\,0"><span>الضمائر المتصلة</span></p>\n
- </li>\n</ul>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><stron
- g data-path-to-node="5\,1\,0" data-index-in-node="0">L'expression écrite 
- (التعبير والإنشاء) :</strong></p>\n<ul dir="rtl" data-path-
- to-node="5\,1\,1">\n<li>\n<p dir="rtl" data-path-to-node="5\,1\,1\,0\,0"><
- span>كتابة خبر صحفي</span></p>\n</li>\n<li>\n<p dir="rtl" data
- -path-to-node="5\,1\,1\,1\,0"><span>كتابة صفحة من مذكرة ش
- خصية</span></p>\n</li>\n</ul>\n</li>\n</ol>\n<p dir="ltr" data-path-to
- -node="6"><span>Cette évaluation couvrira les deux dernières séquences\
- ,</span><span> à savoir :</span></p>\n<ol dir="rtl" start="1" data-path-t
- o-node="7">\n<li>\n<p dir="rtl" data-path-to-node="7\,0\,0"><i data-path-t
- o-node="7\,0\,0" data-index-in-node="0">« الشباب في عالم مت
- غير »</i></p>\n</li>\n<li>\n<p dir="rtl" data-path-to-node="7\,1\,0"><
- i data-path-to-node="7\,1\,0" data-index-in-node="0">« نظرة على ا
- لمستقبل »</i></p>\n</li>\n</ol>\n<p dir="ltr" data-path-to-node="8
- "><span>Vous trouverez ci-joint les supports de ces deux séquences.</span
- ></p>\n<p dir="ltr" data-path-to-node="9"><span>Bien cordialement\,</span>
- </p>\n<p dir="ltr" data-path-to-node="9"><span><a id="982063" class="instr
- ucture_file_link instructure_scribd_file inline_disabled" title="Link" hre
- f="https://um6p.instructure.com/courses/11218/files/982063?wrap=1" target=
- "_blank" data-canvas-previewable="true" data-api-endpoint="https://um6p.in
- structure.com/api/v1/courses/11218/files/982063" data-api-returntype="File
- ">نظرة على المستقبل الوحدة كاملة 2026 2027-1.pdf
- </a><a id="903170" class="instructure_file_link instructure_scribd_file in
- line_disabled" title="Link" href="https://um6p.instructure.com/courses/112
- 18/files/903170?wrap=1" target="_blank" data-canvas-previewable="true" dat
- a-api-endpoint="https://um6p.instructure.com/api/v1/courses/11218/files/90
- 3170" data-api-returntype="File">الشباب في عالم متغير ا
- لوحدة كاملة 2026 2027.pdf</a></span></p>
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261203T141200Z
 UID:event-calendar-event-68603
 DTSTART:20261204T133000Z
@@ -6996,135 +6731,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  IlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7
  C%7C%7C&amp\;sdata=LC4ZnJmJZ8UqSfE55ovMHmsydE38avaB8RylcN6WEbo%3D&amp\;res
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37079
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint l'exe
- rcice de compréhension écrite (pages 3 et 4) à réaliser et à rendre a
- u plus tard le 6 décembre 2026.\n\nVeuillez respecter impérativement les
-  consignes suivantes :\n\n*\n\nFormat des devoirs : L'exercice doit être 
- rédigé à la main. Aucun devoir au format Word ou généré à l'aide d'
- outils numériques ne sera accepté.\n\n*\n\nModalités d'envoi : Les copi
- es doivent être numérisées en un seul fichier PDF et déposées exclusi
- vement sur Canvas.\n\nCordialement\,\n\nM. Zekri\n\n[نظرة على ال
- مستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.instru
- cture.com/courses/11218/files/982063?wrap=1)
-SEQUENCE:0
-SUMMARY:COMPREHENSION ECRITE التعليم والرقمنة  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=12&year=2026#assignment_37079
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
- ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
- span>Vous trouverez ci-joint l'exercice de compréhension écrite (pages 3
-  et 4) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
- /p>\n<p dir="ltr" data-path-to-node="4"><span>Veuillez respecter impérati
- vement les consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-no
- de="5">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-
- to-node="5\,0\,0" data-index-in-node="0">Format des devoirs :</strong><spa
- n> L'exercice doit être rédigé à la main.</span><span> Aucun devoir au
-  format Word ou généré à l'aide d'outils numériques ne sera accepté.
- </span></p>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><strong
-  data-path-to-node="5\,1\,0" data-index-in-node="0">Modalités d'envoi :</
- strong><span> Les copies doivent être numérisées en un seul fichier PDF
-  et déposées exclusivement sur Canvas.</span></p>\n</li>\n</ul>\n<p dir=
- "ltr" data-path-to-node="6"><span>Cordialement\,</span></p>\n<p dir="ltr" 
- data-path-to-node="7"><span>M.</span><span> Zekri</span></p>\n<p dir="ltr"
-  data-path-to-node="7"><span><a id="982063" class="instructure_file_link i
- nstructure_scribd_file inline_disabled" title="Link" href="https://um6p.in
- structure.com/courses/11218/files/982063?wrap=1" target="_blank" data-canv
- as-previewable="true" data-api-endpoint="https://um6p.instructure.com/api/
- v1/courses/11218/files/982063" data-api-returntype="File">نظرة على 
- المستقبل الوحدة كاملة 2026 2027-1.pdf</a></span></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37080
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint les e
- xercices de langue (pages 6\, 8\,  et 9) à réaliser et à rendre au plu
- s tard le 6 décembre 2026.\n\nVeuillez respecter impérativement les cons
- ignes suivantes :\n\n*\n\nFormat des devoirs : Les exercices doivent être
-  rédigés à la main. Aucun devoir au format Word ou généré à l'aide 
- d'outils numériques ne sera accepté.\n\n*\n\nModalités d'envoi : Les co
- pies doivent être numérisées en un seul fichier PDF et déposées exclu
- sivement sur Canvas.\n\nCordialement\,\n\nM. Zekri\n\n[نظرة على ا
- لمستقبل الوحدة كاملة 2026 2027-1.pdf] (https://um6p.inst
- ructure.com/courses/11218/files/982063?wrap=1)
-SEQUENCE:0
-SUMMARY:Outils de langue التصريف والضمائر  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=12&year=2026#assignment_37080
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
- ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
- span>Vous trouverez ci-joint les exercices de langue (pages 6\, 8\,&nbsp\;
-  et 9) à réaliser et à rendre au plus tard le 6 décembre 2026.</span><
- /p>\n<p dir="ltr" data-path-to-node="4"><span>Veuillez respecter impérati
- vement les consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-no
- de="5">\n<li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-
- to-node="5\,0\,0" data-index-in-node="0">Format des devoirs :</strong><spa
- n> Les exercices doivent être rédigés à la main.</span><span> Aucun de
- voir au format Word ou généré à l'aide d'outils numériques ne sera ac
- cepté.</span></p>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0">
- <strong data-path-to-node="5\,1\,0" data-index-in-node="0">Modalités d'en
- voi :</strong><span> Les copies doivent être numérisées en un seul fich
- ier PDF et déposées exclusivement sur Canvas.</span></p>\n</li>\n</ul>\n
- <p dir="ltr" data-path-to-node="6"><span>Cordialement\,</span></p>\n<p dir
- ="ltr" data-path-to-node="7"><span>M.</span><span> Zekri</span></p>\n<p di
- r="ltr" data-path-to-node="7"><span><a id="982063" class="instructure_file
- _link instructure_scribd_file inline_disabled" title="Link" href="https://
- um6p.instructure.com/courses/11218/files/982063?wrap=1" target="_blank" da
- ta-canvas-previewable="true" data-api-endpoint="https://um6p.instructure.c
- om/api/v1/courses/11218/files/982063" data-api-returntype="File">نظرة 
- على المستقبل الوحدة كاملة 2026 2027-1.pdf</a></span>
- </p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37078
-DTSTART;VALUE=DATE;VALUE=DATE:20261206
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à toutes et à tous\,\n\nVous trouverez ci-joint l'exe
- rcice de production écrite (page 10) à réaliser et à rendre au plus ta
- rd le 6 décembre 2026.\n\nVeuillez respecter impérativement les consigne
- s suivantes :\n\n*\n\nFormat des devoirs : L'exercice doit être rédigé 
- à la main. Aucun devoir au format Word ou généré à l'aide d'outils nu
- mériques ne sera accepté.\n\n*\n\nModalités d'envoi : Les copies doiven
- t être numérisées en un seul fichier PDF et déposées exclusivement su
- r Canvas.\n\nCordialement\,\n\nM. Zekri\n\n[نظرة على المستقب
- ل الوحدة كاملة 2026 2027.pdf] (https://um6p.instructure.com/us
- ers/13158/files/982065?verifier=74237adc-787d-4a3e-9571-d285a0b9631b&wrap=
- 1)
-SEQUENCE:0
-SUMMARY:PRODUCTION ECRITE صفحة من مذكرة شخصية  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=12&year=2026#assignment_37078
-X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
- ur à toutes et à tous\,</span></p>\n<p dir="ltr" data-path-to-node="3"><
- span>Vous trouverez ci-joint l'exercice de production écrite (page 10) à
-  réaliser et à rendre au plus tard le 6 décembre 2026.</span></p>\n<p d
- ir="ltr" data-path-to-node="4"><span>Veuillez respecter impérativement le
- s consignes suivantes :</span></p>\n<ul dir="ltr" data-path-to-node="5">\n
- <li>\n<p dir="ltr" data-path-to-node="5\,0\,0"><strong data-path-to-node="
- 5\,0\,0" data-index-in-node="0">Format des devoirs :</strong><span> L'exer
- cice doit être rédigé à la main.</span><span> Aucun devoir au format W
- ord ou généré à l'aide d'outils numériques ne sera accepté.</span></
- p>\n</li>\n<li>\n<p dir="ltr" data-path-to-node="5\,1\,0"><strong data-pat
- h-to-node="5\,1\,0" data-index-in-node="0">Modalités d'envoi :</strong><s
- pan> Les copies doivent être numérisées en un seul fichier PDF et dépo
- sées exclusivement sur Canvas.</span></p>\n</li>\n</ul>\n<p dir="ltr" dat
- a-path-to-node="6"><span>Cordialement\,</span></p>\n<p dir="ltr" data-path
- -to-node="7"><span>M.</span><span> Zekri</span></p>\n<p dir="ltr" data-pat
- h-to-node="7"><span><a id="982065" class="instructure_file_link instructur
- e_scribd_file inline_disabled" title="Link" href="https://um6p.instructure
- .com/users/13158/files/982065?verifier=74237adc-787d-4a3e-9571-d285a0b9631
- b&amp\;wrap=1" target="_blank" data-canvas-previewable="true" data-api-end
- point="https://um6p.instructure.com/api/v1/users/13158/files/982065" data-
- api-returntype="File">نظرة على المستقبل الوحدة كام
- لة 2026 2027.pdf</a></span></p>
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261205T122200Z
