@@ -2,42 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68224
-DTSTART:20261109T164500Z
-DTEND:20261109T194500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68224
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69537
-DTSTART:20261109T170000Z
-DTEND:20261109T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Self Study /  Vérifiez auprès de votre professeur [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69537
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68352
 DTSTART:20261110T133000Z
@@ -1239,30 +1203,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69537
-DTSTART:20261109T170000Z
-DTEND:20261109T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Self Study /  Vérifiez auprès de votre professeur [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69537
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68438
 DTSTART:20261110T100000Z
@@ -1793,18 +1733,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2473,18 +2401,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3171,44 +3087,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261108T105400Z
-UID:event-calendar-event-67428
-DTSTART:20261109T090000Z
-DTEND:20261109T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:DAT203 | Lecture | Mathématiques et Optimisation [DAT203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10745&month=11&year=2026#calendar_event_67428
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69277
-DTSTART:20261109T133000Z
-DTEND:20261109T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-02
-SEQUENCE:0
-SUMMARY:INT005E | Lecture | Multilateral Organization and Global Challenges
- : Threat and Opportunity [INT005ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10726&month=11&year=2026#calendar_event_69277
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68119
-DTSTART:20261109T154500Z
-DTEND:20261109T174500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-02
-SEQUENCE:0
-SUMMARY:INT005E | Lecture | Multilateral Organization and Global Challenges
- : Threat and Opportunity [INT005ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10726&month=11&year=2026#calendar_event_68119
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3902,76 +3780,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T114100Z
-UID:event-calendar-event-68337
-DTSTART:20261109T090000Z
-DTEND:20261109T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit (Groupe 1\, 
- Groupe 2\, Grroupe 3\, Groupe 4) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68337
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T114200Z
-UID:event-calendar-event-73643
-DTSTART:20261109T104500Z
-DTEND:20261109T121500Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
- oom: B-H0-01 / Groupe 8 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit  (Groupe 5\,
-  Groupe 6\, Grroupe 7\, Groupe 8) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_73643
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004200Z
-UID:event-calendar-event-73787
-DTSTART:20261109T133000Z
-DTEND:20261109T143000Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73787
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004400Z
-UID:event-calendar-event-73788
-DTSTART:20261109T144000Z
-DTEND:20261109T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées [RES101
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73788
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004400Z
-UID:event-calendar-event-73789
-DTSTART:20261109T154500Z
-DTEND:20261109T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73789
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261109T161600Z
@@ -4887,31 +4695,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T170200Z
-UID:event-calendar-event-67697
-DTSTART:20261109T133000Z
-DTEND:20261109T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-A0-02
-SEQUENCE:0
-SUMMARY:ECO222 | Lecture | Introduction à l'Économie du Développement [E
- CO222]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10707&month=11&year=2026#calendar_event_67697
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68224
-DTSTART:20261109T164500Z
-DTEND:20261109T194500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68224
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -5939,18 +5722,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68615
 DTSTART:20261110T090000Z
@@ -6542,18 +6313,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T170100Z
-UID:event-calendar-event-68585
-DTSTART:20261109T093000Z
-DTEND:20261109T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68585
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68438
 DTSTART:20261110T100000Z
@@ -7090,76 +6849,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T114100Z
-UID:event-calendar-event-68337
-DTSTART:20261109T090000Z
-DTEND:20261109T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit (Groupe 1\, 
- Groupe 2\, Grroupe 3\, Groupe 4) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68337
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T114200Z
-UID:event-calendar-event-73643
-DTSTART:20261109T104500Z
-DTEND:20261109T121500Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
- oom: B-H0-01 / Groupe 8 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit  (Groupe 5\,
-  Groupe 6\, Grroupe 7\, Groupe 8) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_73643
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004200Z
-UID:event-calendar-event-73787
-DTSTART:20261109T133000Z
-DTEND:20261109T143000Z
-CLASS:PUBLIC
-LOCATION:
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73787
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004400Z
-UID:event-calendar-event-73788
-DTSTART:20261109T144000Z
-DTEND:20261109T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées [RES101
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73788
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004400Z
-UID:event-calendar-event-73789
-DTSTART:20261109T154500Z
-DTEND:20261109T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73789
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261109T161600Z
