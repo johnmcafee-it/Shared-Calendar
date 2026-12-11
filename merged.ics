@@ -1192,18 +1192,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68382
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68382
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68396
 DTSTART:20261112T090000Z
 DTEND:20261112T120000Z
@@ -1697,18 +1685,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68382
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68382
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2329,30 +2305,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68382
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68382
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69895
-DTSTART:20261111T180000Z
-DTEND:20261111T193000Z
-CLASS:PUBLIC
-LOCATION:A-A0-02
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN108P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11216&month=11&year=2026#calendar_event_69895
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2991,18 +2943,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67592
-DTSTART:20261111T090000Z
-DTEND:20261111T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO202 | Lecture | Macroéconomie 1 [ECO202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10747&month=11&year=2026#calendar_event_67592
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3671,60 +3611,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T135200Z
-UID:event-calendar-event-68570
-DTSTART:20261111T090000Z
-DTEND:20261111T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 1\, 
- Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68570
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T135300Z
-UID:event-calendar-event-73691
-DTSTART:20261111T104500Z
-DTEND:20261111T121500Z
-CLASS:PUBLIC
-LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
- oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 6\, 
- Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_73691
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-73640
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_73640
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69725
-DTSTART:20261111T193000Z
-DTEND:20261111T210000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Self-Study/Vérifiez auprès de votre professeur [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=11&year=2026#calendar_event_69725
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4442,10 +4328,10 @@ X-ALT-DESC;FMTTYPE=text/html:<p dir="ltr" data-path-to-node="2"><span>Bonjo
  لى المستقبل الوحدة كاملة 2026 2027-1.pdf</a></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T111500Z
+DTSTAMP:20261211T125500Z
 UID:event-calendar-event-74026
 DTSTART:20261214T090000Z
-DTEND:20261214T110000Z
+DTEND:20261214T120000Z
 CLASS:PUBLIC
 LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
  upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
@@ -4545,18 +4431,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67622
-DTSTART:20261111T090000Z
-DTEND:20261111T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO204P | Lecture | Development Microeconomics [ECO204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10704&month=11&year=2026#calendar_event_67622
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261111T165600Z
@@ -5561,18 +5435,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68382
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68382
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68164
 DTSTART:20261112T150000Z
 DTEND:20261112T170000Z
@@ -6127,18 +5989,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68382
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68382
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68396
 DTSTART:20261112T090000Z
 DTEND:20261112T120000Z
@@ -6638,48 +6488,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T135200Z
-UID:event-calendar-event-68570
-DTSTART:20261111T090000Z
-DTEND:20261111T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 1\, 
- Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68570
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T135300Z
-UID:event-calendar-event-73691
-DTSTART:20261111T104500Z
-DTEND:20261111T121500Z
-CLASS:PUBLIC
-LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
- oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:POL101 | Laboratory | Introduction to Political Science(Groupe 6\, 
- Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_73691
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-73640
-DTSTART:20261111T143000Z
-DTEND:20261111T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_73640
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261111T093800Z
@@ -7440,10 +7248,10 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T111500Z
+DTSTAMP:20261211T125500Z
 UID:event-calendar-event-74026
 DTSTART:20261214T090000Z
-DTEND:20261214T110000Z
+DTEND:20261214T120000Z
 CLASS:PUBLIC
 LOCATION:Groupe 1 (B-H1-01) / Groupe 2 (B-C1-01) / Groupe 3 (B-C1-02) / Gro
  upe 4 (B-F0-01) / Groupe 5 (B-F0-02) / Groupe 6 (B-H0-01) / Groupe 7 (B-H0
