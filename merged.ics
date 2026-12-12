@@ -2,19 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261111T165600Z
-UID:event-calendar-event-67637
-DTSTART:20261112T090000Z
-DTEND:20261112T110000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Lecture | Théorie des Jeux: Approche Stratégique [ECO214
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67637
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261111T164600Z
 UID:event-calendar-event-73540
 DTSTART:20261112T140000Z
@@ -2945,31 +2932,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67607
-DTSTART:20261112T090000Z
-DTEND:20261112T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Lecture | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#calendar_event_67607
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T115600Z
-UID:event-assignment-36841
-DTSTART:20261112T110000Z
-DTEND:20261112T110000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:I am here - Nov 12th [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#assignment_36841
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261111T170200Z
 UID:event-calendar-event-73558
 DTSTART:20261112T170000Z
@@ -4431,19 +4393,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261111T165600Z
-UID:event-calendar-event-67637
-DTSTART:20261112T090000Z
-DTEND:20261112T110000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Lecture | Théorie des Jeux: Approche Stratégique [ECO214
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67637
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261111T165800Z
@@ -6488,20 +6437,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261111T093800Z
-UID:event-calendar-event-67367
-DTSTART:20261112T090000Z
-DTEND:20261112T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
- oupe 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [DAT104]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=11&year=2026#calendar_event_67367
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261111T093800Z
