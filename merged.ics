@@ -1574,18 +1574,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
 UID:event-calendar-event-68586
 DTSTART:20261116T093000Z
@@ -2138,59 +2126,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T103700Z
-UID:event-assignment-36093
-DTSTART:20261113T225900Z
-DTEND:20261113T225900Z
-CLASS:PUBLIC
-DESCRIPTION:This is your third Self-Study Activity.  It consists on record
- ing yourself speaking for 2–3 minutes on one social or economic issue th
- at interests you. You may choose a topic such as unemployment\, inflation\
- , inequality\, migration\, education\, globalization\, AI\, tourism\, clim
- ate change\, housing\, consumer behavior\, youth employment\, or another r
- elevant issue.\n\nIn your recording:\n\n* Explain the issue in your own wo
- rds.\n\n* Give one concrete example\, preferably from Morocco or another c
- ountry.\n\n* Explain why the issue matters.\n\n* Give your personal opinio
- n.\n\nImportant: \n\n* Do NOT write or read a script.\n\n* You may prepar
- e up to 5 keywords only.\n\n* Do NOT use ChatGPT or other AI tools to prep
- are your answer.\n\n* Speak naturally. Small pauses and mistakes are accep
- table.\n\n* Record your answer in one take.\n\n* Submit an audio or video 
- recording on Canvas.\n\nLength: 2–3 minutes
-SEQUENCE:0
-SUMMARY:Self-Study Activity N°3 [LAN108P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11216&month=11&year=2026#assignment_36093
-X-ALT-DESC;FMTTYPE=text/html:<p>This is your third Self-Study Activity.&nbs
- p\; It consists on recording yourself speaking for 2–3 minutes on one so
- cial or economic issue that interests you. You may choose a topic such as 
- unemployment\, inflation\, inequality\, migration\, education\, globalizat
- ion\, AI\, tourism\, climate change\, housing\, consumer behavior\, youth 
- employment\, or another relevant issue.</p>\n<p><strong>In your recording:
- </strong></p>\n<ol>\n<li><em><strong>Explain the issue in your own words.<
- /strong></em></li>\n<li><em><strong>Give one concrete example\, preferably
-  from Morocco or another country.</strong></em></li>\n<li><em><strong>Expl
- ain why the issue matters.</strong></em></li>\n<li><em><strong>Give your p
- ersonal opinion.</strong></em></li>\n</ol>\n<p><strong>Important:&nbsp\;</
- strong></p>\n<ul>\n<li>Do NOT write or read a script.</li>\n<li>You may pr
- epare up to 5 keywords only.</li>\n<li>Do NOT use ChatGPT or other AI tool
- s to prepare your answer.</li>\n<li>Speak naturally. Small pauses and mist
- akes are acceptable.</li>\n<li>Record your answer in one take.</li>\n<li>S
- ubmit an audio or video recording on Canvas.</li>\n</ul>\n<p><strong>Lengt
- h: 2–3 minutes</strong></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260916T142400Z
@@ -2751,18 +2686,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261109T094900Z
@@ -4136,30 +4059,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67623
-DTSTART:20261113T164500Z
-DTEND:20261113T184500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO204P | Lecture | Development Microeconomics [ECO204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10704&month=11&year=2026#calendar_event_67623
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260916T142400Z
@@ -5632,18 +5531,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
 UID:event-calendar-event-68586
 DTSTART:20261116T093000Z
@@ -6106,18 +5993,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114800Z
-UID:event-calendar-event-74163
-DTSTART;VALUE=DATE;VALUE=DATE:20261114
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Négociation des partenariats internationaux| Prof. Ali 
- EL MHAMDI [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74163
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260916T153700Z
