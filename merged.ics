@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261113T173800Z
-UID:event-calendar-event-73705
-DTSTART:20261116T164500Z
-DTEND:20261116T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_73705
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69540
-DTSTART:20261116T170000Z
-DTEND:20261116T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Micro-Task 2 [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69540
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68353
 DTSTART:20261117T133000Z
@@ -1093,18 +1069,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69540
-DTSTART:20261116T170000Z
-DTEND:20261116T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Micro-Task 2 [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69540
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68439
 DTSTART:20261117T100000Z
 DTEND:20261117T120000Z
@@ -1537,19 +1501,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68075
-DTSTART:20261116T133000Z
-DTEND:20261116T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:INT001E | Lecture | Area Studies\, Geopolitics\, and Global Affairs
-  [INT001ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10723&month=11&year=2026#calendar_event_68075
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2619,19 +2570,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68120
-DTSTART:20261116T133000Z
-DTEND:20261116T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-02
-SEQUENCE:0
-SUMMARY:INT005E | Lecture | Multilateral Organization and Global Challenges
- : Threat and Opportunity [INT005ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10726&month=11&year=2026#calendar_event_68120
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67608
 DTSTART:20261119T090000Z
 DTEND:20261119T110000Z
@@ -3209,49 +3147,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004100Z
-UID:event-calendar-event-68752
-DTSTART:20261116T133000Z
-DTEND:20261116T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68752
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T095800Z
-UID:event-calendar-event-69368
-DTSTART:20261116T144000Z
-DTEND:20261116T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées(Groupe 
- 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69368
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004100Z
-UID:event-calendar-event-73642
-DTSTART:20261116T154500Z
-DTEND:20261116T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73642
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T181900Z
@@ -3907,29 +3802,79 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261113T173500Z
-UID:event-calendar-event-67698
-DTSTART:20261116T133000Z
-DTEND:20261116T153000Z
+DTSTAMP:20261216T162600Z
+UID:event-assignment-37790
+DTSTART;VALUE=DATE;VALUE=DATE:20261225
 CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-A0-02
+DESCRIPTION:Dear Students\,\n\nFollowing the presentations delivered in cla
+ ss\, you are required to submit a short written report based on your selec
+ ted topic and the research proposal presented.\n\nThe report should not ex
+ ceed 3 pages and must be structured around the following sections:\n\n1. I
+ ntroduction\n\n*\n\nIntroduce your chosen topic and provide some backgroun
+ d.\n\n*\n\nFormulate a clear problem statement explaining the issue you in
+ tend to investigate.\n\n2. Methodology and Data\n\n*\n\nExplain the method
+ ological approach you intend to use to address your research question(s).\
+ n\n*\n\nIdentify and describe the data sources and variables that could be
+  used in your analysis.\n\n*\n\nClearly explain which statistical concept 
+ or method covered in the course Introduction to Statistics Applied to Soci
+ al Sciences you  apply (e.g.\, descriptive statistics\, measures of centr
+ al tendency and dispersion\, correlation\, regression\, hypothesis testing
+ \, t-tests\, or chi-square tests).\n\n3. Expected Results and Conclusion\n
+ \n*\n\nBriefly discuss the expected findings or insights from your analysi
+ s.\n\n*\n\nExplain how the proposed statistical approach could help answer
+  your research question(s).\n\n*\n\nConclude by highlighting the relevance
+  of your proposed analysis.\n\nSubmission deadline: December 25\, 2026.\n\
+ nPlease ensure that your report is clearly structured\, concise\, and acad
+ emically written. The objective is to demonstrate your ability to translat
+ e a research question into a simple empirical analysis using one or more o
+ f the statistical concepts covered during the course.\n\nImportant: Please
+  pay close attention when submitting your report. You will have only one a
+ ttempt to upload your document\, so make sure your file is complete and fi
+ nal before submitting it. No resubmissions will be possible.\n\nBest regar
+ ds\,
 SEQUENCE:0
-SUMMARY:ECO222 | Lecture | Introduction à l'Économie du Développement [E
- CO222]
+SUMMARY: Submission of the Presentation Report [DAT107]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10707&month=11&year=2026#calendar_event_67698
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261113T173800Z
-UID:event-calendar-event-73705
-DTSTART:20261116T164500Z
-DTEND:20261116T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_73705
+ _10739&month=12&year=2026#assignment_37790
+X-ALT-DESC;FMTTYPE=text/html:<p><span>Dear Students\,</span></p>\n<p><span>
+ Following the presentations delivered in class\, you are required to submi
+ t a short written report based on your selected topic and the research pro
+ posal presented.</span></p>\n<p><span>The report should not exceed </span>
+ <strong><span>3 pages</span></strong><span> and must be structured around 
+ the following sections:</span></p>\n<p><strong><span>1. Introduction</span
+ ></strong></p>\n<ul data-spread="false">\n<li>\n<p><span>Introduce your ch
+ osen topic and provide some background.</span></p>\n</li>\n<li>\n<p><span>
+ Formulate a clear </span><strong><span>problem statement</span></strong><s
+ pan> explaining the issue you intend to investigate.</span></p>\n</li>\n</
+ ul>\n<p><strong><span>2. Methodology and Data</span></strong></p>\n<ul dat
+ a-spread="false">\n<li>\n<p><span>Explain the methodological approach you 
+ intend to use to address your research question(s).</span></p>\n</li>\n<li
+ >\n<p><span>Identify and describe the data sources and variables that coul
+ d be used in your analysis.</span></p>\n</li>\n<li>\n<p><span>Clearly expl
+ ain which statistical concept or method covered in the course </span><em><
+ span>Introduction to Statistics Applied to Social Sciences</span></em><spa
+ n> you&nbsp\; apply (e.g.\, descriptive statistics\, measures of central t
+ endency and dispersion\, correlation\, regression\, hypothesis testing\, t
+ -tests\, or chi-square tests).</span></p>\n</li>\n</ul>\n<p><strong><span>
+ 3. Expected Results and Conclusion</span></strong></p>\n<ul data-spread="f
+ alse">\n<li>\n<p><span>Briefly discuss the expected findings or insights f
+ rom your analysis.</span></p>\n</li>\n<li>\n<p><span>Explain how the propo
+ sed statistical approach could help answer your research question(s).</spa
+ n></p>\n</li>\n<li>\n<p><span>Conclude by highlighting the relevance of yo
+ ur proposed analysis.</span></p>\n</li>\n</ul>\n<p><strong><span>Submissio
+ n deadline: December 25\, 2026.</span></strong></p>\n<p><span>Please ensur
+ e that your report is clearly structured\, concise\, and academically writ
+ ten. The objective is to demonstrate your ability to translate a research 
+ question into a simple empirical analysis using one or more of the statist
+ ical concepts covered during the course.</span></p>\n<p data-pm-slice="1 1
+  []"><span style="color: #e62429\;"><strong>Important:</strong> Please pay
+  close attention when submitting your report. You will have </span><strong
+ ><span><span style="color: #e62429\;">only one attempt to upload your</spa
+ n> <span style="background-color: #ffffff\; color: #e62429\;">document</sp
+ an></span></strong><span style="background-color: #ffffff\; color: #e62429
+ \;">\, so make sure your file is complete and final before submitting it. 
+ No resubmissions will be possible.</span></p>\n<p><span>Best regards\,</sp
+ an></p>
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -5791,49 +5736,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004100Z
-UID:event-calendar-event-68752
-DTSTART:20261116T133000Z
-DTEND:20261116T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68752
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T095800Z
-UID:event-calendar-event-69368
-DTSTART:20261116T144000Z
-DTEND:20261116T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées(Groupe 
- 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69368
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T004100Z
-UID:event-calendar-event-73642
-DTSTART:20261116T154500Z
-DTEND:20261116T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73642
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T181900Z
