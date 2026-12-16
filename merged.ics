@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261113T173800Z
 UID:event-calendar-event-73705
 DTSTART:20261116T164500Z
@@ -1104,18 +1092,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-69540
 DTSTART:20261116T170000Z
@@ -1561,18 +1537,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2117,18 +2081,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68439
 DTSTART:20261117T100000Z
@@ -2664,18 +2616,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T094900Z
-UID:event-calendar-event-67429
-DTSTART:20261116T090000Z
-DTEND:20261116T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:DAT203 | Lecture | Mathématiques et Optimisation [DAT203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10745&month=11&year=2026#calendar_event_67429
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3269,20 +3209,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261115T180000Z
-UID:event-calendar-event-68338
-DTSTART:20261116T104500Z
-DTEND:20261116T121500Z
-CLASS:PUBLIC
-LOCATION:	Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0
- -01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:LAW101 | Flexible session | Introduction à l'Etude du Droit [LAW10
- 1]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68338
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T004100Z
@@ -4922,18 +4848,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261117T175200Z
 UID:event-calendar-event-68616
 DTSTART:20261117T090000Z
@@ -5427,18 +5341,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261113T173700Z
-UID:event-calendar-event-68586
-DTSTART:20261116T093000Z
-DTEND:20261116T123000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68586
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68439
 DTSTART:20261117T100000Z
@@ -5889,20 +5791,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261115T180000Z
-UID:event-calendar-event-68338
-DTSTART:20261116T104500Z
-DTEND:20261116T121500Z
-CLASS:PUBLIC
-LOCATION:	Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0
- -01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:LAW101 | Flexible session | Introduction à l'Etude du Droit [LAW10
- 1]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68338
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T004100Z
