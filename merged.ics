@@ -1028,12 +1028,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10705&month=12&year=2026#calendar_event_74062
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T095200Z
+DTSTAMP:20261215T162500Z
 UID:event-calendar-event-73987
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
 CLASS:PUBLIC
-LOCATION:A-A1-02
+LOCATION:A-G1-02
 SEQUENCE:0
 SUMMARY:Examen final [LAN014C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -1102,17 +1102,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T142400Z
-UID:event-assignment-34494
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Mon réseau professionnel [CAP001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11624&month=11&year=2026#assignment_34494
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -2126,17 +2115,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T142400Z
-UID:event-assignment-34494
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Mon réseau professionnel [CAP001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11624&month=11&year=2026#assignment_34494
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
@@ -3293,64 +3271,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20260916T153300Z
-UID:event-assignment-34462
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Décoder les styles d’écriture en sciences sociales - Writing Ac
- ross the Curriculum [WOR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11607&month=11&year=2026#assignment_34462
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T152900Z
-UID:event-assignment-34549
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:Final Mini-Projet [STADACAI001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11623&month=11&year=2026#assignment_34549
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261111T192300Z
-UID:event-assignment-34550
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Foundations of AI for Social Sciences [STADACAI001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11623&month=11&year=2026#assignment_34550
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T152300Z
-UID:event-assignment-34543
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Mon entretien d’embauche : Me préparer pour le jour J [CAP003F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11626&month=11&year=2026#assignment_34543
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T142300Z
-UID:event-assignment-34455
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:R Training [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#assignment_34455
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261115T180000Z
 UID:event-calendar-event-68338
 DTSTART:20261116T104500Z
@@ -4004,12 +3924,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10740&month=12&year=2026#calendar_event_74061
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T094600Z
+DTSTAMP:20261215T161900Z
 UID:event-calendar-event-73984
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
 CLASS:PUBLIC
-LOCATION:A-H0-03
+LOCATION:A-E1-02
 SEQUENCE:0
 SUMMARY:Examen final [LAN002]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -4059,17 +3979,6 @@ SUMMARY:HIS103 | Final Exam | Le Monde: Une Histoire Moderne et Contemporai
  pe 7\, Groupe 8) [HIS103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T142400Z
-UID:event-assignment-34494
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Mon réseau professionnel [CAP001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11624&month=11&year=2026#assignment_34494
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261113T173500Z
@@ -5013,19 +4922,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T222500Z
-UID:event-assignment-36626
-DTSTART;VALUE=DATE;VALUE=DATE:20261115
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:تمارين الوحدة الثالثة نظرة على المست
- قبل  [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=11&year=2026#assignment_36626
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261113T173700Z
 UID:event-calendar-event-68586
 DTSTART:20261116T093000Z
@@ -5481,12 +5377,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10729&month=12&year=2026#calendar_event_74065
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T094800Z
+DTSTAMP:20261215T161900Z
 UID:event-calendar-event-73985
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
 CLASS:PUBLIC
-LOCATION:A-H0-02
+LOCATION:A-E1-02
 SEQUENCE:0
 SUMMARY:Examen final [LAN002C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -5993,77 +5889,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T153700Z
-UID:event-assignment-34499
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:Exercise [WOR002LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11608&month=11&year=2026#assignment_34499
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T152900Z
-UID:event-assignment-34549
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:Final Mini-Projet [STADACAI001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11623&month=11&year=2026#assignment_34549
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261111T192300Z
-UID:event-assignment-34550
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Foundations of AI for Social Sciences [STADACAI001F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11623&month=11&year=2026#assignment_34550
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T152100Z
-UID:event-assignment-34495
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Mon CV et ma lettre de motivation [CAP002F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11625&month=11&year=2026#assignment_34495
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T142300Z
-UID:event-assignment-34455
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:R Training [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#assignment_34455
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20260916T153700Z
-UID:event-assignment-34500
-DTSTART:20261115T225900Z
-DTEND:20261115T225900Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Writing a Summary Analyzing and Reporting on Lectures\, Debates\, R
- eadings\, and Academic Discussions [WOR002LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11608&month=11&year=2026#assignment_34500
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261115T180000Z
