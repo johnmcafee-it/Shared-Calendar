@@ -946,7 +946,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261205T122200Z
+DTSTAMP:20261217T115000Z
 UID:event-assignment-37132
 DTSTART;VALUE=DATE;VALUE=DATE:20261213
 CLASS:PUBLIC
@@ -1017,6 +1017,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10713&month=12&year=2026#calendar_event_74073
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T115000Z
+UID:event-assignment-37811
+DTSTART:20261216T170000Z
+DTEND:20261216T170000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Examen Final [POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#assignment_37811
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261201T114400Z
 UID:event-calendar-event-74089
 DTSTART:20261216T170000Z
@@ -1028,6 +1041,19 @@ SUMMARY:POL203 | Final Exam | Politique et Economie (Groupe 1\, Groupe 2) [
  POL203]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=12&year=2026#calendar_event_74089
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T115000Z
+UID:event-assignment-37812
+DTSTART:20261217T080000Z
+DTEND:20261217T080000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Assiduité & participation [POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#assignment_37812
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261201T121200Z
@@ -1066,18 +1092,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68439
-DTSTART:20261117T100000Z
-DTEND:20261117T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=11&year=2026#calendar_event_68439
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -1501,18 +1515,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68439
-DTSTART:20261117T100000Z
-DTEND:20261117T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=11&year=2026#calendar_event_68439
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2030,18 +2032,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68439
-DTSTART:20261117T100000Z
-DTEND:20261117T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=11&year=2026#calendar_event_68439
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2956,7 +2946,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261124T150000Z
+DTSTAMP:20261217T114600Z
 UID:event-assignment-37130
 DTSTART;VALUE=DATE;VALUE=DATE:20261210
 CLASS:PUBLIC
@@ -3084,6 +3074,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10747&month=12&year=2026#calendar_event_74067
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T114600Z
+UID:event-assignment-37809
+DTSTART:20261216T090000Z
+DTEND:20261216T090000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Examen Final [ECO202]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10747&month=12&year=2026#assignment_37809
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261201T114400Z
 UID:event-calendar-event-74083
 DTSTART:20261216T133000Z
@@ -3095,6 +3098,19 @@ SUMMARY:ECO201 | Final Exam | Microéconomie 1 (Groupe 1\, Groupe 2\, Group
  e 3) [ECO201]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_74083
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261217T114600Z
+UID:event-assignment-37810
+DTSTART:20261217T080000Z
+DTEND:20261217T080000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Assiduité & participation [ECO202]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10747&month=12&year=2026#assignment_37810
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261201T125400Z
@@ -3147,19 +3163,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T181900Z
-UID:event-calendar-event-71531
-DTSTART:20261117T120000Z
-DTEND:20261117T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K0-01/Building B - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:ECO101 | Office Hours | Introduction à l'Analyse Economique [ECO10
- 1]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#calendar_event_71531
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3875,18 +3878,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><span>Dear Students\,</span></p>\n<p><span>
  \;">\, so make sure your file is complete and final before submitting it. 
  No resubmissions will be possible.</span></p>\n<p><span>Best regards\,</sp
  an></p>
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68353
-DTSTART:20261117T133000Z
-DTEND:20261117T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_68353
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261117T152600Z
@@ -4793,31 +4784,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261117T175200Z
-UID:event-calendar-event-68616
-DTSTART:20261117T090000Z
-DTEND:20261117T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:POL212 | Lecture | Systèmes Politiques Comparés et Philosophie Po
- litique [POL212]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10770&month=11&year=2026#calendar_event_68616
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68353
-DTSTART:20261117T133000Z
-DTEND:20261117T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_68353
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261118T155400Z
 UID:event-calendar-event-73805
 DTSTART:20261119T090000Z
@@ -5177,7 +5143,7 @@ X-ALT-DESC;FMTTYPE=text/html:<p><strong><a href="https://eur03.safelinks.pr
  erved=0">End-Course Evaluation&nbsp\;App - Power Apps</a></strong></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261205T122200Z
+DTSTAMP:20261217T115000Z
 UID:event-assignment-37132
 DTSTART;VALUE=DATE;VALUE=DATE:20261213
 CLASS:PUBLIC
@@ -5261,6 +5227,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10713&month=12&year=2026#calendar_event_74073
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T115000Z
+UID:event-assignment-37811
+DTSTART:20261216T170000Z
+DTEND:20261216T170000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Examen Final [POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#assignment_37811
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261201T114400Z
 UID:event-calendar-event-74089
 DTSTART:20261216T170000Z
@@ -5274,6 +5253,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10757&month=12&year=2026#calendar_event_74089
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261217T115000Z
+UID:event-assignment-37812
+DTSTART:20261217T080000Z
+DTEND:20261217T080000Z
+CLASS:PUBLIC
+DESCRIPTION:
+SEQUENCE:0
+SUMMARY:Assiduité & participation [POL203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _10757&month=12&year=2026#assignment_37812
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261201T125700Z
 UID:event-calendar-event-74130
 DTSTART:20261218T133000Z
@@ -5284,30 +5276,6 @@ SEQUENCE:0
 SUMMARY:LAW206F | Final Exam | Droit Civil [LAW206F]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68439
-DTSTART:20261117T100000Z
-DTEND:20261117T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=11&year=2026#calendar_event_68439
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68353
-DTSTART:20261117T133000Z
-DTEND:20261117T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_68353
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -5736,19 +5704,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T181900Z
-UID:event-calendar-event-71531
-DTSTART:20261117T120000Z
-DTEND:20261117T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K0-01/Building B - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:ECO101 | Office Hours | Introduction à l'Analyse Economique [ECO10
- 1]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#calendar_event_71531
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
