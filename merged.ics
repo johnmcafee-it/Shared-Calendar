@@ -1083,19 +1083,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68397
-DTSTART:20261119T090000Z
-DTEND:20261119T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68397
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67545
 DTSTART:20261119T150000Z
 DTEND:20261119T170000Z
@@ -1491,19 +1478,6 @@ SEQUENCE:0
 SUMMARY:Final Exam [LAN003C]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68397
-DTSTART:20261119T090000Z
-DTEND:20261119T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68397
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261204T114700Z
@@ -1984,19 +1958,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68397
-DTSTART:20261119T090000Z
-DTEND:20261119T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68397
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2497,56 +2458,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67608
-DTSTART:20261119T090000Z
-DTEND:20261119T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Lecture | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#calendar_event_67608
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261120T181800Z
-UID:event-assignment-37045
-DTSTART:20261119T110000Z
-DTEND:20261119T110000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:I am here - Nov 19th [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#assignment_37045
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68118
-DTSTART:20261119T110000Z
-DTEND:20261119T114500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-02
-SEQUENCE:0
-SUMMARY:INT005E | Q&A | Multilateral Organization and Global Challenges: Th
- reat and Opportunity [INT005ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10726&month=11&year=2026#calendar_event_68118
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261203T152500Z
-UID:event-assignment-36996
-DTSTART:20261119T121500Z
-DTEND:20261119T121500Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Evaluation November 19th (Requires Respondus LockDown Browser)- Req
- uires Respondus LockDown Browser [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=11&year=2026#assignment_36996
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4724,19 +4635,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261118T155400Z
-UID:event-calendar-event-73805
-DTSTART:20261119T090000Z
-DTEND:20261119T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:Event POL212 | Lecture | Systèmes Politiques Comparés et Philosop
- hie Politique [POL212]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10770&month=11&year=2026#calendar_event_73805
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68165
 DTSTART:20261119T150000Z
@@ -5219,19 +5117,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68397
-DTSTART:20261119T090000Z
-DTEND:20261119T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:LAW208 | Lecture | Legal Practice Laboratory I (Public law) [LAW208
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10762&month=11&year=2026#calendar_event_68397
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67545
 DTSTART:20261119T150000Z
 DTEND:20261119T170000Z
@@ -5644,33 +5529,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67368
-DTSTART:20261119T090000Z
-DTEND:20261119T103000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Flexible session | Statistiques Descriptives et Probabilit
- és [DAT104]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=11&year=2026#calendar_event_67368
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261118T211600Z
-UID:event-calendar-event-67369
-DTSTART:20261119T104500Z
-DTEND:20261119T113000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1: Building B - Room: B-K0-01 / Groupe 2: Building B - Room
- : B-K0-02 / Groupe 3 : Building B - Room: B-K1-01 / Groupe 4 : Building B 
- - Room: B-K1-02
-SEQUENCE:0
-SUMMARY:DAT104 | Quiz | Statistiques Descriptives et Probabilités [DAT104]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=11&year=2026#calendar_event_67369
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261109T092300Z
