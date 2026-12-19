@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-70354
-DTSTART:20261119T181500Z
-DTEND:20261119T194500Z
-CLASS:PUBLIC
-LOCATION:A-A0-01
-SEQUENCE:0
-SUMMARY:Micro-Task 2 [LAN014C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11223&month=11&year=2026#calendar_event_70354
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261119T132000Z
 UID:event-calendar-event-68601
 DTSTART:20261120T133000Z
@@ -1923,18 +1911,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68165
-DTSTART:20261119T150000Z
-DTEND:20261119T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68165
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T114700Z
 UID:event-calendar-event-74162
 DTSTART:20261121T100000Z
@@ -2421,18 +2397,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67593
-DTSTART:20261119T180000Z
-DTEND:20261119T200000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO202 | Lecture | Macroéconomie 1 [ECO202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10747&month=11&year=2026#calendar_event_67593
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T135900Z
@@ -4584,30 +4548,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68165
-DTSTART:20261119T150000Z
-DTEND:20261119T180000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68165
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-70314
-DTSTART:20261119T181500Z
-DTEND:20261119T194500Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face session [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=11&year=2026#calendar_event_70314
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261119T132000Z
