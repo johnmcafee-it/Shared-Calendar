@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261119T132000Z
-UID:event-calendar-event-68601
-DTSTART:20261120T133000Z
-DTEND:20261120T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:POL203 | Lecture | Politique et Economie [POL203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10757&month=11&year=2026#calendar_event_68601
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
 UID:event-calendar-event-68587
 DTSTART:20261123T100000Z
@@ -2399,19 +2387,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261119T135900Z
-UID:event-calendar-event-68121
-DTSTART:20261120T164500Z
-DTEND:20261120T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K0-01
-SEQUENCE:0
-SUMMARY:INT005E | Laboratory | Multilateral Organization and Global Challen
- ges: Threat and Opportunity [INT005ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10726&month=11&year=2026#calendar_event_68121
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T114700Z
 UID:event-calendar-event-74162
 DTSTART:20261121T100000Z
@@ -2941,19 +2916,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T151400Z
-UID:event-calendar-event-67561
-DTSTART:20261120T133000Z
-DTEND:20261120T163000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Flexible session | Introduction à l'Analyse Economique [E
- CO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#calendar_event_67561
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T151600Z
@@ -4510,18 +4472,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261119T132000Z
-UID:event-calendar-event-68601
-DTSTART:20261120T133000Z
-DTEND:20261120T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:POL203 | Lecture | Politique et Economie [POL203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10757&month=11&year=2026#calendar_event_68601
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
 UID:event-calendar-event-68587
 DTSTART:20261123T100000Z
@@ -5367,19 +5317,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261110T151400Z
-UID:event-calendar-event-67561
-DTSTART:20261120T133000Z
-DTEND:20261120T163000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Flexible session | Introduction à l'Analyse Economique [E
- CO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#calendar_event_67561
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261204T114700Z
