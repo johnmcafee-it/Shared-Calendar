@@ -2045,7 +2045,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T170900Z
+DTSTAMP:20261220T130300Z
 UID:event-assignment-36495
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
 CLASS:PUBLIC
@@ -2941,46 +2941,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67384
-DTSTART:20261120T100000Z
-DTEND:20261120T113000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:DAT107 | Flexible session | Introduction to Statistics For Social S
- ciences [DAT107]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10739&month=11&year=2026#calendar_event_67384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T092300Z
-UID:event-calendar-event-71655
-DTSTART:20261120T120000Z
-DTEND:20261120T130000Z
-CLASS:PUBLIC
-DESCRIPTION:
-LOCATION:
-SEQUENCE:0
-SUMMARY:R Evaluation – In-Person Assessment [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#calendar_event_71655
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261120T121000Z
-UID:event-assignment-37028
-DTSTART:20261120T131000Z
-DTEND:20261120T131000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:R Evaluation- Requires Respondus LockDown Browser [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#assignment_37028
-X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261110T151400Z
@@ -5407,33 +5367,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261109T092300Z
-UID:event-calendar-event-71655
-DTSTART:20261120T120000Z
-DTEND:20261120T130000Z
-CLASS:PUBLIC
-DESCRIPTION:
-LOCATION:
-SEQUENCE:0
-SUMMARY:R Evaluation – In-Person Assessment [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#calendar_event_71655
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261120T121000Z
-UID:event-assignment-37028
-DTSTART:20261120T131000Z
-DTEND:20261120T131000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:R Evaluation- Requires Respondus LockDown Browser [STADACR001LF]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11619&month=11&year=2026#assignment_37028
-X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261110T151400Z
