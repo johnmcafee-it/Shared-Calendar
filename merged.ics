@@ -804,7 +804,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11916&month=12&year=2026#calendar_event_73922
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T070000Z
+DTSTAMP:20261221T123600Z
 UID:event-assignment-36831
 DTSTART:20261205T233000Z
 DTEND:20261205T233000Z
@@ -1419,19 +1419,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
 UID:event-calendar-event-68587
 DTSTART:20261123T100000Z
@@ -1897,19 +1884,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
@@ -2387,20 +2361,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T155300Z
+DTSTAMP:20261221T123500Z
 UID:event-assignment-36926
 DTSTART:20261122T230000Z
 DTEND:20261122T230000Z
@@ -2583,7 +2544,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10748&month=12&year=2026#calendar_event_67610
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T134200Z
+DTSTAMP:20261221T123600Z
 UID:event-assignment-37682
 DTSTART:20261203T110000Z
 DTEND:20261203T110000Z
@@ -2596,7 +2557,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T155400Z
+DTSTAMP:20261221T123600Z
 UID:event-assignment-37513
 DTSTART:20261203T110500Z
 DTEND:20261203T110500Z
@@ -2644,7 +2605,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10746&month=12&year=2026#calendar_event_69113
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T182500Z
+DTSTAMP:20261221T091400Z
 UID:event-assignment-override-6807
 DTSTART:20261204T195500Z
 DTEND:20261204T195500Z
@@ -3580,19 +3541,6 @@ X-ALT-DESC;FMTTYPE=text/html:<p><span>Dear Students\,</span></p>\n<p><span>
  an></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T150600Z
 UID:event-calendar-event-67701
 DTSTART:20261123T121500Z
@@ -4273,7 +4221,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=12&year=2026#calendar_event_74161
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T070000Z
+DTSTAMP:20261221T123600Z
 UID:event-assignment-36831
 DTSTART:20261205T233000Z
 DTEND:20261205T233000Z
@@ -4917,19 +4865,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261120T150800Z
 UID:event-calendar-event-68587
 DTSTART:20261123T100000Z
@@ -5317,19 +5252,6 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T114700Z
-UID:event-calendar-event-74162
-DTSTART:20261121T100000Z
-DTEND:20261121T130000Z
-CLASS:PUBLIC
-LOCATION:Policy Lab - A-B0-12
-SEQUENCE:0
-SUMMARY:Bootcamp | Contrôle des finances publiques et gestion des risques 
- | IGF | Mme. LAMNIAI Sophia [BOOT006]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11632&month=11&year=2026#calendar_event_74162
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261120T151600Z
