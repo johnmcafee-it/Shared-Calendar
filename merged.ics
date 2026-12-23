@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261123T115900Z
-UID:event-calendar-event-68226
-DTSTART:20261123T164500Z
-DTEND:20261123T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01 I Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:INT202 | Laboratory | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68226
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69543
-DTSTART:20261123T170000Z
-DTEND:20261123T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Face to Face Session [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69543
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T101600Z
 UID:event-assignment-37257
 DTSTART;VALUE=DATE;VALUE=DATE:20261123
@@ -238,7 +214,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10713&month=12&year=2026#calendar_event_68356
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261223T160000Z
+DTSTAMP:20261223T201500Z
 UID:event-assignment-34031
 DTSTART:20261203T073000Z
 DTEND:20261203T073000Z
@@ -1022,16 +998,919 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11220&month=12&year=2026#calendar_event_74174
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69543
-DTSTART:20261123T170000Z
-DTEND:20261123T183000Z
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74797
+DTSTART:20270104T133000Z
+DTEND:20270104T163000Z
 CLASS:PUBLIC
-LOCATION:A-F1-01
+LOCATION:Building A - Room: A-A0-02
 SEQUENCE:0
-SUMMARY:Face to Face Session [LAN003C]
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69543
+ _12051&month=01&year=2027#calendar_event_74797
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74812
+DTSTART:20270105T090000Z
+DTEND:20270105T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74812
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74827
+DTSTART:20270106T090000Z
+DTEND:20270106T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=01&year=2027#calendar_event_74827
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75249
+DTSTART:20270107T090000Z
+DTEND:20270107T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75249
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75234
+DTSTART:20270108T090000Z
+DTEND:20270108T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75234
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74813
+DTSTART:20270112T090000Z
+DTEND:20270112T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74813
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75250
+DTSTART:20270112T180000Z
+DTEND:20270112T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75250
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74828
+DTSTART:20270113T090000Z
+DTEND:20270113T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=01&year=2027#calendar_event_74828
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75235
+DTSTART:20270115T090000Z
+DTEND:20270115T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75235
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74798
+DTSTART:20270118T133000Z
+DTEND:20270118T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74798
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74814
+DTSTART:20270119T090000Z
+DTEND:20270119T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74814
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74829
+DTSTART:20270120T090000Z
+DTEND:20270120T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=01&year=2027#calendar_event_74829
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75251
+DTSTART:20270121T090000Z
+DTEND:20270121T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75251
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75236
+DTSTART:20270122T090000Z
+DTEND:20270122T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75236
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74799
+DTSTART:20270125T133000Z
+DTEND:20270125T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74799
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74815
+DTSTART:20270126T090000Z
+DTEND:20270126T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74815
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74830
+DTSTART:20270127T090000Z
+DTEND:20270127T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Laboratory | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=01&year=2027#calendar_event_74830
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75252
+DTSTART:20270128T090000Z
+DTEND:20270128T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75252
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75237
+DTSTART:20270129T090000Z
+DTEND:20270129T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75237
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74800
+DTSTART:20270201T133000Z
+DTEND:20270201T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74800
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74816
+DTSTART:20270202T090000Z
+DTEND:20270202T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74816
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74831
+DTSTART:20270203T090000Z
+DTEND:20270203T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=02&year=2027#calendar_event_74831
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75253
+DTSTART:20270204T090000Z
+DTEND:20270204T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75253
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75238
+DTSTART:20270205T090000Z
+DTEND:20270205T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75238
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74801
+DTSTART:20270208T133000Z
+DTEND:20270208T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74801
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74817
+DTSTART:20270209T090000Z
+DTEND:20270209T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74817
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74832
+DTSTART:20270210T090000Z
+DTEND:20270210T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=02&year=2027#calendar_event_74832
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75254
+DTSTART:20270211T090000Z
+DTEND:20270211T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75254
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75239
+DTSTART:20270212T090000Z
+DTEND:20270212T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75239
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74802
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74802
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74803
+DTSTART:20270215T154500Z
+DTEND:20270215T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Q&A | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74803
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74819
+DTSTART:20270216T090000Z
+DTEND:20270216T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74819
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74818
+DTSTART:20270216T120000Z
+DTEND:20270216T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74818
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74833
+DTSTART:20270217T090000Z
+DTEND:20270217T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=02&year=2027#calendar_event_74833
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74834
+DTSTART:20270217T120000Z
+DTEND:20270217T124500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Q&A | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=02&year=2027#calendar_event_74834
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75255
+DTSTART:20270218T090000Z
+DTEND:20270218T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75255
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75256
+DTSTART:20270218T120000Z
+DTEND:20270218T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Q&A | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75256
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75240
+DTSTART:20270219T090000Z
+DTEND:20270219T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75240
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75241
+DTSTART:20270219T110000Z
+DTEND:20270219T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Q&A | Comparative Politics: Regimes\, Upheaval\, and Trans
+ formations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75241
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74804
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74804
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74820
+DTSTART:20270302T090000Z
+DTEND:20270302T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74820
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74835
+DTSTART:20270303T090000Z
+DTEND:20270303T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Laboratory | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=03&year=2027#calendar_event_74835
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75257
+DTSTART:20270304T090000Z
+DTEND:20270304T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75257
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75242
+DTSTART:20270305T090000Z
+DTEND:20270305T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75242
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74805
+DTSTART:20270308T133000Z
+DTEND:20270308T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74805
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74821
+DTSTART:20270309T090000Z
+DTEND:20270309T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74821
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74806
+DTSTART:20270315T133000Z
+DTEND:20270315T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74806
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74822
+DTSTART:20270316T090000Z
+DTEND:20270316T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74822
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74836
+DTSTART:20270317T090000Z
+DTEND:20270317T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=03&year=2027#calendar_event_74836
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75258
+DTSTART:20270318T090000Z
+DTEND:20270318T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75258
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75243
+DTSTART:20270319T090000Z
+DTEND:20270319T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75243
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74807
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74807
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74823
+DTSTART:20270323T090000Z
+DTEND:20270323T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74823
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74837
+DTSTART:20270324T090000Z
+DTEND:20270324T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=03&year=2027#calendar_event_74837
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75259
+DTSTART:20270325T090000Z
+DTEND:20270325T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75259
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75244
+DTSTART:20270326T090000Z
+DTEND:20270326T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75244
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74808
+DTSTART:20270329T133000Z
+DTEND:20270329T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74808
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74824
+DTSTART:20270330T090000Z
+DTEND:20270330T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74824
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74838
+DTSTART:20270331T090000Z
+DTEND:20270331T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Laboratory | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=03&year=2027#calendar_event_74838
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74839
+DTSTART:20270331T120000Z
+DTEND:20270331T124500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Q&A | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=03&year=2027#calendar_event_74839
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75260
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75260
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75245
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75245
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74809
+DTSTART:20270405T133000Z
+DTEND:20270405T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74809
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74810
+DTSTART:20270405T154500Z
+DTEND:20270405T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Q&A | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74810
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74826
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=04&year=2027#calendar_event_74826
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74825
+DTSTART:20270406T110000Z
+DTEND:20270406T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=04&year=2027#calendar_event_74825
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75261
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75261
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75262
+DTSTART:20270408T120000Z
+DTEND:20270408T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Q&A | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75262
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75246
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75246
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75247
+DTSTART:20270409T110000Z
+DTEND:20270409T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Q&A | Comparative Politics: Regimes\, Upheaval\, and Trans
+ formations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75247
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74840
+DTSTART:20270409T180000Z
+DTEND:20270409T200000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=04&year=2027#calendar_event_74840
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74811
+DTSTART:20270412T133000Z
+DTEND:20270412T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74811
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74841
+DTSTART:20270414T090000Z
+DTEND:20270414T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12052&month=04&year=2027#calendar_event_74841
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75263
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75263
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75248
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75248
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261204T101600Z
@@ -1408,6 +2287,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74973
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74369
+DTSTART:20270104T133000Z
+DTEND:20270104T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=01&year=2027#calendar_event_74369
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74928
 DTSTART:20270105T090000Z
@@ -1497,6 +2388,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=01&year=2027#calendar_event_74989
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74370
+DTSTART:20270115T164500Z
+DTEND:20270115T184500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=01&year=2027#calendar_event_74370
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74974
 DTSTART:20270118T090000Z
@@ -1508,6 +2411,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74974
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74371
+DTSTART:20270118T133000Z
+DTEND:20270118T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=01&year=2027#calendar_event_74371
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -1572,6 +2487,31 @@ SUMMARY:LAW209 | Laboratory | Legal Practice Laboratory II (Private law) [L
  AW209]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74975
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74372
+DTSTART:20270125T133000Z
+DTEND:20270125T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Laboratory | Évaluation des Projets Publics [ECO005ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=01&year=2027#calendar_event_74372
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74373
+DTSTART:20270125T164500Z
+DTEND:20270125T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Q&A | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=01&year=2027#calendar_event_74373
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -1648,6 +2588,18 @@ SEQUENCE:0
 SUMMARY:LAW209 | Q&A | Legal Practice Laboratory II (Private law) [LAW209]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=02&year=2027#calendar_event_74977
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74374
+DTSTART:20270201T133000Z
+DTEND:20270201T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=02&year=2027#calendar_event_74374
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -1727,6 +2679,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=02&year=2027#calendar_event_74978
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74375
+DTSTART:20270208T133000Z
+DTEND:20270208T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=02&year=2027#calendar_event_74375
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74933
 DTSTART:20270209T090000Z
@@ -1788,6 +2752,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=02&year=2027#calendar_event_74979
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74376
+DTSTART:20270215T133000Z
+DTEND:20270215T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=02&year=2027#calendar_event_74376
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -1878,6 +2854,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74980
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74377
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Laboratory | Évaluation des Projets Publics [ECO005ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=03&year=2027#calendar_event_74377
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74936
 DTSTART:20270302T090000Z
@@ -1942,6 +2931,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74981
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74378
+DTSTART:20270308T133000Z
+DTEND:20270308T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=03&year=2027#calendar_event_74378
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74937
 DTSTART:20270309T090000Z
@@ -1966,6 +2967,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74982
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74379
+DTSTART:20270315T133000Z
+DTEND:20270315T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=03&year=2027#calendar_event_74379
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -2032,6 +3045,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74983
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74380
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=03&year=2027#calendar_event_74380
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74939
 DTSTART:20270323T090000Z
@@ -2094,6 +3119,19 @@ SUMMARY:LAW209 | Laboratory | Legal Practice Laboratory II (Private law) [L
  AW209]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74984
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74381
+DTSTART:20270329T133000Z
+DTEND:20270329T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Laboratory | Évaluation des Projets Publics [ECO005ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=03&year=2027#calendar_event_74381
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -2182,6 +3220,30 @@ SEQUENCE:0
 SUMMARY:LAW209 | Q&A | Legal Practice Laboratory II (Private law) [LAW209]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=04&year=2027#calendar_event_74986
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74382
+DTSTART:20270405T133000Z
+DTEND:20270405T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Lecture | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=04&year=2027#calendar_event_74382
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T103500Z
+UID:event-calendar-event-74383
+DTSTART:20270405T154500Z
+DTEND:20270405T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-C1-12
+SEQUENCE:0
+SUMMARY:ECO005ELM | Q&A | Évaluation des Projets Publics [ECO005ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12006&month=04&year=2027#calendar_event_74383
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -2308,19 +3370,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261120T133600Z
-UID:event-calendar-event-68076
-DTSTART:20261123T133000Z
-DTEND:20261123T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:INT001E | Laboratory | Area Studies\, Geopolitics\, and Global Affa
- irs [INT001ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10723&month=11&year=2026#calendar_event_68076
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -2752,6 +3801,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74928
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75174
+DTSTART:20270105T133000Z
+DTEND:20270105T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75174
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74958
 DTSTART:20270106T093000Z
@@ -2842,6 +3904,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74929
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75175
+DTSTART:20270112T133000Z
+DTEND:20270112T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75175
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74959
 DTSTART:20270113T093000Z
@@ -2891,6 +3966,19 @@ SUMMARY:LAW204 | Lecture | Libertés Publiques et Droits Fondamentaux [LAW2
  04]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74930
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75176
+DTSTART:20270119T133000Z
+DTEND:20270119T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75176
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -2955,6 +4043,19 @@ SUMMARY:LAW204 | Laboratory | Libertés Publiques et Droits Fondamentaux [L
  AW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74931
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75177
+DTSTART:20270126T133000Z
+DTEND:20270126T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75177
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -3031,6 +4132,19 @@ SUMMARY:LAW204 | Lecture | Libertés Publiques et Droits Fondamentaux [LAW2
  04]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74932
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75178
+DTSTART:20270202T133000Z
+DTEND:20270202T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75178
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -3110,6 +4224,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74933
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75179
+DTSTART:20270209T133000Z
+DTEND:20270209T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75179
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74963
 DTSTART:20270210T093000Z
@@ -3183,6 +4310,32 @@ SEQUENCE:0
 SUMMARY:LAW204 | Q&A | Libertés Publiques et Droits Fondamentaux [LAW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74935
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75180
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75180
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75181
+DTSTART:20270216T154500Z
+DTEND:20270216T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Q&A | Gouvernance territoriale et performance de l'acti
+ on publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75181
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -3261,6 +4414,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74936
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75182
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75182
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74966
 DTSTART:20270303T100000Z
@@ -3325,6 +4491,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74937
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75183
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75183
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74982
 DTSTART:20270315T090000Z
@@ -3349,6 +4528,19 @@ SUMMARY:LAW204 | Lecture | Libertés Publiques et Droits Fondamentaux [LAW2
  04]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74938
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75184
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75184
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -3415,6 +4607,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74939
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75185
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75185
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74968
 DTSTART:20270324T093000Z
@@ -3477,6 +4682,19 @@ SUMMARY:LAW204 | Laboratory | Libertés Publiques et Droits Fondamentaux [L
  AW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74940
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75186
+DTSTART:20270330T133000Z
+DTEND:20270330T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75186
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -3577,6 +4795,32 @@ SEQUENCE:0
 SUMMARY:LAW204 | Q&A | Libertés Publiques et Droits Fondamentaux [LAW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=04&year=2027#calendar_event_74942
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75187
+DTSTART:20270406T133000Z
+DTEND:20270406T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=04&year=2027#calendar_event_75187
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75188
+DTSTART:20270406T154500Z
+DTEND:20270406T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Q&A | Gouvernance territoriale et performance de l'acti
+ on publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=04&year=2027#calendar_event_75188
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4130,6 +5374,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74928
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75174
+DTSTART:20270105T133000Z
+DTEND:20270105T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75174
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74958
 DTSTART:20270106T093000Z
@@ -4219,6 +5476,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74929
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75175
+DTSTART:20270112T133000Z
+DTEND:20270112T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75175
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74959
 DTSTART:20270113T093000Z
@@ -4282,6 +5552,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74930
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75176
+DTSTART:20270119T133000Z
+DTEND:20270119T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75176
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74960
 DTSTART:20270120T093000Z
@@ -4343,6 +5626,19 @@ SUMMARY:LAW204 | Laboratory | Libertés Publiques et Droits Fondamentaux [L
  AW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=01&year=2027#calendar_event_74931
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75177
+DTSTART:20270126T133000Z
+DTEND:20270126T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=01&year=2027#calendar_event_75177
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4432,6 +5728,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74932
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75178
+DTSTART:20270202T133000Z
+DTEND:20270202T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75178
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74962
 DTSTART:20270203T093000Z
@@ -4493,6 +5802,19 @@ SUMMARY:LAW204 | Lecture | Libertés Publiques et Droits Fondamentaux [LAW2
  04]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74933
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75179
+DTSTART:20270209T133000Z
+DTEND:20270209T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75179
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4582,6 +5904,32 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=02&year=2027#calendar_event_74935
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75180
+DTSTART:20270216T133000Z
+DTEND:20270216T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75180
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75181
+DTSTART:20270216T154500Z
+DTEND:20270216T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Q&A | Gouvernance territoriale et performance de l'acti
+ on publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=02&year=2027#calendar_event_75181
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74965
 DTSTART:20270217T093000Z
@@ -4657,6 +6005,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74936
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75182
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75182
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74966
 DTSTART:20270303T100000Z
@@ -4720,6 +6081,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74937
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75183
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75183
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74982
 DTSTART:20270315T090000Z
@@ -4744,6 +6118,19 @@ SUMMARY:LAW204 | Lecture | Libertés Publiques et Droits Fondamentaux [LAW2
  04]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74938
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75184
+DTSTART:20270316T133000Z
+DTEND:20270316T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75184
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4809,6 +6196,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74939
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75185
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75185
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74968
 DTSTART:20270324T093000Z
@@ -4870,6 +6270,19 @@ SUMMARY:LAW204 | Laboratory | Libertés Publiques et Droits Fondamentaux [L
  AW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=03&year=2027#calendar_event_74940
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75186
+DTSTART:20270330T133000Z
+DTEND:20270330T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Laboratory | Gouvernance territoriale et performance de
+  l'action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=03&year=2027#calendar_event_75186
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4993,6 +6406,32 @@ SEQUENCE:0
 SUMMARY:LAW204 | Q&A | Libertés Publiques et Droits Fondamentaux [LAW204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12058&month=04&year=2027#calendar_event_74942
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75187
+DTSTART:20270406T133000Z
+DTEND:20270406T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Lecture | Gouvernance territoriale et performance de l'
+ action publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=04&year=2027#calendar_event_75187
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140300Z
+UID:event-calendar-event-75188
+DTSTART:20270406T154500Z
+DTEND:20270406T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-01
+SEQUENCE:0
+SUMMARY:POL007ELM | Q&A | Gouvernance territoriale et performance de l'acti
+ on publique locale [POL007ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12077&month=04&year=2027#calendar_event_75188
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -6463,19 +7902,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261120T151600Z
-UID:event-calendar-event-68754
-DTSTART:20261123T133000Z
-DTEND:20261123T164500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68754
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261123T161800Z
@@ -7952,18 +9378,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T115900Z
-UID:event-calendar-event-68226
-DTSTART:20261123T164500Z
-DTEND:20261123T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01 I Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:INT202 | Laboratory | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68226
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68354
 DTSTART:20261124T133000Z
@@ -8123,7 +9537,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_67626
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261223T160000Z
+DTSTAMP:20261223T201500Z
 UID:event-assignment-34031
 DTSTART:20261203T073000Z
 DTEND:20261203T073000Z
@@ -8766,6 +10180,42 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_74133
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74797
+DTSTART:20270104T133000Z
+DTEND:20270104T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74797
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75453
+DTSTART:20270104T164500Z
+DTEND:20270104T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75453
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74812
+DTSTART:20270105T090000Z
+DTEND:20270105T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74812
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261204T115900Z
 UID:event-calendar-event-74166
 DTSTART:20270106T140000Z
@@ -8792,6 +10242,31 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74167
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74782
+DTSTART:20270107T150000Z
+DTEND:20270107T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=01&year=2027#calendar_event_74782
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75468
+DTSTART:20270108T133000Z
+DTEND:20270108T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75468
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261204T120000Z
 UID:event-calendar-event-74168
 DTSTART:20270108T140000Z
@@ -8803,6 +10278,860 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74813
+DTSTART:20270112T090000Z
+DTEND:20270112T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74813
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75454
+DTSTART:20270113T143000Z
+DTEND:20270113T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75454
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74783
+DTSTART:20270113T180000Z
+DTEND:20270113T210000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=01&year=2027#calendar_event_74783
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75469
+DTSTART:20270115T133000Z
+DTEND:20270115T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75469
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75455
+DTSTART:20270115T154500Z
+DTEND:20270115T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75455
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74798
+DTSTART:20270118T133000Z
+DTEND:20270118T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74798
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75470
+DTSTART:20270118T164500Z
+DTEND:20270118T194500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75470
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74814
+DTSTART:20270119T090000Z
+DTEND:20270119T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74814
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75456
+DTSTART:20270119T180000Z
+DTEND:20270119T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75456
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75457
+DTSTART:20270120T143000Z
+DTEND:20270120T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75457
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75471
+DTSTART:20270120T180000Z
+DTEND:20270120T200000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Laboratory | Climbing a High Ladder - Development in the 
+ Global Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75471
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74784
+DTSTART:20270121T150000Z
+DTEND:20270121T180000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=01&year=2027#calendar_event_74784
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75458
+DTSTART:20270121T180000Z
+DTEND:20270121T200000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Laboratory | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75458
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75472
+DTSTART:20270122T133000Z
+DTEND:20270122T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75472
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74799
+DTSTART:20270125T133000Z
+DTEND:20270125T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74799
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75473
+DTSTART:20270125T180000Z
+DTEND:20270125T200000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75473
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74815
+DTSTART:20270126T090000Z
+DTEND:20270126T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=01&year=2027#calendar_event_74815
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75459
+DTSTART:20270127T180000Z
+DTEND:20270127T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Q&A | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=01&year=2027#calendar_event_75459
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74785
+DTSTART:20270128T150000Z
+DTEND:20270128T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Laboratory | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=01&year=2027#calendar_event_74785
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74786
+DTSTART:20270128T180000Z
+DTEND:20270128T184500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Q&A | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=01&year=2027#calendar_event_74786
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75474
+DTSTART:20270129T164500Z
+DTEND:20270129T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Q&A | Climbing a High Ladder - Development in the Global 
+ Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=01&year=2027#calendar_event_75474
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74800
+DTSTART:20270201T133000Z
+DTEND:20270201T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74800
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74816
+DTSTART:20270202T090000Z
+DTEND:20270202T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74816
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74787
+DTSTART:20270204T150000Z
+DTEND:20270204T180000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=02&year=2027#calendar_event_74787
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75475
+DTSTART:20270205T133000Z
+DTEND:20270205T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=02&year=2027#calendar_event_75475
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74801
+DTSTART:20270208T133000Z
+DTEND:20270208T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74801
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74817
+DTSTART:20270209T090000Z
+DTEND:20270209T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74817
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102200Z
+UID:event-calendar-event-75460
+DTSTART:20270210T133000Z
+DTEND:20270210T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=02&year=2027#calendar_event_75460
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74788
+DTSTART:20270211T140000Z
+DTEND:20270211T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=02&year=2027#calendar_event_74788
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75476
+DTSTART:20270212T133000Z
+DTEND:20270212T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=02&year=2027#calendar_event_75476
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74802
+DTSTART:20270215T133000Z
+DTEND:20270215T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74802
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74803
+DTSTART:20270215T154500Z
+DTEND:20270215T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Q&A | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=02&year=2027#calendar_event_74803
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74819
+DTSTART:20270216T090000Z
+DTEND:20270216T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74819
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74818
+DTSTART:20270216T120000Z
+DTEND:20270216T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=02&year=2027#calendar_event_74818
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75461
+DTSTART:20270217T133000Z
+DTEND:20270217T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=02&year=2027#calendar_event_75461
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74789
+DTSTART:20270218T140000Z
+DTEND:20270218T160000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=02&year=2027#calendar_event_74789
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74804
+DTSTART:20270301T133000Z
+DTEND:20270301T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74804
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74820
+DTSTART:20270302T090000Z
+DTEND:20270302T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74820
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75462
+DTSTART:20270303T133000Z
+DTEND:20270303T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Laboratory | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=03&year=2027#calendar_event_75462
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74790
+DTSTART:20270304T140000Z
+DTEND:20270304T160000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Laboratory | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=03&year=2027#calendar_event_74790
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75477
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Laboratory | Climbing a High Ladder - Development in the 
+ Global Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=03&year=2027#calendar_event_75477
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74805
+DTSTART:20270308T133000Z
+DTEND:20270308T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74805
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74821
+DTSTART:20270309T090000Z
+DTEND:20270309T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74821
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74806
+DTSTART:20270315T133000Z
+DTEND:20270315T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74806
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74822
+DTSTART:20270316T090000Z
+DTEND:20270316T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74822
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75463
+DTSTART:20270317T143000Z
+DTEND:20270317T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=03&year=2027#calendar_event_75463
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74791
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=03&year=2027#calendar_event_74791
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75478
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=03&year=2027#calendar_event_75478
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74807
+DTSTART:20270322T133000Z
+DTEND:20270322T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74807
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74823
+DTSTART:20270323T090000Z
+DTEND:20270323T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74823
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75464
+DTSTART:20270324T143000Z
+DTEND:20270324T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=03&year=2027#calendar_event_75464
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74792
+DTSTART:20270325T150000Z
+DTEND:20270325T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=03&year=2027#calendar_event_74792
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75479
+DTSTART:20270326T133000Z
+DTEND:20270326T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=03&year=2027#calendar_event_75479
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74808
+DTSTART:20270329T133000Z
+DTEND:20270329T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Laboratory | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=03&year=2027#calendar_event_74808
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74824
+DTSTART:20270330T090000Z
+DTEND:20270330T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=03&year=2027#calendar_event_74824
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75465
+DTSTART:20270331T143000Z
+DTEND:20270331T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Laboratory | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=03&year=2027#calendar_event_75465
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75466
+DTSTART:20270331T180000Z
+DTEND:20270331T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Q&A | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=03&year=2027#calendar_event_75466
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74793
+DTSTART:20270401T150000Z
+DTEND:20270401T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Laboratory | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=04&year=2027#calendar_event_74793
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75480
+DTSTART:20270402T133000Z
+DTEND:20270402T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Laboratory | Climbing a High Ladder - Development in the 
+ Global Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=04&year=2027#calendar_event_75480
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74809
+DTSTART:20270405T133000Z
+DTEND:20270405T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74809
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74810
+DTSTART:20270405T154500Z
+DTEND:20270405T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Q&A | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74810
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74826
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=04&year=2027#calendar_event_74826
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74825
+DTSTART:20270406T110000Z
+DTEND:20270406T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12113&month=04&year=2027#calendar_event_74825
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74794
+DTSTART:20270408T150000Z
+DTEND:20270408T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=04&year=2027#calendar_event_74794
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74795
+DTSTART:20270408T170000Z
+DTEND:20270408T174500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Q&A | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=04&year=2027#calendar_event_74795
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75467
+DTSTART:20270408T180000Z
+DTEND:20270408T200000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-B0-01
+SEQUENCE:0
+SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12010&month=04&year=2027#calendar_event_75467
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75481
+DTSTART:20270409T133000Z
+DTEND:20270409T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
+ bal Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=04&year=2027#calendar_event_75481
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261221T102300Z
+UID:event-calendar-event-75482
+DTSTART:20270409T164500Z
+DTEND:20270409T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-K0-01
+SEQUENCE:0
+SUMMARY:ECO212P | Q&A | Climbing a High Ladder - Development in the Global 
+ Economy (with Applications for Africa and Morocco) [ECO212P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12015&month=04&year=2027#calendar_event_75482
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74811
+DTSTART:20270412T133000Z
+DTEND:20270412T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=04&year=2027#calendar_event_74811
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T113000Z
+UID:event-calendar-event-74796
+DTSTART:20270415T150000Z
+DTEND:20270415T170000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12050&month=04&year=2027#calendar_event_74796
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -9238,6 +11567,1107 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10715&month=12&year=2026#calendar_event_74130
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75264
+DTSTART:20270104T090000Z
+DTEND:20270104T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=01&year=2027#calendar_event_75264
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75349
+DTSTART:20270105T090000Z
+DTEND:20270105T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=01&year=2027#calendar_event_75349
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75018
+DTSTART:20270106T143000Z
+DTEND:20270106T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=01&year=2027#calendar_event_75018
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75249
+DTSTART:20270107T090000Z
+DTEND:20270107T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75249
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75234
+DTSTART:20270108T090000Z
+DTEND:20270108T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75234
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74943
+DTSTART:20270108T133000Z
+DTEND:20270108T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=01&year=2027#calendar_event_74943
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75350
+DTSTART:20270112T090000Z
+DTEND:20270112T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=01&year=2027#calendar_event_75350
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75250
+DTSTART:20270112T180000Z
+DTEND:20270112T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75250
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75235
+DTSTART:20270115T090000Z
+DTEND:20270115T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75235
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74944
+DTSTART:20270115T133000Z
+DTEND:20270115T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=01&year=2027#calendar_event_74944
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75265
+DTSTART:20270118T090000Z
+DTEND:20270118T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=01&year=2027#calendar_event_75265
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75351
+DTSTART:20270119T090000Z
+DTEND:20270119T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=01&year=2027#calendar_event_75351
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75019
+DTSTART:20270120T143000Z
+DTEND:20270120T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=01&year=2027#calendar_event_75019
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75251
+DTSTART:20270121T090000Z
+DTEND:20270121T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75251
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75236
+DTSTART:20270122T090000Z
+DTEND:20270122T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75236
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74945
+DTSTART:20270122T133000Z
+DTEND:20270122T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=01&year=2027#calendar_event_74945
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75266
+DTSTART:20270125T090000Z
+DTEND:20270125T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Laboratory | Accompagner le Changement dans les Politiques
+  Publiques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=01&year=2027#calendar_event_75266
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74946
+DTSTART:20270125T154500Z
+DTEND:20270125T174500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Laboratory | Libertés Publiques et Droits Fondamentaux [
+ LAW204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=01&year=2027#calendar_event_74946
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75352
+DTSTART:20270126T090000Z
+DTEND:20270126T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Laboratory | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=01&year=2027#calendar_event_75352
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75020
+DTSTART:20270127T143000Z
+DTEND:20270127T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=01&year=2027#calendar_event_75020
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75252
+DTSTART:20270128T090000Z
+DTEND:20270128T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=01&year=2027#calendar_event_75252
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75237
+DTSTART:20270129T090000Z
+DTEND:20270129T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=01&year=2027#calendar_event_75237
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74947
+DTSTART:20270129T164500Z
+DTEND:20270129T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Q&A | Libertés Publiques et Droits Fondamentaux [LAW204P
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=01&year=2027#calendar_event_74947
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75267
+DTSTART:20270201T090000Z
+DTEND:20270201T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=02&year=2027#calendar_event_75267
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75268
+DTSTART:20270201T120000Z
+DTEND:20270201T124500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Q&A | Accompagner le Changement dans les Politiques Publiq
+ ues [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=02&year=2027#calendar_event_75268
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75353
+DTSTART:20270202T090000Z
+DTEND:20270202T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=02&year=2027#calendar_event_75353
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75354
+DTSTART:20270202T180000Z
+DTEND:20270202T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Q&A | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=02&year=2027#calendar_event_75354
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75021
+DTSTART:20270203T143000Z
+DTEND:20270203T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=02&year=2027#calendar_event_75021
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75022
+DTSTART:20270203T180000Z
+DTEND:20270203T184500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Q&A | Introduction au Droit de la Régulation Economique 
+ et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=02&year=2027#calendar_event_75022
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75253
+DTSTART:20270204T090000Z
+DTEND:20270204T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75253
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75238
+DTSTART:20270205T090000Z
+DTEND:20270205T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75238
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74948
+DTSTART:20270205T133000Z
+DTEND:20270205T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=02&year=2027#calendar_event_74948
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75269
+DTSTART:20270208T090000Z
+DTEND:20270208T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=02&year=2027#calendar_event_75269
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75355
+DTSTART:20270209T090000Z
+DTEND:20270209T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=02&year=2027#calendar_event_75355
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75254
+DTSTART:20270211T090000Z
+DTEND:20270211T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75254
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75239
+DTSTART:20270212T090000Z
+DTEND:20270212T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75239
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74949
+DTSTART:20270212T133000Z
+DTEND:20270212T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=02&year=2027#calendar_event_74949
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75270
+DTSTART:20270215T090000Z
+DTEND:20270215T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=02&year=2027#calendar_event_75270
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75356
+DTSTART:20270216T090000Z
+DTEND:20270216T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=02&year=2027#calendar_event_75356
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75023
+DTSTART:20270217T133000Z
+DTEND:20270217T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=02&year=2027#calendar_event_75023
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75255
+DTSTART:20270218T090000Z
+DTEND:20270218T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75255
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75256
+DTSTART:20270218T120000Z
+DTEND:20270218T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Q&A | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=02&year=2027#calendar_event_75256
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75240
+DTSTART:20270219T090000Z
+DTEND:20270219T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75240
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75241
+DTSTART:20270219T110000Z
+DTEND:20270219T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Q&A | Comparative Politics: Regimes\, Upheaval\, and Trans
+ formations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=02&year=2027#calendar_event_75241
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74950
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=02&year=2027#calendar_event_74950
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75271
+DTSTART:20270301T090000Z
+DTEND:20270301T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Laboratory | Accompagner le Changement dans les Politiques
+  Publiques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=03&year=2027#calendar_event_75271
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75357
+DTSTART:20270302T090000Z
+DTEND:20270302T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Laboratory | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=03&year=2027#calendar_event_75357
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75024
+DTSTART:20270303T133000Z
+DTEND:20270303T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=03&year=2027#calendar_event_75024
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75257
+DTSTART:20270304T090000Z
+DTEND:20270304T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75257
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75242
+DTSTART:20270305T090000Z
+DTEND:20270305T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75242
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74951
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Laboratory | Libertés Publiques et Droits Fondamentaux [
+ LAW204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=03&year=2027#calendar_event_74951
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75272
+DTSTART:20270308T090000Z
+DTEND:20270308T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=03&year=2027#calendar_event_75272
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75358
+DTSTART:20270309T090000Z
+DTEND:20270309T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=03&year=2027#calendar_event_75358
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75273
+DTSTART:20270315T090000Z
+DTEND:20270315T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=03&year=2027#calendar_event_75273
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75359
+DTSTART:20270316T090000Z
+DTEND:20270316T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=03&year=2027#calendar_event_75359
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75025
+DTSTART:20270317T143000Z
+DTEND:20270317T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=03&year=2027#calendar_event_75025
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75258
+DTSTART:20270318T090000Z
+DTEND:20270318T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75258
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75243
+DTSTART:20270319T090000Z
+DTEND:20270319T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75243
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74952
+DTSTART:20270319T133000Z
+DTEND:20270319T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=03&year=2027#calendar_event_74952
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75274
+DTSTART:20270322T090000Z
+DTEND:20270322T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=03&year=2027#calendar_event_75274
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75360
+DTSTART:20270323T090000Z
+DTEND:20270323T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=03&year=2027#calendar_event_75360
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75026
+DTSTART:20270324T143000Z
+DTEND:20270324T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=03&year=2027#calendar_event_75026
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75259
+DTSTART:20270325T090000Z
+DTEND:20270325T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=03&year=2027#calendar_event_75259
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75244
+DTSTART:20270326T090000Z
+DTEND:20270326T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=03&year=2027#calendar_event_75244
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74953
+DTSTART:20270326T133000Z
+DTEND:20270326T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=03&year=2027#calendar_event_74953
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75275
+DTSTART:20270329T090000Z
+DTEND:20270329T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Laboratory | Accompagner le Changement dans les Politiques
+  Publiques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=03&year=2027#calendar_event_75275
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75361
+DTSTART:20270330T090000Z
+DTEND:20270330T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Laboratory | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=03&year=2027#calendar_event_75361
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75027
+DTSTART:20270331T143000Z
+DTEND:20270331T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=03&year=2027#calendar_event_75027
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75260
+DTSTART:20270401T090000Z
+DTEND:20270401T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Laboratory | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75260
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75245
+DTSTART:20270402T090000Z
+DTEND:20270402T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Laboratory | Comparative Politics: Regimes\, Upheaval\, an
+ d Transformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75245
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74954
+DTSTART:20270402T133000Z
+DTEND:20270402T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Laboratory | Libertés Publiques et Droits Fondamentaux [
+ LAW204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=04&year=2027#calendar_event_74954
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75276
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=04&year=2027#calendar_event_75276
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75277
+DTSTART:20270405T110000Z
+DTEND:20270405T114500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Q&A | Accompagner le Changement dans les Politiques Publiq
+ ues [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=04&year=2027#calendar_event_75277
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75362
+DTSTART:20270406T090000Z
+DTEND:20270406T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Lecture | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=04&year=2027#calendar_event_75362
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T141100Z
+UID:event-calendar-event-75363
+DTSTART:20270406T180000Z
+DTEND:20270406T184500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:RES203B | Q&A | The Research Process [RES203B]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12087&month=04&year=2027#calendar_event_75363
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75261
+DTSTART:20270408T090000Z
+DTEND:20270408T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75261
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75262
+DTSTART:20270408T120000Z
+DTEND:20270408T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Q&A | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75262
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75246
+DTSTART:20270409T090000Z
+DTEND:20270409T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75246
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75247
+DTSTART:20270409T110000Z
+DTEND:20270409T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Q&A | Comparative Politics: Regimes\, Upheaval\, and Trans
+ formations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75247
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74955
+DTSTART:20270409T133000Z
+DTEND:20270409T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=04&year=2027#calendar_event_74955
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74956
+DTSTART:20270409T164500Z
+DTEND:20270409T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Q&A | Libertés Publiques et Droits Fondamentaux [LAW204P
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=04&year=2027#calendar_event_74956
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75278
+DTSTART:20270412T090000Z
+DTEND:20270412T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-G1-02
+SEQUENCE:0
+SUMMARY:POL206 | Lecture | Accompagner le Changement dans les Politiques Pu
+ bliques [POL206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12082&month=04&year=2027#calendar_event_75278
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75028
+DTSTART:20270414T143000Z
+DTEND:20270414T173000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
+ que et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=04&year=2027#calendar_event_75028
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T134400Z
+UID:event-calendar-event-75029
+DTSTART:20270414T180000Z
+DTEND:20270414T184500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A1-02
+SEQUENCE:0
+SUMMARY:LAW301P | Q&A | Introduction au Droit de la Régulation Economique 
+ et Financière [LAW301P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12064&month=04&year=2027#calendar_event_75029
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75263
+DTSTART:20270415T090000Z
+DTEND:20270415T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12081&month=04&year=2027#calendar_event_75263
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T140400Z
+UID:event-calendar-event-75248
+DTSTART:20270416T090000Z
+DTEND:20270416T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G1-01
+SEQUENCE:0
+SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
+ ransformations [POL204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12108&month=04&year=2027#calendar_event_75248
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125200Z
+UID:event-calendar-event-74957
+DTSTART:20270416T133000Z
+DTEND:20270416T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=04&year=2027#calendar_event_74957
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68440
 DTSTART:20261124T100000Z
@@ -9666,6 +13096,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=01&year=2027#calendar_event_74988
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74881
+DTSTART:20270108T133000Z
+DTEND:20270108T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=01&year=2027#calendar_event_74881
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261204T120000Z
 UID:event-calendar-event-74168
 DTSTART:20270108T140000Z
@@ -9715,6 +13157,18 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=01&year=2027#calendar_event_74989
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74882
+DTSTART:20270115T133000Z
+DTEND:20270115T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=01&year=2027#calendar_event_74882
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -9781,6 +13235,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=01&year=2027#calendar_event_74990
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74883
+DTSTART:20270122T133000Z
+DTEND:20270122T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=01&year=2027#calendar_event_74883
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74975
 DTSTART:20270125T090000Z
@@ -9843,6 +13309,31 @@ SEQUENCE:0
 SUMMARY:LAW210 | Laboratory | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=01&year=2027#calendar_event_74991
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74884
+DTSTART:20270129T133000Z
+DTEND:20270129T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Laboratory | Legal Culture and Legal Updates [LAW003ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=01&year=2027#calendar_event_74884
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74885
+DTSTART:20270129T164500Z
+DTEND:20270129T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Q&A | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=01&year=2027#calendar_event_74885
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -9934,6 +13425,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=02&year=2027#calendar_event_74992
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74886
+DTSTART:20270205T133000Z
+DTEND:20270205T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=02&year=2027#calendar_event_74886
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74978
 DTSTART:20270208T090000Z
@@ -9995,6 +13498,18 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=02&year=2027#calendar_event_74993
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74887
+DTSTART:20270212T133000Z
+DTEND:20270212T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=02&year=2027#calendar_event_74887
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -10085,6 +13600,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=02&year=2027#calendar_event_74995
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74888
+DTSTART:20270219T133000Z
+DTEND:20270219T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=02&year=2027#calendar_event_74888
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74980
 DTSTART:20270301T090000Z
@@ -10147,6 +13674,19 @@ SEQUENCE:0
 SUMMARY:LAW210 | Laboratory | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=03&year=2027#calendar_event_74996
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74889
+DTSTART:20270305T133000Z
+DTEND:20270305T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Laboratory | Legal Culture and Legal Updates [LAW003ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=03&year=2027#calendar_event_74889
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -10239,6 +13779,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=03&year=2027#calendar_event_74997
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74890
+DTSTART:20270319T133000Z
+DTEND:20270319T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=03&year=2027#calendar_event_74890
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74983
 DTSTART:20270322T090000Z
@@ -10301,6 +13853,18 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=03&year=2027#calendar_event_74998
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74891
+DTSTART:20270326T133000Z
+DTEND:20270326T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=03&year=2027#calendar_event_74891
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -10377,6 +13941,19 @@ SEQUENCE:0
 SUMMARY:LAW210 | Laboratory | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_74999
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74892
+DTSTART:20270402T133000Z
+DTEND:20270402T153000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Laboratory | Legal Culture and Legal Updates [LAW003ELM
+ ]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=04&year=2027#calendar_event_74892
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -10466,6 +14043,30 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75001
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74893
+DTSTART:20270409T133000Z
+DTEND:20270409T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=04&year=2027#calendar_event_74893
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74894
+DTSTART:20270409T164500Z
+DTEND:20270409T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-H0-01
+SEQUENCE:0
+SUMMARY:LAW003ELM | Q&A | Legal Culture and Legal Updates [LAW003ELM]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12055&month=04&year=2027#calendar_event_74894
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74987
 DTSTART:20270412T090000Z
@@ -10530,17 +14131,16 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261120T151600Z
-UID:event-calendar-event-68754
-DTSTART:20261123T133000Z
-DTEND:20261123T164500Z
+DTSTAMP:20261210T125100Z
+UID:event-calendar-event-74895
+DTSTART:20270416T133000Z
+DTEND:20270416T153000Z
 CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
+LOCATION:Building B - Room: B-H0-01
 SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
+SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68754
+ _12055&month=04&year=2027#calendar_event_74895
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261123T161800Z
