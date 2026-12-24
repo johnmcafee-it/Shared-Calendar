@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37257
-DTSTART;VALUE=DATE;VALUE=DATE:20261123
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:Micro-tâche 4 [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#assignment_37257
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68354
 DTSTART:20261124T133000Z
@@ -1911,18 +1899,6 @@ SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
  ransformations [POL204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=04&year=2027#calendar_event_75248
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261204T101600Z
-UID:event-assignment-37257
-DTSTART;VALUE=DATE;VALUE=DATE:20261123
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:Micro-tâche 4 [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#assignment_37257
-X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
