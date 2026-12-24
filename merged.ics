@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261125T164500Z
 UID:event-calendar-event-67639
 DTSTART:20261126T090000Z
@@ -1889,18 +1877,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=04&year=2027#calendar_event_75248
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68384
 DTSTART:20261125T143000Z
@@ -3310,30 +3286,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261123T164100Z
-UID:event-calendar-event-69826
-DTSTART:20261124T180000Z
-DTEND:20261124T193000Z
-CLASS:PUBLIC
-LOCATION:A-H0-01
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN008C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11215&month=11&year=2026#calendar_event_69826
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4838,18 +4790,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -9219,18 +9159,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67624
 DTSTART:20261125T090000Z
@@ -10963,18 +10891,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68384
 DTSTART:20261125T143000Z
@@ -12470,18 +12386,6 @@ SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
  204P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12059&month=04&year=2027#calendar_event_74957
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261123T161700Z
-UID:event-calendar-event-73623
-DTSTART:20261124T180000Z
-DTEND:20261124T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=11&year=2026#calendar_event_73623
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
