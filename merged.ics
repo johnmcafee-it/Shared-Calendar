@@ -1877,30 +1877,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=04&year=2027#calendar_event_75248
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68384
-DTSTART:20261125T143000Z
-DTEND:20261125T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Laboratory | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68385
-DTSTART:20261125T170000Z
-DTEND:20261125T174500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Q&A | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68385
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261125T112600Z
 UID:event-calendar-event-67546
 DTSTART:20261126T150000Z
@@ -3286,30 +3262,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68384
-DTSTART:20261125T143000Z
-DTEND:20261125T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Laboratory | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68385
-DTSTART:20261125T170000Z
-DTEND:20261125T174500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Q&A | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68385
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
@@ -4790,42 +4742,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68384
-DTSTART:20261125T143000Z
-DTEND:20261125T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Laboratory | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68385
-DTSTART:20261125T170000Z
-DTEND:20261125T174500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Q&A | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68385
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261117T093900Z
-UID:event-calendar-event-69897
-DTSTART:20261125T180000Z
-DTEND:20261125T193000Z
-CLASS:PUBLIC
-LOCATION:A-A0-02
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN108P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11216&month=11&year=2026#calendar_event_69897
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -7699,32 +7615,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-68060
-DTSTART:20261125T143000Z
-DTEND:20261125T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68060
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69729
-DTSTART:20261125T193000Z
-DTEND:20261125T210000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face session  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=11&year=2026#calendar_event_69729
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67385
 DTSTART:20261126T090000Z
@@ -8223,7 +8113,7 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261216T162600Z
+DTSTAMP:20261225T214100Z
 UID:event-assignment-37790
 DTSTART;VALUE=DATE;VALUE=DATE:20261225
 CLASS:PUBLIC
@@ -8324,6 +8214,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=01&year=2027#calendar_event_74896
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75776
+DTSTART:20270105T090000Z
+DTEND:20270105T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75776
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74912
 DTSTART:20270106T090000Z
@@ -8347,6 +8253,22 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74750
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75777
+DTSTART:20270112T090000Z
+DTEND:20270112T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75777
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -8411,6 +8333,22 @@ SUMMARY:LAW102 | Laboratory | Droit Constitutionnel et Institutions Politiq
  ues [LAW102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=01&year=2027#calendar_event_74898
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213500Z
+UID:event-calendar-event-75778
+DTSTART:20270119T090000Z
+DTEND:20270119T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75778
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -8478,6 +8416,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=01&year=2027#calendar_event_74899
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75779
+DTSTART:20270126T090000Z
+DTEND:20270126T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75779
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74915
 DTSTART:20270127T090000Z
@@ -8540,6 +8494,22 @@ SUMMARY:LAW102 | Lecture | Droit Constitutionnel et Institutions Politiques
   [LAW102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=02&year=2027#calendar_event_74900
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75780
+DTSTART:20270202T090000Z
+DTEND:20270202T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75780
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -8620,6 +8590,36 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=02&year=2027#calendar_event_74902
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213700Z
+UID:event-calendar-event-75781
+DTSTART:20270209T090000Z
+DTEND:20270209T103000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Flexible session | Introduction to Behavioral and Social S
+ ciences [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75781
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213700Z
+UID:event-calendar-event-75791
+DTSTART:20270209T120000Z
+DTEND:20270209T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Q&A | Introduction to Behavioral and Social Sciences [BEH1
+ 02]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75791
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74917
 DTSTART:20270210T090000Z
@@ -8684,6 +8684,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=02&year=2027#calendar_event_74903
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213800Z
+UID:event-calendar-event-75782
+DTSTART:20270216T090000Z
+DTEND:20270216T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75782
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74919
 DTSTART:20270217T090000Z
@@ -8736,6 +8752,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=03&year=2027#calendar_event_74904
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T214300Z
+UID:event-calendar-event-75783
+DTSTART:20270302T090000Z
+DTEND:20270302T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Midterm exam | Introduction to Behavioral and Social Scien
+ ces [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75783
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74920
 DTSTART:20270303T090000Z
@@ -8775,6 +8807,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=03&year=2027#calendar_event_74905
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75785
+DTSTART:20270309T090000Z
+DTEND:20270309T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75785
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T141100Z
 UID:event-calendar-event-75342
 DTSTART:20270315T090000Z
@@ -8799,6 +8847,22 @@ SUMMARY:LAW102 | Lecture | Droit Constitutionnel et Institutions Politiques
   [LAW102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=03&year=2027#calendar_event_74906
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75786
+DTSTART:20270316T090000Z
+DTEND:20270316T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75786
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -8865,6 +8929,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=03&year=2027#calendar_event_74907
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T214100Z
+UID:event-calendar-event-75787
+DTSTART:20270323T090000Z
+DTEND:20270323T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75787
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74922
 DTSTART:20270324T090000Z
@@ -8928,6 +9008,22 @@ SUMMARY:LAW102 | Flexible session | Droit Constitutionnel et Institutions P
  olitiques [LAW102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=03&year=2027#calendar_event_74908
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214200Z
+UID:event-calendar-event-75788
+DTSTART:20270330T090000Z
+DTEND:20270330T103000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Flexible session | Introduction to Behavioral and Social S
+ ciences [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75788
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -9020,6 +9116,38 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=04&year=2027#calendar_event_74910
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75789
+DTSTART:20270406T090000Z
+DTEND:20270406T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75789
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214300Z
+UID:event-calendar-event-75784
+DTSTART:20270406T120000Z
+DTEND:20270406T124500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Q&A | Introduction to Behavioral and Social Sciences [BEH1
+ 02]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75784
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T141100Z
 UID:event-calendar-event-75346
 DTSTART:20270409T120000Z
@@ -9069,6 +9197,22 @@ SEQUENCE:0
 SUMMARY:LAW103 | Lecture | Introduction au Droit Musulman [LAW103]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12057&month=04&year=2027#calendar_event_74926
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214400Z
+UID:event-calendar-event-75790
+DTSTART:20270413T090000Z
+DTEND:20270413T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75790
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -10832,43 +10976,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68384
-DTSTART:20261125T143000Z
-DTEND:20261125T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Laboratory | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68385
-DTSTART:20261125T170000Z
-DTEND:20261125T174500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Q&A | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68385
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261124T170800Z
-UID:event-calendar-event-73873
-DTSTART:20261125T180000Z
-DTEND:20261125T200000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:POL212 | Lecture| Systèmes Politiques Comparés et Philosophie Pol
- itique [POL212]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10770&month=11&year=2026#calendar_event_73873
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68166
 DTSTART:20261126T150000Z
 DTEND:20261126T170000Z
@@ -12328,30 +12435,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12059&month=04&year=2027#calendar_event_74957
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68384
-DTSTART:20261125T143000Z
-DTEND:20261125T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Laboratory | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68384
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68385
-DTSTART:20261125T170000Z
-DTEND:20261125T174500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Q&A | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=11&year=2026#calendar_event_68385
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261125T112600Z
 UID:event-calendar-event-67546
 DTSTART:20261126T150000Z
@@ -13767,20 +13850,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-68060
-DTSTART:20261125T143000Z
-DTEND:20261125T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68060
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67370
 DTSTART:20261126T090000Z
@@ -14271,6 +14340,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75333
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75776
+DTSTART:20270105T090000Z
+DTEND:20270105T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75776
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74415
 DTSTART:20270106T090000Z
@@ -14359,6 +14444,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74168
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75777
+DTSTART:20270112T090000Z
+DTEND:20270112T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75777
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74416
 DTSTART:20270113T090000Z
@@ -14407,6 +14508,22 @@ SEQUENCE:0
 SUMMARY:RES102 | Laboratory | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75334
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213500Z
+UID:event-calendar-event-75778
+DTSTART:20270119T090000Z
+DTEND:20270119T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75778
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -14483,6 +14600,22 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75336
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75779
+DTSTART:20270126T090000Z
+DTEND:20270126T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=01&year=2027#calendar_event_75779
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -14584,6 +14717,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=02&year=2027#calendar_event_75337
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75780
+DTSTART:20270202T090000Z
+DTEND:20270202T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75780
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74419
 DTSTART:20270203T090000Z
@@ -14658,6 +14807,36 @@ SEQUENCE:0
 SUMMARY:RES102 | Q&A | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=02&year=2027#calendar_event_75339
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213700Z
+UID:event-calendar-event-75781
+DTSTART:20270209T090000Z
+DTEND:20270209T103000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Flexible session | Introduction to Behavioral and Social S
+ ciences [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75781
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213700Z
+UID:event-calendar-event-75791
+DTSTART:20270209T120000Z
+DTEND:20270209T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Q&A | Introduction to Behavioral and Social Sciences [BEH1
+ 02]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75791
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -14749,6 +14928,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=02&year=2027#calendar_event_75340
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213800Z
+UID:event-calendar-event-75782
+DTSTART:20270216T090000Z
+DTEND:20270216T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=02&year=2027#calendar_event_75782
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74422
 DTSTART:20270217T090000Z
@@ -14812,6 +15007,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=03&year=2027#calendar_event_75341
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T214300Z
+UID:event-calendar-event-75783
+DTSTART:20270302T090000Z
+DTEND:20270302T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Midterm exam | Introduction to Behavioral and Social Scien
+ ces [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75783
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74423
 DTSTART:20270303T090000Z
@@ -14862,6 +15073,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11997&month=03&year=2027#calendar_event_74255
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75785
+DTSTART:20270309T090000Z
+DTEND:20270309T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75785
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T141100Z
 UID:event-calendar-event-75342
 DTSTART:20270315T090000Z
@@ -14873,6 +15100,22 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=03&year=2027#calendar_event_75342
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75786
+DTSTART:20270316T090000Z
+DTEND:20270316T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75786
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -14962,6 +15205,22 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=03&year=2027#calendar_event_75343
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T214100Z
+UID:event-calendar-event-75787
+DTSTART:20270323T090000Z
+DTEND:20270323T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75787
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74425
 DTSTART:20270324T090000Z
@@ -15036,6 +15295,22 @@ SUMMARY:RES102 | Flexible session | L’Ecriture a L’Ere Digitale [RES102
  ]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=03&year=2027#calendar_event_75344
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214200Z
+UID:event-calendar-event-75788
+DTSTART:20270330T090000Z
+DTEND:20270330T103000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Flexible session | Introduction to Behavioral and Social S
+ ciences [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=03&year=2027#calendar_event_75788
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -15140,6 +15415,38 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75345
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T213400Z
+UID:event-calendar-event-75789
+DTSTART:20270406T090000Z
+DTEND:20270406T120000Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
+ BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75789
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214300Z
+UID:event-calendar-event-75784
+DTSTART:20270406T120000Z
+DTEND:20270406T124500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Q&A | Introduction to Behavioral and Social Sciences [BEH1
+ 02]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75784
+X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74276
 DTSTART:20270408T090000Z
@@ -15224,6 +15531,22 @@ SEQUENCE:0
 SUMMARY:RES102 | Laboratory | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75347
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T214400Z
+UID:event-calendar-event-75790
+DTSTART:20270413T090000Z
+DTEND:20270413T121500Z
+CLASS:PUBLIC
+DESCRIPTION:
+LOCATION:Building B - Room: B-J0-01\; Building B - Room: B-I0-01 (Overflow 
+ Room)
+SEQUENCE:0
+SUMMARY:BEH102 | Laboratory | Introduction to Behavioral and Social Science
+ s [BEH102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _11995&month=04&year=2027#calendar_event_75790
+X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103600Z
