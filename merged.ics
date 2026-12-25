@@ -6353,30 +6353,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67594
-DTSTART:20261125T090000Z
-DTEND:20261125T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO202 | Laboratory | Macroéconomie 1 [ECO202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10747&month=11&year=2026#calendar_event_67594
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67595
-DTSTART:20261125T110000Z
-DTEND:20261125T114500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO202 | Q&A | Macroéconomie 1 [ECO202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10747&month=11&year=2026#calendar_event_67595
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261125T112800Z
 UID:event-calendar-event-71667
 DTSTART:20261126T090000Z
@@ -7721,18 +7697,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68572
-DTSTART:20261125T090000Z
-DTEND:20261125T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:POL101 | Lecture | Introduction to Political Science [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68572
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T113600Z
@@ -9157,30 +9121,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67624
-DTSTART:20261125T090000Z
-DTEND:20261125T110000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO204P | Laboratory | Development Microeconomics [ECO204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10704&month=11&year=2026#calendar_event_67624
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67625
-DTSTART:20261125T110000Z
-DTEND:20261125T114500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO204P | Q&A | Development Microeconomics [ECO204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10704&month=11&year=2026#calendar_event_67625
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261125T164500Z
@@ -13825,18 +13765,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68572
-DTSTART:20261125T090000Z
-DTEND:20261125T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:POL101 | Lecture | Introduction to Political Science [POL101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10743&month=11&year=2026#calendar_event_68572
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T113600Z
