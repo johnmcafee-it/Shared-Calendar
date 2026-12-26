@@ -2,31 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261125T164500Z
-UID:event-calendar-event-67639
-DTSTART:20261126T090000Z
-DTEND:20261126T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K1-01/Building B - Room: B-K1-02
-SEQUENCE:0
-SUMMARY:ECO214 | Laboratory | Théorie des Jeux: Approche Stratégique [ECO
- 214]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67639
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T111200Z
-UID:event-calendar-event-67641
-DTSTART:20261126T110000Z
-DTEND:20261126T114500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Q&A | Théorie des Jeux: Approche Stratégique [ECO214]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67641
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261123T115300Z
 UID:event-calendar-event-73542
 DTSTART:20261126T140000Z
@@ -6269,19 +6244,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T112800Z
-UID:event-calendar-event-71667
-DTSTART:20261126T090000Z
-DTEND:20261126T130000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-H0-01
-SEQUENCE:0
-SUMMARY:ECO218 | Lecture | Comptabilité Nationale et Agrégats Macroécono
- miques [ECO218]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10749&month=11&year=2026#calendar_event_71667
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67431
 DTSTART:20261130T090000Z
@@ -7613,19 +7575,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67385
-DTSTART:20261126T090000Z
-DTEND:20261126T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:DAT107 | Lecture | Introduction to Statistics For Social Sciences [
- DAT107]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10739&month=11&year=2026#calendar_event_67385
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T113600Z
@@ -9265,31 +9214,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T164500Z
-UID:event-calendar-event-67639
-DTSTART:20261126T090000Z
-DTEND:20261126T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-K1-01/Building B - Room: B-K1-02
-SEQUENCE:0
-SUMMARY:ECO214 | Laboratory | Théorie des Jeux: Approche Stratégique [ECO
- 214]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67639
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T111200Z
-UID:event-calendar-event-67641
-DTSTART:20261126T110000Z
-DTEND:20261126T114500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Q&A | Théorie des Jeux: Approche Stratégique [ECO214]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67641
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261125T111400Z
@@ -13848,19 +13772,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67370
-DTSTART:20261126T090000Z
-DTEND:20261126T120000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Lecture | Statistiques Descriptives et Probabilités [DAT1
- 04]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=11&year=2026#calendar_event_67370
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261105T113600Z
