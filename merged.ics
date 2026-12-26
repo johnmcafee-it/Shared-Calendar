@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261123T115300Z
-UID:event-calendar-event-73542
-DTSTART:20261126T140000Z
-DTEND:20261126T150000Z
-CLASS:PUBLIC
-LOCATION:A-H0-01
-SEQUENCE:0
-SUMMARY:IELTS Workshop : Writing 2 [IELTS2627]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11916&month=11&year=2026#calendar_event_73542
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T111400Z
-UID:event-calendar-event-68211
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Laboratory | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=11&year=2026#calendar_event_68211
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261125T111200Z
 UID:event-calendar-event-67640
 DTSTART:20261126T180000Z
@@ -1850,32 +1826,6 @@ SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
  ransformations [POL204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=04&year=2027#calendar_event_75248
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T112600Z
-UID:event-calendar-event-67546
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Laboratory | Marché des Capitaux: Techniques et Organisa
- tion [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67546
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67547
-DTSTART:20261126T180000Z
-DTEND:20261126T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Q&A | Marché des Capitaux: Techniques et Organisation [E
- CO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67547
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
@@ -4717,19 +4667,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68166
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Laboratory | Emerging Global Security Governance [INT012E
- LM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68166
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
@@ -7577,20 +7514,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-68061
-DTSTART:20261126T150000Z
-DTEND:20261126T180000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68061
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261126T163800Z
 UID:event-calendar-event-68062
 DTSTART:20261127T133000Z
@@ -9214,18 +9137,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261125T111400Z
-UID:event-calendar-event-68211
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Laboratory | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=11&year=2026#calendar_event_68211
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261125T111200Z
@@ -10900,19 +10811,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68166
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Laboratory | Emerging Global Security Governance [INT012E
- LM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=11&year=2026#calendar_event_68166
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-70315
 DTSTART:20261126T181500Z
 DTEND:20261126T194500Z
@@ -12359,32 +12257,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12059&month=04&year=2027#calendar_event_74957
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T112600Z
-UID:event-calendar-event-67546
-DTSTART:20261126T150000Z
-DTEND:20261126T170000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Laboratory | Marché des Capitaux: Techniques et Organisa
- tion [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67546
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67547
-DTSTART:20261126T180000Z
-DTEND:20261126T184500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO003E | Q&A | Marché des Capitaux: Techniques et Organisation [E
- CO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=11&year=2026#calendar_event_67547
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
 UID:event-calendar-event-68588
 DTSTART:20261130T100000Z
@@ -13772,20 +13644,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261105T113600Z
-UID:event-calendar-event-68061
-DTSTART:20261126T150000Z
-DTEND:20261126T180000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:HIS103 | Lecture | Le Monde: Une Histoire Moderne et Contemporaine 
- [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68061
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261126T163800Z
