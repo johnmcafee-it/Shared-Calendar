@@ -2,31 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261125T111200Z
-UID:event-calendar-event-67640
-DTSTART:20261126T180000Z
-DTEND:20261126T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Lecture | Théorie des Jeux: Approche Stratégique [ECO214
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67640
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-70355
-DTSTART:20261126T181500Z
-DTEND:20261126T194500Z
-CLASS:PUBLIC
-LOCATION:A-A0-01
-SEQUENCE:0
-SUMMARY:Face to Face session [LAN014C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11223&month=11&year=2026#calendar_event_70355
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261126T162800Z
 UID:event-calendar-event-68602
 DTSTART:20261127T133000Z
@@ -9139,19 +9114,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261125T111200Z
-UID:event-calendar-event-67640
-DTSTART:20261126T180000Z
-DTEND:20261126T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:ECO214 | Lecture | Théorie des Jeux: Approche Stratégique [ECO214
- ]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10705&month=11&year=2026#calendar_event_67640
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T130600Z
 UID:event-calendar-event-67700
 DTSTART:20261130T133000Z
@@ -10808,18 +10770,6 @@ SEQUENCE:0
 SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-70315
-DTSTART:20261126T181500Z
-DTEND:20261126T194500Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face Session [LAN002C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11218&month=11&year=2026#calendar_event_70315
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261126T182800Z
