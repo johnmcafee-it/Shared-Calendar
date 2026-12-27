@@ -7477,31 +7477,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68063
-DTSTART:20261127T164500Z
-DTEND:20261127T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:HIS103 | Q&A | Le Monde: Une Histoire Moderne et Contemporaine [HIS
- 103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68063
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T201300Z
-UID:event-assignment-37147
-DTSTART:20261127T201000Z
-DTEND:20261127T201000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZZ 3 - Introduction à l'analyse économique- Requires Respondus
-  LockDown Browser [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#assignment_37147
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T125800Z
 UID:event-calendar-event-68340
 DTSTART:20261130T090000Z
@@ -13529,31 +13504,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68063
-DTSTART:20261127T164500Z
-DTEND:20261127T173000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:HIS103 | Q&A | Le Monde: Une Histoire Moderne et Contemporaine [HIS
- 103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68063
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T201300Z
-UID:event-assignment-37147
-DTSTART:20261127T201000Z
-DTEND:20261127T201000Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:QUIZZ 3 - Introduction à l'analyse économique- Requires Respondus
-  LockDown Browser [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=11&year=2026#assignment_37147
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T125800Z
