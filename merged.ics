@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261126T162800Z
-UID:event-calendar-event-68602
-DTSTART:20261127T133000Z
-DTEND:20261127T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:POL203 | Laboratory | Politique et Economie [POL203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10757&month=11&year=2026#calendar_event_68602
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261204T103300Z
 UID:event-assignment-34846
 DTSTART:20261130T083000Z
@@ -7489,34 +7477,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T163800Z
-UID:event-calendar-event-68062
-DTSTART:20261127T133000Z
-DTEND:20261127T150000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-G1-02 / Groupe 2 - Room: B-G1-01 / Groupe 3 - R
- oom: B-J2-02 / Groupe 4 - Room: B-J2-01
-SEQUENCE:0
-SUMMARY:HIS103 | Laboratory | Le Monde: Une Histoire Moderne et Contemporai
- ne(Groupe 1\, Groupe 2\, Groupe 3\, Groupe 4) [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68062
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T163900Z
-UID:event-calendar-event-73920
-DTSTART:20261127T151500Z
-DTEND:20261127T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-G1-02 / Groupe 6 - Room: B-G1-01 / Groupe 7 - R
- oom: B-J2-02 / Groupe 8- Room: B-J2-01
-SEQUENCE:0
-SUMMARY:HIS103 | Laboratory | Le Monde: Une Histoire Moderne et Contemporai
- ne(Groupe 5\, Groupe 6\, Groupe 7\, Groupe 8 ) [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_73920
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68063
 DTSTART:20261127T164500Z
@@ -10772,31 +10732,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261126T182800Z
-UID:event-calendar-event-73919
-DTSTART:20261127T110000Z
-DTEND:20261127T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:POL212 | Lecture| Systèmes Politiques Comparés et Philosophie Pol
- itique [POL212]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10770&month=11&year=2026#calendar_event_73919
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T162800Z
-UID:event-calendar-event-68602
-DTSTART:20261127T133000Z
-DTEND:20261127T153000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-02
-SEQUENCE:0
-SUMMARY:POL203 | Laboratory | Politique et Economie [POL203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10757&month=11&year=2026#calendar_event_68602
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
 UID:event-calendar-event-68588
 DTSTART:20261130T100000Z
@@ -13594,34 +13529,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T163800Z
-UID:event-calendar-event-68062
-DTSTART:20261127T133000Z
-DTEND:20261127T150000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-G1-02 / Groupe 2 - Room: B-G1-01 / Groupe 3 - R
- oom: B-J2-02 / Groupe 4 - Room: B-J2-01
-SEQUENCE:0
-SUMMARY:HIS103 | Laboratory | Le Monde: Une Histoire Moderne et Contemporai
- ne(Groupe 1\, Groupe 2\, Groupe 3\, Groupe 4) [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_68062
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261126T163900Z
-UID:event-calendar-event-73920
-DTSTART:20261127T151500Z
-DTEND:20261127T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-G1-02 / Groupe 6 - Room: B-G1-01 / Groupe 7 - R
- oom: B-J2-02 / Groupe 8- Room: B-J2-01
-SEQUENCE:0
-SUMMARY:HIS103 | Laboratory | Le Monde: Une Histoire Moderne et Contemporai
- ne(Groupe 5\, Groupe 6\, Groupe 7\, Groupe 8 ) [HIS103]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10741&month=11&year=2026#calendar_event_73920
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
