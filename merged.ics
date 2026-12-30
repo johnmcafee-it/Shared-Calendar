@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T130700Z
 UID:event-calendar-event-68225
 DTSTART:20261130T164500Z
@@ -859,18 +835,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
-UID:event-calendar-event-74797
-DTSTART:20270104T133000Z
-DTEND:20270104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _12051&month=01&year=2027#calendar_event_74797
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74812
 DTSTART:20270105T090000Z
 DTEND:20270105T110000Z
@@ -880,6 +844,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74812
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76132
+DTSTART:20270105T133000Z
+DTEND:20270105T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76132
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261229T143200Z
@@ -904,6 +880,18 @@ SEQUENCE:0
 SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12052&month=01&year=2027#calendar_event_74827
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76133
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76133
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
@@ -941,6 +929,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74813
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76134
+DTSTART:20270112T133000Z
+DTEND:20270112T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76134
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
@@ -1004,6 +1004,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74814
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76135
+DTSTART:20270119T133000Z
+DTEND:20270119T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76135
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74829
 DTSTART:20270120T090000Z
@@ -1027,6 +1039,18 @@ SUMMARY:POL204 | Lecture | Comparative Politics: Regimes\, Upheaval\, and T
  ransformations [POL204]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=01&year=2027#calendar_event_75236
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T131700Z
+UID:event-calendar-event-74797
+DTSTART:20270122T180000Z
+DTEND:20270122T210000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74797
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -1126,6 +1150,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74816
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76136
+DTSTART:20270202T133000Z
+DTEND:20270202T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76136
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74831
 DTSTART:20270203T090000Z
@@ -1199,6 +1235,30 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74817
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76138
+DTSTART:20270209T120000Z
+DTEND:20270209T140000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76138
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76137
+DTSTART:20270209T143000Z
+DTEND:20270209T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76137
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74832
 DTSTART:20270210T090000Z
@@ -1209,6 +1269,18 @@ SEQUENCE:0
 SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12052&month=02&year=2027#calendar_event_74832
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76139
+DTSTART:20270210T110000Z
+DTEND:20270210T114500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-F0-01
+SEQUENCE:0
+SUMMARY:RES203A | Q&A | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76139
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261229T144100Z
@@ -1282,6 +1354,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74818
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76140
+DTSTART:20270216T133000Z
+DTEND:20270216T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76140
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -1358,6 +1442,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74820
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76141
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76141
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74835
 DTSTART:20270303T090000Z
@@ -1417,6 +1513,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74821
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76142
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76142
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -1492,6 +1600,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74823
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76143
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76143
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261229T150400Z
 UID:event-calendar-event-75258
 DTSTART:20270323T180000Z
@@ -1514,6 +1634,18 @@ SEQUENCE:0
 SUMMARY:INT307 | Lecture | Monitoring and Intelligence [INT307]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12052&month=03&year=2027#calendar_event_74837
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76144
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76144
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
@@ -1563,6 +1695,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74824
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76145
+DTSTART:20270330T133000Z
+DTEND:20270330T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76145
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -1660,6 +1804,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Q&A | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=04&year=2027#calendar_event_74825
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094500Z
+UID:event-calendar-event-76146
+DTSTART:20270406T154500Z
+DTEND:20270406T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Q&A | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=04&year=2027#calendar_event_76146
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
@@ -1771,30 +1927,6 @@ SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -3108,43 +3240,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68077
-DTSTART:20261130T133000Z
-DTEND:20261130T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:INT001E | Lecture | Area Studies\, Geopolitics\, and Global Affairs
-  [INT001ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10723&month=11&year=2026#calendar_event_68077
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4564,30 +4659,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261220T130300Z
@@ -6054,30 +6125,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67431
-DTSTART:20261130T090000Z
-DTEND:20261130T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:DAT203 | Lecture | Mathématiques et Optimisation [DAT203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10745&month=11&year=2026#calendar_event_67431
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67432
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:DAT203 | Q&A | Mathématiques et Optimisation [DAT203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10745&month=11&year=2026#calendar_event_67432
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261130T130700Z
 UID:event-calendar-event-69111
 DTSTART:20261130T164500Z
@@ -6461,6 +6508,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10745&month=12&year=2026#calendar_event_74114
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76101
+DTSTART:20270104T090000Z
+DTEND:20270104T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=01&year=2027#calendar_event_76101
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74431
 DTSTART:20270105T090000Z
@@ -6608,6 +6667,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=01&year=2027#calendar_event_74507
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76102
+DTSTART:20270118T090000Z
+DTEND:20270118T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=01&year=2027#calendar_event_76102
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74433
 DTSTART:20270119T090000Z
@@ -6680,6 +6751,30 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=01&year=2027#calendar_event_74508
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76103
+DTSTART:20270125T090000Z
+DTEND:20270125T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Laboratory | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=01&year=2027#calendar_event_76103
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76104
+DTSTART:20270125T110000Z
+DTEND:20270125T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Q&A | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=01&year=2027#calendar_event_76104
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74434
 DTSTART:20270126T090000Z
@@ -6750,6 +6845,18 @@ SEQUENCE:0
 SUMMARY:ECO219 | Laboratory | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=01&year=2027#calendar_event_74509
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76105
+DTSTART:20270201T090000Z
+DTEND:20270201T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=02&year=2027#calendar_event_76105
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
@@ -6872,6 +6979,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=02&year=2027#calendar_event_74511
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76106
+DTSTART:20270215T090000Z
+DTEND:20270215T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=02&year=2027#calendar_event_76106
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74437
 DTSTART:20270216T090000Z
@@ -6980,6 +7099,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=02&year=2027#calendar_event_74513
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76107
+DTSTART:20270301T090000Z
+DTEND:20270301T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Laboratory | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=03&year=2027#calendar_event_76107
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74439
 DTSTART:20270302T090000Z
@@ -7064,6 +7195,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12013&month=03&year=2027#calendar_event_74455
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76108
+DTSTART:20270315T090000Z
+DTEND:20270315T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=03&year=2027#calendar_event_76108
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74441
 DTSTART:20270316T090000Z
@@ -7124,6 +7267,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=03&year=2027#calendar_event_74515
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76109
+DTSTART:20270322T090000Z
+DTEND:20270322T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=03&year=2027#calendar_event_76109
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
 UID:event-calendar-event-74442
 DTSTART:20270323T090000Z
@@ -7146,6 +7301,18 @@ SEQUENCE:0
 SUMMARY:ECO208 | Lecture | Game Theory [ECO208]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12013&month=03&year=2027#calendar_event_74457
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76110
+DTSTART:20270323T180000Z
+DTEND:20270323T200000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=03&year=2027#calendar_event_76110
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T104300Z
@@ -7182,6 +7349,18 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=03&year=2027#calendar_event_74516
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76111
+DTSTART:20270329T090000Z
+DTEND:20270329T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Laboratory | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=03&year=2027#calendar_event_76111
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T104200Z
@@ -7266,6 +7445,54 @@ SEQUENCE:0
 SUMMARY:ECO219 | Laboratory | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74517
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76112
+DTSTART:20270402T154500Z
+DTEND:20270402T174500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=04&year=2027#calendar_event_76112
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76113
+DTSTART:20270402T180000Z
+DTEND:20270402T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=04&year=2027#calendar_event_76113
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76114
+DTSTART:20270405T090000Z
+DTEND:20270405T110000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Lecture | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=04&year=2027#calendar_event_76114
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76115
+DTSTART:20270405T110000Z
+DTEND:20270405T114500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-G0-01
+SEQUENCE:0
+SUMMARY:ECO206 | Q&A | Microéconomie 2 [ECO206]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12011&month=04&year=2027#calendar_event_76115
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T104300Z
@@ -7398,74 +7625,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125800Z
-UID:event-calendar-event-68340
-DTSTART:20261130T090000Z
-DTEND:20261130T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit (Groupe 1\, 
- Groupe 2\, Grroupe 3\, Groupe 4) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68340
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125900Z
-UID:event-calendar-event-73939
-DTSTART:20261130T104500Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
- oom: B-H0-01 / Groupe 8 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit  (Groupe 5\,
-  Groupe 6\, Grroupe 7\, Groupe 8) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_73939
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68341
-DTSTART:20261130T121500Z
-DTEND:20261130T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:LAW101 | Q&A | Introduction à l'Etude du Droit [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68341
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-68755
-DTSTART:20261130T133000Z
-DTEND:20261130T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68755
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-69370
-DTSTART:20261130T144000Z
-DTEND:20261130T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées(Groupe 
- 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69370
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T125600Z
@@ -7893,10 +8052,10 @@ X-ALT-DESC;FMTTYPE=text/html:<p><span>Dear Students\,</span></p>\n<p><span>
  an></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094900Z
 UID:event-calendar-event-75333
 DTSTART:20270104T090000Z
-DTEND:20270104T120000Z
+DTEND:20270104T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -7919,6 +8078,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=01&year=2027#calendar_event_74896
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76116
+DTSTART:20270104T164500Z
+DTEND:20270104T194500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76116
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T213400Z
 UID:event-calendar-event-75776
 DTSTART:20270105T090000Z
@@ -7933,6 +8105,19 @@ SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11995&month=01&year=2027#calendar_event_75776
 X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76117
+DTSTART:20270105T180000Z
+DTEND:20270105T193000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Flexible session | Culture Historique: Les Mondes Anciens 
+ et Médiévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76117
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -7958,6 +8143,32 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74750
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76118
+DTSTART:20270106T180000Z
+DTEND:20270106T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76118
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76119
+DTSTART:20270108T090000Z
+DTEND:20270108T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76119
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T213400Z
@@ -8082,10 +8293,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74752
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095200Z
 UID:event-calendar-event-75335
 DTSTART:20270122T090000Z
-DTEND:20270122T120000Z
+DTEND:20270122T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8095,10 +8306,23 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75335
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76120
+DTSTART:20270122T133000Z
+DTEND:20270122T164500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Laboratory | Culture Historique: Les Mondes Anciens et Mé
+ diévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76120
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T095300Z
 UID:event-calendar-event-75336
 DTSTART:20270125T090000Z
-DTEND:20270125T120000Z
+DTEND:20270125T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8175,10 +8399,23 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74754
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76121
+DTSTART:20270128T120000Z
+DTEND:20270128T124500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Q&A | Culture Historique: Les Mondes Anciens et Médiévau
+ x [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=01&year=2027#calendar_event_76121
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75337
 DTSTART:20270201T090000Z
-DTEND:20270201T120000Z
+DTEND:20270201T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8201,6 +8438,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12056&month=02&year=2027#calendar_event_74900
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76122
+DTSTART:20270201T164500Z
+DTEND:20270201T194500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76122
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261225T213400Z
 UID:event-calendar-event-75780
 DTSTART:20270202T090000Z
@@ -8215,6 +8465,19 @@ SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11995&month=02&year=2027#calendar_event_75780
 X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76123
+DTSTART:20270202T180000Z
+DTEND:20270202T193000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Flexible session | Culture Historique: Les Mondes Anciens 
+ et Médiévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76123
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -8242,10 +8505,49 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=02&year=2027#calendar_event_74755
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76124
+DTSTART:20270203T180000Z
+DTEND:20270203T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76124
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76125
+DTSTART:20270204T180000Z
+DTEND:20270204T210000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76125
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76126
+DTSTART:20270205T090000Z
+DTEND:20270205T120000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Lecture | Culture Historique: Les Mondes Anciens et Médi
+ évaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76126
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75338
 DTSTART:20270208T090000Z
-DTEND:20270208T103000Z
+DTEND:20270208T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8256,10 +8558,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=02&year=2027#calendar_event_75338
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75339
-DTSTART:20270208T120000Z
-DTEND:20270208T124500Z
+DTSTART:20270208T121500Z
+DTEND:20270208T130000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8431,10 +8733,23 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=02&year=2027#calendar_event_74757
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76127
+DTSTART:20270219T133000Z
+DTEND:20270219T164500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Laboratory | Culture Historique: Les Mondes Anciens et Mé
+ diévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=02&year=2027#calendar_event_76127
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75341
 DTSTART:20270301T090000Z
-DTEND:20270301T120000Z
+DTEND:20270301T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8499,6 +8814,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74758
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094300Z
+UID:event-calendar-event-76128
+DTSTART:20270305T133000Z
+DTEND:20270305T163000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Experiential | Culture Historique: Les Mondes Anciens et M
+ édiévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=03&year=2027#calendar_event_76128
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125100Z
 UID:event-calendar-event-74905
 DTSTART:20270308T133000Z
@@ -8528,10 +8856,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75342
 DTSTART:20270315T090000Z
-DTEND:20270315T120000Z
+DTEND:20270315T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8676,6 +9004,19 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74761
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76129
+DTSTART:20270326T133000Z
+DTEND:20270326T164500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Laboratory | Culture Historique: Les Mondes Anciens et Mé
+ diévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=03&year=2027#calendar_event_76129
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74923
 DTSTART:20270326T164500Z
@@ -8688,10 +9029,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12057&month=03&year=2027#calendar_event_74923
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75344
 DTSTART:20270329T090000Z
-DTEND:20270329T103000Z
+DTEND:20270329T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8782,10 +9123,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74763
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75345
 DTSTART:20270405T090000Z
-DTEND:20270405T120000Z
+DTEND:20270405T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8864,6 +9205,19 @@ SEQUENCE:0
 SUMMARY:RES102 | Q&A | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75346
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76130
+DTSTART:20270409T164500Z
+DTEND:20270409T173000Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Q&A | Culture Historique: Les Mondes Anciens et Médiévau
+ x [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=04&year=2027#calendar_event_76130
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T141100Z
@@ -8959,10 +9313,23 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=04&year=2027#calendar_event_74765
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76131
+DTSTART:20270416T133000Z
+DTEND:20270416T164500Z
+CLASS:PUBLIC
+LOCATION:Building B - Room: B-J0-01
+SEQUENCE:0
+SUMMARY:HIS104 | Laboratory | Culture Historique: Les Mondes Anciens et Mé
+ diévaux [HIS104]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12039&month=04&year=2027#calendar_event_76131
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T095800Z
 UID:event-calendar-event-75348
 DTSTART:20270416T164500Z
-DTEND:20270416T194500Z
+DTEND:20270416T200000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -8970,19 +9337,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130600Z
-UID:event-calendar-event-67700
-DTSTART:20261130T133000Z
-DTEND:20261130T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room:	A-A0-02
-SEQUENCE:0
-SUMMARY:ECO222 | Lecture | Introduction à l'Économie du Développement [E
- CO222]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10707&month=11&year=2026#calendar_event_67700
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261127T130700Z
@@ -9676,18 +10030,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10704&month=12&year=2026#calendar_event_74133
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T113000Z
-UID:event-calendar-event-74797
-DTSTART:20270104T133000Z
-DTEND:20270104T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _12051&month=01&year=2027#calendar_event_74797
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261221T102200Z
 UID:event-calendar-event-75453
 DTSTART:20270104T164500Z
@@ -9712,6 +10054,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74812
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76132
+DTSTART:20270105T133000Z
+DTEND:20270105T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76132
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261204T115900Z
 UID:event-calendar-event-74166
 DTSTART:20270106T140000Z
@@ -9723,6 +10077,18 @@ SUMMARY:Bootcamp | Géopolitique de l'énergie | M. Jérôme Ferrier | Tota
  lEnergies X FGSES [BOOT006]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11632&month=01&year=2027#calendar_event_74166
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76133
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76133
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261204T115900Z
@@ -9786,6 +10152,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74813
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76134
+DTSTART:20270112T133000Z
+DTEND:20270112T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76134
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T102200Z
@@ -9874,6 +10252,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=01&year=2027#calendar_event_74814
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76135
+DTSTART:20270119T133000Z
+DTEND:20270119T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=01&year=2027#calendar_event_76135
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261221T102200Z
 UID:event-calendar-event-75456
 DTSTART:20270119T180000Z
@@ -9946,6 +10336,18 @@ SUMMARY:ECO212P | Lecture | Climbing a High Ladder - Development in the Glo
  bal Economy (with Applications for Africa and Morocco) [ECO212P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12015&month=01&year=2027#calendar_event_75472
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T131700Z
+UID:event-calendar-event-74797
+DTSTART:20270122T180000Z
+DTEND:20270122T210000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:INT204 | Lecture | Organisations Internationales [INT204]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12051&month=01&year=2027#calendar_event_74797
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -10058,6 +10460,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74816
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76136
+DTSTART:20270202T133000Z
+DTEND:20270202T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76136
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74787
 DTSTART:20270204T150000Z
@@ -10105,6 +10519,42 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74817
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76138
+DTSTART:20270209T120000Z
+DTEND:20270209T140000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76138
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76137
+DTSTART:20270209T143000Z
+DTEND:20270209T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76137
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76139
+DTSTART:20270210T110000Z
+DTEND:20270210T114500Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-F0-01
+SEQUENCE:0
+SUMMARY:RES203A | Q&A | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76139
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T102200Z
@@ -10192,6 +10642,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=02&year=2027#calendar_event_74818
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76140
+DTSTART:20270216T133000Z
+DTEND:20270216T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=02&year=2027#calendar_event_76140
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261221T102300Z
 UID:event-calendar-event-75461
 DTSTART:20270217T133000Z
@@ -10238,6 +10700,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74820
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76141
+DTSTART:20270302T133000Z
+DTEND:20270302T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76141
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T102300Z
@@ -10299,6 +10773,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Lecture | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74821
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76142
+DTSTART:20270309T133000Z
+DTEND:20270309T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Laboratory | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76142
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -10386,6 +10872,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74823
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76143
+DTSTART:20270323T133000Z
+DTEND:20270323T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76143
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261221T102300Z
 UID:event-calendar-event-75464
 DTSTART:20270324T143000Z
@@ -10396,6 +10894,18 @@ SEQUENCE:0
 SUMMARY:ECO205P | Lecture | Macroéconomie du Développement [ECO205P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12010&month=03&year=2027#calendar_event_75464
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76144
+DTSTART:20270324T170000Z
+DTEND:20270324T190000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-02
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76144
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
@@ -10445,6 +10955,18 @@ SEQUENCE:0
 SUMMARY:INT206 | Laboratory | La Diplomatie des Questions Globales [INT206]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=03&year=2027#calendar_event_74824
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T094400Z
+UID:event-calendar-event-76145
+DTSTART:20270330T133000Z
+DTEND:20270330T153000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Lecture | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=03&year=2027#calendar_event_76145
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261221T102300Z
@@ -10544,6 +11066,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12113&month=04&year=2027#calendar_event_74825
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T094500Z
+UID:event-calendar-event-76146
+DTSTART:20270406T154500Z
+DTEND:20270406T163000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-H0-01
+SEQUENCE:0
+SUMMARY:RES203A | Q&A | The Research Process [RES203A]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12115&month=04&year=2027#calendar_event_76146
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T113000Z
 UID:event-calendar-event-74794
 DTSTART:20270408T150000Z
@@ -10628,30 +11162,6 @@ SEQUENCE:0
 SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -11660,19 +12170,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12108&month=03&year=2027#calendar_event_75243
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T125200Z
-UID:event-calendar-event-74952
-DTSTART:20270319T133000Z
-DTEND:20270319T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-01
-SEQUENCE:0
-SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
- 204P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _12059&month=03&year=2027#calendar_event_74952
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
 UID:event-calendar-event-75274
 DTSTART:20270322T090000Z
@@ -11721,6 +12218,19 @@ SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
  que et Financière [LAW301P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=03&year=2027#calendar_event_75026
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T153900Z
+UID:event-calendar-event-74952
+DTSTART:20270325T090000Z
+DTEND:20270325T120000Z
+CLASS:PUBLIC
+LOCATION:Building A - Room: A-A0-01
+SEQUENCE:0
+SUMMARY:LAW204P | Lecture | Libertés Publiques et Droits Fondamentaux [LAW
+ 204P]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12059&month=03&year=2027#calendar_event_74952
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T140400Z
@@ -12038,30 +12548,6 @@ SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130200Z
-UID:event-calendar-event-68588
-DTSTART:20261130T100000Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Lecture | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68588
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130300Z
-UID:event-calendar-event-68589
-DTSTART:20261130T120000Z
-DTEND:20261130T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:POL201 | Q&A | Institutions Politiques Marocaines [POL201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10769&month=11&year=2026#calendar_event_68589
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -13405,74 +13891,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261127T125800Z
-UID:event-calendar-event-68340
-DTSTART:20261130T090000Z
-DTEND:20261130T103000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-H0-01 / Groupe 4 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit (Groupe 1\, 
- Groupe 2\, Grroupe 3\, Groupe 4) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68340
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125900Z
-UID:event-calendar-event-73939
-DTSTART:20261130T104500Z
-DTEND:20261130T120000Z
-CLASS:PUBLIC
-LOCATION:Groupe 5 - Room: B-I0-01 / Groupe 6 - Room: B-I0-02 / Groupe 7 - R
- oom: B-H0-01 / Groupe 8 - Room: B-H0-02
-SEQUENCE:0
-SUMMARY:LAW101 | Laboratory | Introduction à l'Etude du Droit  (Groupe 5\,
-  Groupe 6\, Grroupe 7\, Groupe 8) [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_73939
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68341
-DTSTART:20261130T121500Z
-DTEND:20261130T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01
-SEQUENCE:0
-SUMMARY:LAW101 | Q&A | Introduction à l'Etude du Droit [LAW101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10742&month=11&year=2026#calendar_event_68341
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-68755
-DTSTART:20261130T133000Z
-DTEND:20261130T143000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:RES101 | Lecture | Méthodes d'Apprentissage Appliquées [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_68755
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-69370
-DTSTART:20261130T144000Z
-DTEND:20261130T154000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-K1-01 / Groupe 2 - Room: B-K1-02 / Groupe 3 - R
- oom: B-G1-01 / Groupe 4 - Room: B-G1-02 / Groupe 5 - Room: B-K0-01 / Group
- e 6 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées(Groupe 
- 1\, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_69370
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T125600Z
 UID:event-calendar-event-73938
 DTSTART:20261130T154500Z
@@ -13802,10 +14220,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T094900Z
 UID:event-calendar-event-75333
 DTSTART:20270104T090000Z
-DTEND:20270104T120000Z
+DTEND:20270104T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -13867,6 +14285,18 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74750
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T133600Z
+UID:event-calendar-event-76222
+DTSTART:20270106T174500Z
+DTEND:20270106T191500Z
+CLASS:PUBLIC
+LOCATION:A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76222
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
@@ -13960,6 +14390,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74751
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T133700Z
+UID:event-calendar-event-76223
+DTSTART:20270113T174500Z
+DTEND:20270113T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76223
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74264
 DTSTART:20270115T090000Z
@@ -14027,6 +14469,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74752
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T134900Z
+UID:event-calendar-event-76224
+DTSTART:20270120T174500Z
+DTEND:20270120T191500Z
+CLASS:PUBLIC
+LOCATION:A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session A-E1-02 [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76224
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74265
 DTSTART:20270121T090000Z
@@ -14051,10 +14505,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11997&month=01&year=2027#calendar_event_74248
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095200Z
 UID:event-calendar-event-75335
 DTSTART:20270122T090000Z
-DTEND:20270122T120000Z
+DTEND:20270122T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14064,10 +14518,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75335
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095300Z
 UID:event-calendar-event-75336
 DTSTART:20270125T090000Z
-DTEND:20270125T120000Z
+DTEND:20270125T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14116,6 +14570,18 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74753
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T135000Z
+UID:event-calendar-event-76225
+DTSTART:20270127T174500Z
+DTEND:20270127T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76225
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T105700Z
@@ -14179,10 +14645,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11997&month=01&year=2027#calendar_event_74250
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75337
 DTSTART:20270201T090000Z
-DTEND:20270201T120000Z
+DTEND:20270201T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14233,6 +14699,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=02&year=2027#calendar_event_74755
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T135100Z
+UID:event-calendar-event-76226
+DTSTART:20270203T174500Z
+DTEND:20270203T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=02&year=2027#calendar_event_76226
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74267
 DTSTART:20270204T090000Z
@@ -14257,10 +14735,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11997&month=02&year=2027#calendar_event_74252
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75338
 DTSTART:20270208T090000Z
-DTEND:20270208T103000Z
+DTEND:20270208T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14271,10 +14749,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=02&year=2027#calendar_event_75338
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095600Z
 UID:event-calendar-event-75339
-DTSTART:20270208T120000Z
-DTEND:20270208T124500Z
+DTSTART:20270208T121500Z
+DTEND:20270208T130000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14469,10 +14947,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11997&month=02&year=2027#calendar_event_74254
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75341
 DTSTART:20270301T090000Z
-DTEND:20270301T120000Z
+DTEND:20270301T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14564,10 +15042,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75342
 DTSTART:20270315T090000Z
-DTEND:20270315T120000Z
+DTEND:20270315T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14616,6 +15094,18 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74759
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T135200Z
+UID:event-calendar-event-76227
+DTSTART:20270317T174500Z
+DTEND:20270317T191500Z
+CLASS:PUBLIC
+LOCATION:A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session   [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=03&year=2027#calendar_event_76227
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
@@ -14722,6 +15212,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74761
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T135400Z
+UID:event-calendar-event-76228
+DTSTART:20270324T174500Z
+DTEND:20270324T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session   [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=03&year=2027#calendar_event_76228
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74273
 DTSTART:20270325T090000Z
@@ -14758,10 +15260,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12009&month=03&year=2027#calendar_event_74426
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75344
 DTSTART:20270329T090000Z
-DTEND:20270329T103000Z
+DTEND:20270329T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14840,6 +15342,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=03&year=2027#calendar_event_74763
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T135300Z
+UID:event-calendar-event-76229
+DTSTART:20270331T174500Z
+DTEND:20270331T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session   [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=03&year=2027#calendar_event_76229
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74274
 DTSTART:20270401T090000Z
@@ -14877,10 +15391,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11998&month=04&year=2027#calendar_event_74275
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095700Z
 UID:event-calendar-event-75345
 DTSTART:20270405T090000Z
-DTEND:20270405T120000Z
+DTEND:20270405T121500Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -15050,6 +15564,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=04&year=2027#calendar_event_74764
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T135300Z
+UID:event-calendar-event-76230
+DTSTART:20270414T174500Z
+DTEND:20270414T191500Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=04&year=2027#calendar_event_76230
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
 UID:event-calendar-event-74278
 DTSTART:20270415T090000Z
@@ -15087,10 +15613,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=04&year=2027#calendar_event_74765
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261210T141100Z
+DTSTAMP:20261230T095800Z
 UID:event-calendar-event-75348
 DTSTART:20270416T164500Z
-DTEND:20270416T194500Z
+DTEND:20270416T200000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
