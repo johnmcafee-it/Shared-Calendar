@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261127T130700Z
-UID:event-calendar-event-68225
-DTSTART:20261130T164500Z
-DTEND:20261130T184500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-H0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68225
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69545
-DTSTART:20261130T170000Z
-DTEND:20261130T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Face to Face Session [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69545
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68355
 DTSTART:20261201T133000Z
@@ -1930,18 +1906,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69545
-DTSTART:20261130T170000Z
-DTEND:20261130T183000Z
-CLASS:PUBLIC
-LOCATION:A-F1-01
-SEQUENCE:0
-SUMMARY:Face to Face Session [LAN003C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11220&month=11&year=2026#calendar_event_69545
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68441
 DTSTART:20261201T100000Z
 DTEND:20261201T120000Z
@@ -3242,19 +3206,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68078
-DTSTART:20261130T164500Z
-DTEND:20261130T173000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-03
-SEQUENCE:0
-SUMMARY:INT001E | Q&A | Area Studies\, Geopolitics\, and Global Affairs [IN
- T001ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10723&month=11&year=2026#calendar_event_68078
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261207T162000Z
 UID:event-assignment-36494
 DTSTART;VALUE=DATE;VALUE=DATE:20261130
@@ -3549,6 +3500,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74973
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T164700Z
+UID:event-calendar-event-76309
+DTSTART:20270104T184500Z
+DTEND:20270104T201500Z
+CLASS:PUBLIC
+LOCATION:A-A0-02
+SEQUENCE:0
+SUMMARY:Face to face session  [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=01&year=2027#calendar_event_76309
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74928
 DTSTART:20270105T090000Z
@@ -3716,6 +3679,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74974
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T165500Z
+UID:event-calendar-event-76311
+DTSTART:20270118T184500Z
+DTEND:20270118T201500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01 
+SEQUENCE:0
+SUMMARY: Individual meeting  [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=01&year=2027#calendar_event_76311
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74930
 DTSTART:20270119T090000Z
@@ -3793,6 +3768,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=01&year=2027#calendar_event_74975
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T165600Z
+UID:event-calendar-event-76312
+DTSTART:20270125T184500Z
+DTEND:20270125T201500Z
+CLASS:PUBLIC
+LOCATION: A-A0-02 
+SEQUENCE:0
+SUMMARY:Face to face session [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=01&year=2027#calendar_event_76312
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74931
 DTSTART:20270126T090000Z
@@ -3868,6 +3855,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=02&year=2027#calendar_event_74976
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T165700Z
+UID:event-calendar-event-76313
+DTSTART:20270201T184500Z
+DTEND:20270201T201500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01 
+SEQUENCE:0
+SUMMARY: Individual meeting  [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=02&year=2027#calendar_event_76313
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4266,6 +4265,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74982
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T165800Z
+UID:event-calendar-event-76314
+DTSTART:20270315T184500Z
+DTEND:20270315T201500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01 
+SEQUENCE:0
+SUMMARY: Individual meeting [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=03&year=2027#calendar_event_76314
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74938
 DTSTART:20270316T090000Z
@@ -4343,6 +4354,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74983
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261230T165900Z
+UID:event-calendar-event-76315
+DTSTART:20270322T184500Z
+DTEND:20270322T201500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01 
+SEQUENCE:0
+SUMMARY: Individual meeting  [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=03&year=2027#calendar_event_76315
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
 UID:event-calendar-event-74939
 DTSTART:20270323T090000Z
@@ -4418,6 +4441,18 @@ SUMMARY:LAW209 | Laboratory | Legal Practice Laboratory II (Private law) [L
  AW209]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=03&year=2027#calendar_event_74984
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T165900Z
+UID:event-calendar-event-76316
+DTSTART:20270329T184500Z
+DTEND:20270329T201500Z
+CLASS:PUBLIC
+LOCATION:A-A0-02 
+SEQUENCE:0
+SUMMARY:Face to face session [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=03&year=2027#calendar_event_76316
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4507,6 +4542,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=04&year=2027#calendar_event_74985
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T170200Z
+UID:event-calendar-event-76317
+DTSTART:20270405T184500Z
+DTEND:20270405T201500Z
+CLASS:PUBLIC
+LOCATION:A-C0-01 
+SEQUENCE:0
+SUMMARY:Face to face session   [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=04&year=2027#calendar_event_76317
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -4608,6 +4655,18 @@ SUMMARY:LAW209 | Lecture | Legal Practice Laboratory II (Private law) [LAW2
  09]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12061&month=04&year=2027#calendar_event_74987
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261230T170300Z
+UID:event-calendar-event-76318
+DTSTART:20270412T184500Z
+DTEND:20270412T201500Z
+CLASS:PUBLIC
+LOCATION:A-A0-02 
+SEQUENCE:0
+SUMMARY:Face to face session  [LAN008C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12212&month=04&year=2027#calendar_event_76318
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125200Z
@@ -6125,18 +6184,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T130700Z
-UID:event-calendar-event-69111
-DTSTART:20261130T164500Z
-DTEND:20261130T194500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: 	B-G0-01
-SEQUENCE:0
-SUMMARY:ECO201 | Laboratory | Microéconomie 1 [ECO201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10746&month=11&year=2026#calendar_event_69111
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-67670
 DTSTART:20261201T090000Z
@@ -7625,21 +7672,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-73938
-DTSTART:20261130T154500Z
-DTEND:20261130T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73938
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T203200Z
@@ -9337,18 +9369,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T130700Z
-UID:event-calendar-event-68225
-DTSTART:20261130T164500Z
-DTEND:20261130T184500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-H0-01
-SEQUENCE:0
-SUMMARY:INT202 | Lecture | Theories of International Relations [INT202]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10711&month=11&year=2026#calendar_event_68225
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -13889,21 +13909,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261127T125600Z
-UID:event-calendar-event-73938
-DTSTART:20261130T154500Z
-DTEND:20261130T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 7 - Room: B-K1-01 / Groupe 8 - Room: B-K1-02 / Groupe 9 - R
- oom: B-G1-01 / Groupe 10 - Room: B-G1-02 / Groupe 11 - Room: B-K0-01 / Gro
- upe 12 - Room: B-K0-02
-SEQUENCE:0
-SUMMARY:RES101 | Laboratory | Méthodes d'Apprentissage Appliquées (Groupe
-  7\, Groupe 8\, Groupe 9\, Groupe 10\, Groupe 11\, Groupe 12) [RES101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10744&month=11&year=2026#calendar_event_73938
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T203200Z
