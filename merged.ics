@@ -2,24 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261204T103300Z
-UID:event-assignment-34846
-DTSTART:20261130T083000Z
-DTEND:20261130T083000Z
-CLASS:PUBLIC
-DESCRIPTION:Bonjour à tous\,\n\nPetit rappel : une évaluation portera sur
-  le compte rendu d'une conférence ou d'un podcast.\n\nMerci de ne pas l'o
- ublier et de vous y préparer.\n\nCordialement\,
-SEQUENCE:0
-SUMMARY:Sel-Study Activity N 3: Book Presentation or Podcast [LAN014C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11223&month=11&year=2026#assignment_34846
-X-ALT-DESC;FMTTYPE=text/html:<p>Bonjour à tous\,</p>\n<p>Petit rappel : un
- e évaluation portera sur le compte rendu d'une conférence ou d'un podcas
- t.</p>\n<p>Merci de ne pas l'oublier et de vous y préparer.</p>\n<p>Cordi
- alement\,</p>
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T130200Z
 UID:event-calendar-event-68588
 DTSTART:20261130T100000Z
