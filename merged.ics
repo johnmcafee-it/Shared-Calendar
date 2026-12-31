@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261223T201500Z
 UID:event-assignment-34031
 DTSTART:20261203T073000Z
@@ -834,12 +810,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12115&month=01&year=2027#calendar_event_76132
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261229T143200Z
+DTSTAMP:20261231T140500Z
 UID:event-calendar-event-76090
 DTSTART:20270105T180000Z
 DTEND:20270105T210000Z
 CLASS:PUBLIC
-LOCATION:
+LOCATION:Building B - Room: B-G1-01
 SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -1905,54 +1881,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68441
-DTSTART:20261201T100000Z
-DTEND:20261201T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68441
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68442
-DTSTART:20261201T120000Z
-DTEND:20261201T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Q&A | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68442
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261116T185700Z
 UID:event-calendar-event-68383
 DTSTART:20261201T180000Z
@@ -2196,6 +2124,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=01&year=2027#calendar_event_75018
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261231T120200Z
+UID:event-calendar-event-76408
+DTSTART:20270106T174500Z
+DTEND:20270106T191500Z
+CLASS:PUBLIC
+LOCATION: A-F1-01 
+SEQUENCE:0
+SUMMARY:Face to face session  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=01&year=2027#calendar_event_76408
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74988
 DTSTART:20270108T090000Z
@@ -2232,6 +2172,18 @@ SUMMARY:LAW207 | Lecture | Fonctionnement des Institutions Publiques [LAW20
  7]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12060&month=01&year=2027#calendar_event_74959
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T120300Z
+UID:event-calendar-event-76409
+DTSTART:20270113T174500Z
+DTEND:20270113T191500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01
+SEQUENCE:0
+SUMMARY:Rencontre individuelle  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=01&year=2027#calendar_event_76409
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -2320,6 +2272,18 @@ SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
  que et Financière [LAW301P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=01&year=2027#calendar_event_75019
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T120500Z
+UID:event-calendar-event-76410
+DTSTART:20270120T174500Z
+DTEND:20270120T191500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01
+SEQUENCE:0
+SUMMARY:Rencontre individuelle [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=01&year=2027#calendar_event_76410
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -2411,6 +2375,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=01&year=2027#calendar_event_75020
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261231T120700Z
+UID:event-calendar-event-76411
+DTSTART:20270127T174500Z
+DTEND:20270127T193000Z
+CLASS:PUBLIC
+LOCATION:A-F1-01 
+SEQUENCE:0
+SUMMARY:Face to face session  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=01&year=2027#calendar_event_76411
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74991
 DTSTART:20270129T090000Z
@@ -2485,6 +2461,18 @@ SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
  que et Financière [LAW301P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=02&year=2027#calendar_event_75021
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T120700Z
+UID:event-calendar-event-76412
+DTSTART:20270203T174500Z
+DTEND:20270203T191500Z
+CLASS:PUBLIC
+LOCATION:A-C0-01
+SEQUENCE:0
+SUMMARY: Rencontre individuelle [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=02&year=2027#calendar_event_76412
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T134400Z
@@ -2866,6 +2854,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=03&year=2027#calendar_event_75025
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261231T120800Z
+UID:event-calendar-event-76413
+DTSTART:20270317T174500Z
+DTEND:20270317T191500Z
+CLASS:PUBLIC
+LOCATION:A-C0-01
+SEQUENCE:0
+SUMMARY:Rencontre individuelle  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=03&year=2027#calendar_event_76413
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
 UID:event-calendar-event-74997
 DTSTART:20270319T090000Z
@@ -2940,6 +2940,18 @@ SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
  que et Financière [LAW301P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=03&year=2027#calendar_event_75026
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T121300Z
+UID:event-calendar-event-76414
+DTSTART:20270324T174500Z
+DTEND:20270324T191500Z
+CLASS:PUBLIC
+LOCATION: A-C0-01
+SEQUENCE:0
+SUMMARY:Rencontre individuelle  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=03&year=2027#calendar_event_76414
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -3029,6 +3041,18 @@ SUMMARY:LAW301P | Lecture | Introduction au Droit de la Régulation Economi
  que et Financière [LAW301P]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=03&year=2027#calendar_event_75027
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T121500Z
+UID:event-calendar-event-76415
+DTSTART:20270331T174500Z
+DTEND:20270331T191500Z
+CLASS:PUBLIC
+LOCATION: A-F1-01
+SEQUENCE:0
+SUMMARY:Face to face session  [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=03&year=2027#calendar_event_76415
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125300Z
@@ -3181,6 +3205,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12064&month=04&year=2027#calendar_event_75028
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261231T121500Z
+UID:event-calendar-event-76416
+DTSTART:20270414T174500Z
+DTEND:20270414T191500Z
+CLASS:PUBLIC
+LOCATION: A-F1-01 
+SEQUENCE:0
+SUMMARY:Face to face session [LAN003C]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12203&month=04&year=2027#calendar_event_76416
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T134400Z
 UID:event-calendar-event-75029
 DTSTART:20270414T180000Z
@@ -3204,54 +3240,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68441
-DTSTART:20261201T100000Z
-DTEND:20261201T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68441
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68442
-DTSTART:20261201T120000Z
-DTEND:20261201T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Q&A | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68442
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T185700Z
@@ -4678,54 +4666,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68441
-DTSTART:20261201T100000Z
-DTEND:20261201T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68441
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68442
-DTSTART:20261201T120000Z
-DTEND:20261201T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Q&A | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68442
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261116T185700Z
 UID:event-calendar-event-68383
 DTSTART:20261201T180000Z
@@ -6100,19 +6040,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67671
-DTSTART:20261201T120000Z
-DTEND:20261201T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-F0-01
-SEQUENCE:0
-SUMMARY:ECO218 | Q&A | Comptabilité Nationale et Agrégats Macroéconomiqu
- es [ECO218]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10749&month=12&year=2026#calendar_event_67671
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261130T140000Z
@@ -7579,47 +7506,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T190500Z
-UID:event-calendar-event-73978
-DTSTART:20261201T121500Z
-DTEND:20261201T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:ECO101 | Q&A | Introduction à l'Analyse Economique [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_73978
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T154800Z
-UID:event-calendar-event-67563
-DTSTART:20261201T133000Z
-DTEND:20261201T150000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-C0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Laboratory | Introduction à l'Analyse Economique(Groupe 1
- \, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_67563
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T154800Z
-UID:event-calendar-event-73976
-DTSTART:20261201T151500Z
-DTEND:20261201T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
- oom: B-C0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Laboratory | Introduction à l'Analyse Economique(Groupe 6
- \, Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_73976
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261201T152400Z
 UID:event-calendar-event-68573
 DTSTART:20261202T090000Z
@@ -7976,10 +7862,10 @@ X-ALT-DESC;FMTTYPE=text/html:<p><span>Dear Students\,</span></p>\n<p><span>
  an></p>
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T094900Z
+DTSTAMP:20261231T130200Z
 UID:event-calendar-event-75333
 DTSTART:20270104T090000Z
-DTEND:20270104T121500Z
+DTEND:20270104T110000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -7987,6 +7873,21 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75333
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T142200Z
+UID:event-calendar-event-76444
+DTSTART:20270104T111000Z
+DTEND:20270104T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 - Room: B-K0-01 / Groupe 2 - Room: B-K0-02 / Groupe 3 - R
+ oom: B-K1-01 / Groupe 4 - Room: B-K1-02 / Groupe 5 - Room: B-K2-01 / Group
+ e 6 - Room: B-K2-02
+SEQUENCE:0
+SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale(Groupe 1\, Group
+ e 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12086&month=01&year=2027#calendar_event_76444
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T125100Z
@@ -9261,30 +9162,6 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -11076,30 +10953,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261116T185700Z
 UID:event-calendar-event-68383
 DTSTART:20261201T180000Z
@@ -11386,12 +11239,12 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12087&month=01&year=2027#calendar_event_75349
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261229T143200Z
+DTSTAMP:20261231T140500Z
 UID:event-calendar-event-76090
 DTSTART:20270105T180000Z
 DTEND:20270105T210000Z
 CLASS:PUBLIC
-LOCATION:
+LOCATION:Building B - Room: B-G1-01
 SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
@@ -12460,54 +12313,6 @@ SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68441
-DTSTART:20261201T100000Z
-DTEND:20261201T120000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Lecture | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68441
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68442
-DTSTART:20261201T120000Z
-DTEND:20261201T124500Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-G1-03
-SEQUENCE:0
-SUMMARY:LAW305 | Q&A | Droit Administratif [LAW305]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10765&month=12&year=2026#calendar_event_68442
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68355
-DTSTART:20261201T133000Z
-DTEND:20261201T153000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Lecture | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68355
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68356
-DTSTART:20261201T154500Z
-DTEND:20261201T163000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A0-02
-SEQUENCE:0
-SUMMARY:LAW201 | Q&A | Public International Law [LAW201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10713&month=12&year=2026#calendar_event_68356
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T185700Z
@@ -13803,47 +13608,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261130T190500Z
-UID:event-calendar-event-73978
-DTSTART:20261201T121500Z
-DTEND:20261201T130000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
- 01) in case of a lack of available seats.
-SEQUENCE:0
-SUMMARY:ECO101 | Q&A | Introduction à l'Analyse Economique [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_73978
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T154800Z
-UID:event-calendar-event-67563
-DTSTART:20261201T133000Z
-DTEND:20261201T150000Z
-CLASS:PUBLIC
-LOCATION:Groupe 1 - Room: B-I0-01 / Groupe 2 - Room: B-I0-02 / Groupe 3 - R
- oom: B-C0-01 / Groupe 4 - Room: B-H0-02 / Groupe 5 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Laboratory | Introduction à l'Analyse Economique(Groupe 1
- \, Groupe 2\, Groupe 3\, Groupe 4\, Groupe 5) [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_67563
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T154800Z
-UID:event-calendar-event-73976
-DTSTART:20261201T151500Z
-DTEND:20261201T164500Z
-CLASS:PUBLIC
-LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
- oom: B-C0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:ECO101 | Laboratory | Introduction à l'Analyse Economique(Groupe 6
- \, Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [ECO101]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10740&month=12&year=2026#calendar_event_73976
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261201T152400Z
 UID:event-calendar-event-68573
 DTSTART:20261202T090000Z
@@ -14104,10 +13868,10 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _10741&month=12&year=2026#calendar_event_74126
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T094900Z
+DTSTAMP:20261231T130200Z
 UID:event-calendar-event-75333
 DTSTART:20270104T090000Z
-DTEND:20270104T121500Z
+DTEND:20270104T110000Z
 CLASS:PUBLIC
 LOCATION:Building B - Room: B-J0-01 ==> Please use the overflow room (B-I0-
  01) in case of a lack of available seats.
@@ -14115,6 +13879,21 @@ SEQUENCE:0
 SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale [RES102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=01&year=2027#calendar_event_75333
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T142200Z
+UID:event-calendar-event-76444
+DTSTART:20270104T111000Z
+DTEND:20270104T120000Z
+CLASS:PUBLIC
+LOCATION:Groupe 1 - Room: B-K0-01 / Groupe 2 - Room: B-K0-02 / Groupe 3 - R
+ oom: B-K1-01 / Groupe 4 - Room: B-K1-02 / Groupe 5 - Room: B-K2-01 / Group
+ e 6 - Room: B-K2-02
+SEQUENCE:0
+SUMMARY:RES102 | Lecture | L’Ecriture a L’Ere Digitale(Groupe 1\, Group
+ e 2\, Groupe 3\, Groupe 4\, Groupe 5\, Groupe 6) [RES102]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12086&month=01&year=2027#calendar_event_76444
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261225T213400Z
@@ -14169,18 +13948,6 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=01&year=2027#calendar_event_74750
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261230T133600Z
-UID:event-calendar-event-76222
-DTSTART:20270106T174500Z
-DTEND:20270106T191500Z
-CLASS:PUBLIC
-LOCATION:A-E1-02
-SEQUENCE:0
-SUMMARY:Face to Face session  [LAN021]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _12227&month=01&year=2027#calendar_event_76222
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
@@ -14247,6 +14014,18 @@ SUMMARY:BEH102 | Lecture | Introduction to Behavioral and Social Sciences [
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _11995&month=01&year=2027#calendar_event_75777
 X-ALT-DESC;FMTTYPE=text/html:
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T155700Z
+UID:event-calendar-event-76222
+DTSTART:20270112T180000Z
+DTEND:20270112T193000Z
+CLASS:PUBLIC
+LOCATION:A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76222
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
@@ -14431,6 +14210,18 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 X-ALT-DESC;FMTTYPE=text/html:
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261231T162000Z
+UID:event-calendar-event-76226
+DTSTART:20270126T180000Z
+DTEND:20270126T193000Z
+CLASS:PUBLIC
+LOCATION: A-E1-02
+SEQUENCE:0
+SUMMARY:Face to Face session  [LAN021]
+URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
+ _12227&month=01&year=2027#calendar_event_76226
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20261210T103500Z
 UID:event-calendar-event-74418
 DTSTART:20270127T090000Z
@@ -14581,18 +14372,6 @@ SEQUENCE:0
 SUMMARY:INT102 | Lecture | Introduction to International Relations [INT102]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12048&month=02&year=2027#calendar_event_74755
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261230T135100Z
-UID:event-calendar-event-76226
-DTSTART:20270203T174500Z
-DTEND:20270203T191500Z
-CLASS:PUBLIC
-LOCATION: A-E1-02
-SEQUENCE:0
-SUMMARY:Face to Face session  [LAN021]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _12227&month=02&year=2027#calendar_event_76226
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261210T102700Z
