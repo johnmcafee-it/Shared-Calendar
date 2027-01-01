@@ -1881,19 +1881,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261201T151300Z
-UID:event-calendar-event-67548
-DTSTART:20261202T180000Z
-DTEND:20261202T210000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: 	B-F0-02
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=12&year=2026#calendar_event_67548
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68398
 DTSTART:20261203T100000Z
@@ -4604,18 +4591,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261117T093900Z
-UID:event-calendar-event-69898
-DTSTART:20261202T180000Z
-DTEND:20261202T193000Z
-CLASS:PUBLIC
-LOCATION:A-A0-02
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN108P]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11216&month=12&year=2026#calendar_event_69898
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -7396,18 +7371,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-69731
-DTSTART:20261202T193000Z
-DTEND:20261202T210000Z
-CLASS:PUBLIC
-LOCATION:A-G1-01
-SEQUENCE:0
-SUMMARY:Face to Face session  [LAN002]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11196&month=12&year=2026#calendar_event_69731
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -12141,19 +12104,6 @@ SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261201T151300Z
-UID:event-calendar-event-67548
-DTSTART:20261202T180000Z
-DTEND:20261202T210000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: 	B-F0-02
-SEQUENCE:0
-SUMMARY:ECO003E | Lecture | Marché des Capitaux: Techniques et Organisatio
- n [ECO003ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10720&month=12&year=2026#calendar_event_67548
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
