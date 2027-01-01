@@ -1881,18 +1881,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261116T185700Z
-UID:event-calendar-event-68383
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=12&year=2026#calendar_event_68383
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68386
 DTSTART:20261202T143000Z
@@ -3240,30 +3228,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T185700Z
-UID:event-calendar-event-68383
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=12&year=2026#calendar_event_68383
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261201T094800Z
-UID:event-calendar-event-69827
-DTSTART:20261201T180000Z
-DTEND:20261201T193000Z
-CLASS:PUBLIC
-LOCATION:A-G1-03
-SEQUENCE:0
-SUMMARY:Self-Study / Check with your professor [LAN008C]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11215&month=12&year=2026#calendar_event_69827
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -4666,18 +4630,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261116T185700Z
-UID:event-calendar-event-68383
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=12&year=2026#calendar_event_68383
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68386
 DTSTART:20261202T143000Z
@@ -6040,18 +5992,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T140000Z
-UID:event-calendar-event-69112
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room:A-G1-02
-SEQUENCE:0
-SUMMARY:ECO201 | Lecture | Microéconomie 1 [ECO201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10746&month=12&year=2026#calendar_event_69112
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -10953,18 +10893,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261116T185700Z
-UID:event-calendar-event-68383
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=12&year=2026#calendar_event_68383
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68386
 DTSTART:20261202T143000Z
@@ -12313,18 +12241,6 @@ SEQUENCE:0
 SUMMARY:POL205 | Lecture | Le Jeu des Acteurs Politiques [POL205]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12081&month=04&year=2027#calendar_event_76091
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261116T185700Z
-UID:event-calendar-event-68383
-DTSTART:20261201T180000Z
-DTEND:20261201T210000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-E1-01
-SEQUENCE:0
-SUMMARY:LAW206F | Lecture | Droit Civil [LAW206F]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10715&month=12&year=2026#calendar_event_68383
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
