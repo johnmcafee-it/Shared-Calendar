@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Bureau Calendar//EN
 BEGIN:VEVENT
-DTSTAMP:20261202T184600Z
-UID:event-calendar-event-73940
-DTSTART:20261203T110000Z
-DTEND:20261203T130000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=12&year=2026#calendar_event_73940
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261130T144400Z
-UID:event-calendar-event-73543
-DTSTART:20261203T140000Z
-DTEND:20261203T150000Z
-CLASS:PUBLIC
-LOCATION:A-H0-01
-SEQUENCE:0
-SUMMARY:IELTS Workshop : Listening [IELTS2627]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _11916&month=12&year=2026#calendar_event_73543
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T153200Z
 UID:event-calendar-event-68212
 DTSTART:20261203T150000Z
@@ -4148,18 +4124,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68167
-DTSTART:20261203T150000Z
-DTEND:20261203T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=12&year=2026#calendar_event_68167
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
 UID:event-calendar-event-68168
 DTSTART:20261203T180000Z
 DTEND:20261203T184500Z
@@ -5473,55 +5437,6 @@ SEQUENCE:0
 SUMMARY:LAW210 | Lecture | Droit Pénal Général [LAW210]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12062&month=04&year=2027#calendar_event_75002
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67610
-DTSTART:20261203T090000Z
-DTEND:20261203T110000Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Lecture | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=12&year=2026#calendar_event_67610
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261221T123600Z
-UID:event-assignment-37682
-DTSTART:20261203T110000Z
-DTEND:20261203T110000Z
-CLASS:PUBLIC
-DESCRIPTION:
-SEQUENCE:0
-SUMMARY:I am here - Dec 3rd [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=12&year=2026#assignment_37682
-X-ALT-DESC;FMTTYPE=text/html:
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261221T123600Z
-UID:event-assignment-37513
-DTSTART:20261203T110500Z
-DTEND:20261203T110500Z
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Evaluation December 3rd- Requires Respondus LockDown Browser [ECO20
- 3]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=12&year=2026#assignment_37513
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67611
-DTSTART:20261203T120000Z
-DTEND:20261203T124500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-G0-01
-SEQUENCE:0
-SUMMARY:ECO203 | Q&A | Econometrics 1 [ECO203]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10748&month=12&year=2026#calendar_event_67611
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261203T141000Z
@@ -6913,19 +6828,6 @@ SEQUENCE:0
 SUMMARY:ECO219 | Lecture | Economie Marocaine [ECO219]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12017&month=04&year=2027#calendar_event_74520
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-67386
-DTSTART:20261203T090000Z
-DTEND:20261203T121500Z
-CLASS:PUBLIC
-LOCATION:Building B - Room: B-B0-01
-SEQUENCE:0
-SUMMARY:DAT107 | Laboratory | Introduction to Statistics For Social Science
- s [DAT107]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10739&month=12&year=2026#calendar_event_67386
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T101500Z
@@ -8533,18 +8435,6 @@ URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12086&month=04&year=2027#calendar_event_75348
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T184600Z
-UID:event-calendar-event-73940
-DTSTART:20261203T110000Z
-DTEND:20261203T130000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: 	A-F0-01
-SEQUENCE:0
-SUMMARY:INT201 | Lecture | Foreign Policy Analysis [INT201]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10710&month=12&year=2026#calendar_event_73940
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261127T153200Z
 UID:event-calendar-event-68212
 DTSTART:20261203T150000Z
@@ -9886,18 +9776,6 @@ SEQUENCE:0
 SUMMARY:INT203 | Lecture | Geopolitics of Africa [INT203]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12050&month=04&year=2027#calendar_event_74796
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261030T011000Z
-UID:event-calendar-event-68167
-DTSTART:20261203T150000Z
-DTEND:20261203T170000Z
-CLASS:PUBLIC
-LOCATION:Building A - Room: A-A1-02
-SEQUENCE:0
-SUMMARY:INT012E | Lecture | Emerging Global Security Governance [INT012ELM]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10729&month=12&year=2026#calendar_event_68167
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261030T011000Z
@@ -12468,20 +12346,6 @@ SEQUENCE:0
 SUMMARY:LAW003ELM | Lecture | Legal Culture and Legal Updates [LAW003ELM]
 URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
  _12055&month=04&year=2027#calendar_event_74895
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T171400Z
-UID:event-calendar-event-74150
-DTSTART:20261203T104500Z
-DTEND:20261203T121500Z
-CLASS:PUBLIC
-LOCATION:Groupe 6 - Room: B-I0-01 / Groupe 7 - Room: B-I0-02 / Groupe 8 - R
- oom: B-H0-01 / Groupe 9 - Room: B-H0-02 / Groupe 10 - Room: B-F0-01
-SEQUENCE:0
-SUMMARY:DAT104 | Laboratory | Statistiques Descriptives et Probabilités(Gr
- oupe 6\, Groupe 7\, Groupe 8\, Groupe 9\, Groupe 10) [DAT104]
-URL;VALUE=URI:https://um6p.instructure.com/calendar?include_contexts=course
- _10738&month=12&year=2026#calendar_event_74150
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261116T101500Z
